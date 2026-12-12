@@ -1,0 +1,39 @@
+{
+  "heading": "Results for “{query}”",
+  "headingEmpty": "Search",
+  "didYouMean": "Did you mean {query}?",
+  "empty": "Nothing matched that search",
+  "emptyHint": "Check the spelling, or try one of these.",
+  "emptyNoQuery": "What are you looking for?",
+  "emptyHintNoQuery": "Type in the search box, or try one of these.",
+  "popular": "Popular searches",
+  "recommended": "You might also like",
+  "content": {
+    "heading": "Help & articles",
+    "seeAll": "See all {count}",
+    "kinds": {
+      "help": "Help",
+      "legal": "Policy",
+      "blog": "Blog"
+    }
+  },
+  "filters": {
+    "rating": "Rating",
+    "tags": "Tags",
+    "categories": "Categories",
+    "price": "Price",
+    "stars_one": "{{count}} star & up",
+    "stars_other": "{{count}} stars & up"
+  },
+  "listing": {
+    "failedTitle": "We couldn’t load these products",
+    "failedHint": "Try again in a moment.",
+    "emptyTitle": "Nothing in {{title}} yet",
+    "emptyHint": "New products will appear here.",
+    "recommended": "Recommended for you",
+    "popular": "Popular"
+  },
+  "meta": {
+    "title": "Search"
+  }
+}

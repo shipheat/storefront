@@ -1,0 +1,42 @@
+{
+  "webAddressOverview": {
+    "heading": "Webadres",
+    "main": "Hoofdadres",
+    "permanent": "Je paakd-adres blijft bij je winkel.",
+    "nextChange": "Je kunt je hoofdadres weer wijzigen vanaf {date}.",
+    "extraChange": "Je hebt één extra wijziging voor je winkel.",
+    "switchTiming": "Een wijziging werkt binnen een minuut. Bezoekers kunnen nog maximaal vijf minuten via je vorige adres gaan.",
+    "use": "Gebruik {hostname}"
+  },
+  "webAddressDomains": {
+    "heading": "Je eigen domeinen",
+    "domain": "Domein",
+    "attach": "Domein toevoegen",
+    "empty": "Je hebt nog geen eigen domein.",
+    "pending": "We wachten op je DNS-record.",
+    "verifying": "Je certificaat wordt uitgegeven.",
+    "active": "Live.",
+    "failed": "Je domein verwijst niet meer naar paakd. We hebben je winkel teruggezet op {fallback} en schakelen weer over zodra het domein klopt.",
+    "alias": "Gebruik voor een hoofddomein een ALIAS of afgevlakte CNAME als je DNS-provider dat biedt.",
+    "www": "Gebruik anders www en stuur het hoofddomein daarnaar door.",
+    "timing": "Je domein is meestal binnen 10 minuten live nadat het DNS-record klopt.",
+    "recovery": "Als DNS niet meer naar paakd verwijst, schakelen we na ongeveer 10 minuten terug. Je domein keert vanzelf terug zodra het weer klopt.",
+    "check": "Opnieuw controleren",
+    "makeMain": "Hoofdadres maken",
+    "remove": "Verwijderen",
+    "copy": "Kopieer {value}",
+    "nextChange": "Je kunt weer wisselen vanaf {date}."
+  },
+  "webAddressSwitchDialog": {
+    "title": "{hostname} als hoofdadres gebruiken?",
+    "description": "Je andere adressen sturen bezoekers dan hierheen door.",
+    "signIn": "Jij en je team moeten misschien opnieuw inloggen.",
+    "passkeys": "Passkeys moet je mogelijk opnieuw instellen op het nieuwe adres.",
+    "redirect": "Werk deze doorstuuradressen bij je inlogproviders bij:",
+    "yearly": "Dit gebruikt je jaarlijkse wijziging.",
+    "timing": "De wijziging werkt binnen een minuut. Bezoekers kunnen nog maximaal vijf minuten via je vorige adres gaan.",
+    "copy": "Kopieer {value}",
+    "cancel": "Huidig adres houden",
+    "confirm": "Gebruik {hostname}"
+  }
+}

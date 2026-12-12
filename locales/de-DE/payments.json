@@ -1,0 +1,573 @@
+{
+  "stripe": {
+    "processing": {
+      "title": "Deine Zahlung wird bestätigt",
+      "body": "Wir warten auf die Bestätigung deiner Bank. Prüfe deine Zahlung bitte gleich noch einmal, bevor du eine neue Zahlung startest.",
+      "checking": "Wir fragen alle paar Sekunden bei deiner Bank nach. Das kann bis zu einer Minute dauern, also starte bitte keine neue Zahlung.",
+      "checkAgain": "Zahlung prüfen"
+    }
+  },
+  "amazonPay": {
+    "problem": {
+      "title": "Amazon Pay wurde nicht abgeschlossen",
+      "declined": "Amazon Pay hat diese Zahlung abgelehnt. Du kannst eine andere Zahlungsart wählen.",
+      "noAttempt": "Wir konnten deinen Amazon-Pay-Checkout nicht finden. Er ist vielleicht abgelaufen – beginne erneut in deinem Warenkorb.",
+      "changed": "Deine Bestellsumme hat sich geändert, während du bei Amazon Pay warst, daher wurde nichts belastet. Prüfe deine Bestellung und versuche es erneut.",
+      "unfinished": "Deine Zahlung mit Amazon Pay wurde nicht abgeschlossen. Du kannst es erneut versuchen oder eine andere Zahlungsart wählen.",
+      "generic": "Deine Zahlung mit Amazon Pay konnte nicht abgeschlossen werden. Dein Warenkorb ist noch da – du kannst es erneut versuchen oder eine andere Zahlungsart wählen.",
+      "toCheckout": "Zurück zur Kasse",
+      "toCart": "Warenkorb ansehen"
+    }
+  },
+  "klarna": {
+    "problem": {
+      "title": "Zahlung nicht abgeschlossen",
+      "generic": "Wir konnten deine Zahlung nicht bestätigen. Dein Warenkorb ist noch da — prüfe ihn und versuche es erneut.",
+      "toCheckout": "Zurück zur Kasse"
+    }
+  },
+  "transfer": {
+    "heading": "So bezahlst du",
+    "intro": "Bitte überweise den folgenden Betrag auf unser Konto. Wir bearbeiten deine Bestellung, sobald er eingegangen ist.",
+    "amount": "Betrag",
+    "dueBy": "Zahlbar bis",
+    "accountHolder": "Kontoinhaber",
+    "iban": "IBAN",
+    "bic": "BIC",
+    "bankName": "Bank",
+    "reference": "Verwendungszweck",
+    "useReference": "Bitte gib den Verwendungszweck genau so an, damit wir deine Zahlung zuordnen können.",
+    "payOnline": "Lieber online bezahlen? Jetzt bezahlen",
+    "paid": "Diese Bestellung ist bezahlt. Vielen Dank!",
+    "atCheckout": "Du erhältst unsere Bankverbindung und einen Verwendungszweck, sobald du die Bestellung aufgibst. Wir halten deine Bestellung bis zum Zahlungsziel bereit, und du kannst auch online bezahlen.",
+    "review": "Bestellung prüfen",
+    "copy": "{label} kopieren",
+    "copied": "{label} kopiert"
+  },
+  "pay": {
+    "heading": "Bestellung {{number}} bezahlen",
+    "orNow": "Oder jetzt online bezahlen",
+    "payByCard": "Mit Karte bezahlen",
+    "payWith": "Mit {{name}} bezahlen",
+    "confirmCard": "Jetzt bezahlen",
+    "opening": "Einen Moment …",
+    "declined": "Deine Zahlung wurde abgelehnt. Bitte versuche es erneut oder bezahle per Überweisung.",
+    "failed": "Deine Zahlung konnte nicht gestartet werden. Bitte versuche es erneut.",
+    "paidNow": "Diese Bestellung ist bereits bezahlt.",
+    "replacementRequired": "Die Zahlung für diese Bestellung ist nicht mehr gesichert. Bitte wähle erneut eine Zahlungsart. Sobald deine Zahlung bestätigt ist, bearbeiten wir deine Bestellung weiter.",
+    "replacementDeclined": "Deine Zahlung wurde abgelehnt. Bitte versuche es erneut oder wähle eine andere Online-Zahlungsart.",
+    "replacementPayOnline": "Wähle deine Zahlungsart",
+    "replacementUnavailable": "Du kannst gerade keine andere Zahlungsart wählen. Versuche es später noch einmal oder kontaktiere das Geschäft für Hilfe.",
+    "unavailable": "Diese Seite ist gerade nicht verfügbar. Bitte versuche es gleich noch einmal."
+  },
+  "exchangePay": {
+    "heading": "Umtausch bezahlen",
+    "due": "{{amount}} sind noch zu zahlen, bevor wir deinen Ersatz versenden.",
+    "declined": "Deine Zahlung wurde abgelehnt. Bitte versuche es erneut oder wähle eine andere Zahlungsart.",
+    "paid": "Vielen Dank, deine Zahlung ist eingegangen. Wir bereiten deinen Ersatz vor.",
+    "noMethods": "Diese Zahlung können wir nicht online annehmen. Wir senden dir per E-Mail, wie du bezahlen kannst.",
+    "notOwed": "Für diesen Umtausch ist nichts zu zahlen.",
+    "back": "Zurück zu deinem Umtausch"
+  },
+  "card": {
+    "save": "Diese Karte für das nächste Mal speichern",
+    "saveDetail": "Wir speichern bei unserem Zahlungsanbieter nur die Kartenmarke, die letzten vier Ziffern und das Ablaufdatum. Die vollständige Kartennummer sehen und speichern wir nie, und du kannst die Karte jederzeit in deinem Konto entfernen."
+  },
+  "loadFailed": {
+    "form": "Das Zahlungsformular konnte nicht geladen werden. Prüfe deine Verbindung und versuche es noch einmal.",
+    "express": "Die Express-Kasse konnte nicht geladen werden. Prüfe deine Verbindung und versuche es noch einmal.",
+    "retry": "Erneut versuchen"
+  },
+  "methods": {
+    "heading": "Zahlungsmethoden",
+    "empty": "Du hast noch keine Karte gespeichert. Setze beim Bezahlen einen Haken bei „Diese Karte für das nächste Mal speichern“.",
+    "failed": "Das hat nicht funktioniert. Bitte versuche es erneut."
+  },
+  "receipt": {
+    "download": "Beleg herunterladen",
+    "opening": "Wird geöffnet …",
+    "failed": "Dein Beleg ist gerade nicht verfügbar. Bitte versuche es später erneut.",
+    "open": "Beleg herunterladen",
+    "openCreditNote": "Gutschrift herunterladen"
+  },
+  "collect": {
+    "intro": "Bezahle bei Abholung in {{store}}. Wir hinterlegen eine deiner Karten, falls die Bestellung nicht abgeholt wird.",
+    "feeFixed": "Wird die Bestellung nicht abgeholt, belastet das Geschäft diese Karte mit einer Nichterscheinungsgebühr von {{amount}}.",
+    "feePercentage": "Wird die Bestellung nicht abgeholt, belastet das Geschäft diese Karte mit einer Nichterscheinungsgebühr von {{percent}} % ({{amount}}).",
+    "noFee": "Diese Karte wird nur belastet, wenn das Geschäft dich vorher informiert.",
+    "addCard": "Karte hinzufügen",
+    "saveCard": "Karte speichern",
+    "failed": "Diese Karte konnte nicht gespeichert werden. Bitte versuche es erneut oder wähle eine andere.",
+    "review": "Bestellung prüfen",
+    "confirmedHeading": "Bezahlen bei Abholung",
+    "confirmedBody": "Es wurde nichts belastet. Du bezahlst im Geschäft, wenn du deine Bestellung abholst. Die gewählte Karte wird nur mit der Nichterscheinungsgebühr belastet, wenn die Bestellung nicht abgeholt wird."
+  },
+  "checkout": {
+    "steps": {
+      "contact": "Kontakt",
+      "delivery": "Lieferung",
+      "payment": "Zahlung",
+      "review": "Prüfen"
+    },
+    "contact": {
+      "heading": "Kontakt",
+      "email": "E-Mail",
+      "emailPlaceholder": "du@beispiel.de",
+      "phone": "Telefon",
+      "phoneHint": "Wird nur verwendet, wenn es ein Problem mit deiner Lieferung gibt.",
+      "optional": "(optional)",
+      "requiredEmail": "Gib deine E-Mail-Adresse ein",
+      "invalidEmail": "Gib eine gültige E-Mail-Adresse ein",
+      "requiredPhone": "Gib deine Telefonnummer ein",
+      "invalidPhone": "Gib eine gültige Telefonnummer ein",
+      "tooShortPhone": "Gib eine vollständige Telefonnummer ein",
+      "tooLongPhone": "Verwende höchstens {max} Zeichen",
+      "didYouMean": "Meintest du {email}?",
+      "submit": "Weiter",
+      "haveAccount": "Du hast schon ein Konto?",
+      "login": "Anmelden"
+    },
+    "address": {
+      "fullName": "Vollständiger Name",
+      "firstName": "Vorname",
+      "lastName": "Nachname",
+      "company": "Firma",
+      "address1": "Adresszeile 1",
+      "address2": "Adresszeile 2",
+      "city": "Ort",
+      "province": "Bundesland",
+      "postalCode": "Postleitzahl",
+      "phone": "Telefon",
+      "phoneHint": "Wird nur verwendet, wenn es ein Problem mit deiner Lieferung gibt.",
+      "country": "Land",
+      "optional": "(optional)",
+      "addLine2": "+ Wohnung oder Etage hinzufügen",
+      "addLine2OrCompany": "+ Wohnung, Etage oder Firma hinzufügen",
+      "submit": "Weiter",
+      "required": "Bitte {Field} eingeben",
+      "requiredChoice": "Bitte {Field} auswählen",
+      "postcodeFormat": "Bitte {Field} im Format für {country} eingeben",
+      "invalid": "{Field} ist ungültig",
+      "tooLong": "Höchstens {max} Zeichen",
+      "selectPlaceholder": "Auswählen"
+    },
+    "shipping": {
+      "group": "Versandart",
+      "free": "Kostenlos",
+      "empty": "Für diese Adresse ist keine Versandart verfügbar."
+    },
+    "delivery": {
+      "range": "{from} – {to}",
+      "within": "bestelle innerhalb von {hours} Std. {minutes} Min.",
+      "by": "bestelle bis {weekday} {time} {zone}"
+    },
+    "payment": {
+      "heading": "Zahlung",
+      "providers": "Zahlungsart",
+      "billingSame": "Rechnungsadresse entspricht der Lieferadresse",
+      "billingHeading": "Rechnungsadresse"
+    },
+    "methods": {
+      "onlineChoices": "Karte und weitere Zahlungsarten",
+      "online": "Online-Zahlung",
+      "card": "Karte",
+      "ideal": "iDEAL",
+      "klarna": "Klarna",
+      "link": "Link",
+      "mbWay": "MB WAY",
+      "satispay": "Satispay",
+      "directShop": "Direkt beim Shop bezahlen",
+      "bankTransfer": "Banküberweisung",
+      "payAtCollection": "Bei Abholung bezahlen",
+      "paypal": "PayPal",
+      "amazonPay": "Amazon Pay"
+    },
+    "manual": {
+      "body": "Der Shop klärt die Zahlung mit dir, nachdem du die Bestellung aufgegeben hast."
+    },
+    "express": {
+      "region": "Express-Kasse",
+      "divider": "oder mit Karte bezahlen"
+    },
+    "trustNote": {
+      "note": "Zahlungen werden von {provider} abgewickelt. Wir sehen deine Kartendaten nie."
+    },
+    "review": {
+      "heading": "Bestellung prüfen",
+      "contact": "Kontakt",
+      "delivery": "Lieferung",
+      "collection": "Abholung",
+      "pickupPoint": "Abholstation",
+      "payment": "Zahlung",
+      "edit": "Bearbeiten",
+      "placeOrder": "Zahlungspflichtig bestellen",
+      "placing": "Deine Bestellung wird aufgegeben…",
+      "fix": "Beheben",
+      "acceptRequired": "Akzeptiere die Bedingungen oben, um deine Bestellung aufzugeben."
+    },
+    "consent": {
+      "required": "Pflicht",
+      "implied": "Mit deiner Bestellung akzeptierst du unsere {documents}."
+    },
+    "summary": {
+      "show": "Bestellübersicht anzeigen ({total})",
+      "hide": "Bestellübersicht ausblenden ({total})",
+      "shippingPending": "Wird berechnet, sobald du die Lieferung wählst"
+    },
+    "tax": {
+      "heading": "MwSt. und Gesamtsumme",
+      "included": "Inkl. {amount} MwSt.",
+      "added": "MwSt.",
+      "noTax": "Keine MwSt. fällig",
+      "estimated": "Eine Schätzung, bis wir deine Adresse haben",
+      "pending": "Wir berechnen die MwSt.",
+      "pendingInput": "Wir berechnen die MwSt., sobald wir deine Adresse haben",
+      "pendingValue": "Wird berechnet",
+      "unavailable": "Wir konnten die MwSt. gerade nicht berechnen. Versuchst du es noch einmal?",
+      "unsupported": "Wir können die MwSt. für diese Bestellung nicht online berechnen. Melde dich bei uns, dann helfen wir dir weiter.",
+      "mixedBasket": "In deinem Warenkorb ist ein Termin, den du später bezahlst, neben Artikeln, die du jetzt bezahlst. Buche den Termin bitte separat und schließe danach den Rest ab.",
+      "retry": "MwSt. neu berechnen",
+      "total": "Gesamt",
+      "totalPending": "Noch nicht bekannt",
+      "giftCard": "Geschenkkarte",
+      "storeCredit": "Guthaben",
+      "deposit": "Bereits gezahlte Anzahlung",
+      "amountDue": "Jetzt zu zahlen",
+      "showDetails": "MwSt.-Details anzeigen",
+      "hideDetails": "MwSt.-Details ausblenden",
+      "rate": "{label} {rate} %",
+      "rateOn": "auf {amount}",
+      "treatmentZeroRated": "Nullsatz",
+      "treatmentExempt": "Von der MwSt. befreit",
+      "treatmentOutsideScope": "Keine MwSt. anwendbar",
+      "treatmentReverseCharge": "Reverse Charge: du führst die MwSt. selbst ab",
+      "treatmentNotCalculated": "Nicht berechnet",
+      "kindShipping": "Versand",
+      "kindWrap": "Geschenkverpackung",
+      "kindFee": "Gebühr",
+      "kindVoucher": "Gutschein",
+      "kindOther": "Sonstiges",
+      "announceTotal": "Deine Gesamtsumme ist jetzt {total}",
+      "announceDue": "Du zahlst jetzt {amount}",
+      "announcePending": "Wir berechnen die MwSt. für deine Bestellung",
+      "announceUnavailable": "Wir konnten die MwSt. nicht berechnen",
+      "payPending": "Du kannst bezahlen, sobald wir die MwSt. berechnet haben.",
+      "payUnavailable": "Wir konnten die MwSt. nicht berechnen, daher muss das Bezahlen kurz warten. Versuch es noch einmal oder melde dich bei uns, dann helfen wir dir.",
+      "payUnsupported": "Wir können die MwSt. für diese Bestellung nicht online berechnen, daher kannst du hier nicht bezahlen. Melde dich bei uns, dann helfen wir dir weiter.",
+      "payMixedBasket": "Wir können diesen Warenkorb nicht in einer Zahlung abschließen: Darin ist ein Termin, den du später bezahlst, neben Artikeln, die du jetzt bezahlst. Buche den Termin bitte separat und schließe danach den Rest ab – entschuldige den zusätzlichen Schritt.",
+      "mixedBasketCart": "Zurück zum Warenkorb",
+      "visitPaidNow": "Deinen Termin bezahlst du jetzt zusammen mit dem Rest deiner Bestellung – am Termin selbst ist dann nichts mehr zu zahlen.",
+      "changed": "Deine Summe beträgt jetzt {{total}}. Sieh sie dir an und bestätige sie, um zu bezahlen.",
+      "confirmChanged": "Neue Summe bestätigen",
+      "contact": "Kontakt aufnehmen"
+    },
+    "stepper": {
+      "nav": "Bestellschritte",
+      "count": "Schritt {current} von {total}"
+    },
+    "errors": {
+      "empty_cart": "Dein Warenkorb ist leer.",
+      "email_required": "Gib eine E-Mail-Adresse an, damit wir dir die Bestätigung schicken können.",
+      "address_required": "Gib eine Lieferadresse an, um fortzufahren.",
+      "shipping_required": "Wähle eine Versandart, um fortzufahren.",
+      "currency_required": "Wir konnten den Preis für diesen Warenkorb nicht berechnen. Lade die Seite neu und versuche es erneut.",
+      "stock_unavailable": "Ein Artikel in deinem Warenkorb ist nicht mehr vorrätig. Passe die Menge an, um fortzufahren.",
+      "payment_required": "Schließe den Zahlungsschritt ab, um deine Bestellung aufzugeben.",
+      "payment_amount_mismatch": "Dein Gesamtbetrag hat sich geändert, nachdem die Zahlung autorisiert wurde. Bestätige den neuen Betrag, um fortzufahren.",
+      "payment_currency_mismatch": "Deine Zahlung ist in einer anderen Währung als dieser Warenkorb. Starte die Zahlung neu.",
+      "promotion_exhausted": "Eine deiner Aktionen ist nicht mehr verfügbar. Entferne sie, um fortzufahren.",
+      "legal_acceptance_required": "Akzeptiere die Bedingungen oben, um deine Bestellung aufzugeben.",
+      "no_payment_due": "Für diese Bestellung ist nichts zu bezahlen.",
+      "provider_not_offered": "Diese Zahlungsart ist für diese Bestellung nicht verfügbar. Wähle eine andere.",
+      "payment_below_minimum": "Der Restbetrag ist kleiner, als eine Karte zahlen kann. Entferne deine Geschenkkarte oder dein Guthaben und füge es erneut hinzu – dann behalten wir einen kleinen Teil zurück, damit die Kartenzahlung groß genug ist.",
+      "gift_recipient_required": "Sag uns, für wen die Geschenkkarte ist, um fortzufahren.",
+      "booking_expired": "Dein Termin war nur kurz reserviert und wurde wieder freigegeben. Wähle eine neue Zeit.",
+      "shipping_option_not_offered": "Diese Versandart ist für diese Bestellung nicht verfügbar. Wähle eine andere.",
+      "express_in_progress": "Diese Zahlung wird bereits verarbeitet. Warte einen Moment, bevor du es erneut versuchst.",
+      "checkout_disabled": "Die Kasse ist im Moment geschlossen. Bitte versuche es später erneut.",
+      "login_required": "Melde dich an, um diese Bestellung aufzugeben.",
+      "amount_update_unsupported": "Deine Lieferauswahl hat den Gesamtbetrag geändert, und diese Wallet kann ihn nicht anpassen. Bezahle stattdessen mit Karte.",
+      "requires_action": "Deine Bank muss diese Zahlung bestätigen. Folge den Anweisungen, um fortzufahren.",
+      "declined": "Deine Zahlung wurde abgelehnt. Versuche es mit einer anderen Karte oder Zahlungsart.",
+      "amount_mismatch": "Der autorisierte Betrag stimmt nicht mehr mit deinem Gesamtbetrag überein. Starte die Zahlung neu.",
+      "unknown": "Wir konnten deine Bestellung nicht abschließen. Bitte versuche es erneut."
+    },
+    "notice": {
+      "tryAgain": "Wir konnten den Shop nicht erreichen. Deine Eingaben sind noch da – bitte versuche es erneut.",
+      "placeUnreachable": "Wir konnten den Shop nicht erreichen. Es wurde nichts bestellt – bitte versuche es erneut.",
+      "reference": "Referenz: {{reference}}",
+      "unreachable": "Die Kasse konnte nicht erreicht werden. Versuche es erneut.",
+      "chooseDeliveryAgain": "Wähle erneut eine Versandoption",
+      "chooseStoreAgain": "Wähle erneut eine Filiale",
+      "choosePointAgain": "Wähle erneut eine Abholstation",
+      "countryNotServed": "Wir liefern noch nicht nach {{country}}",
+      "phoneTooLong": "Gib eine Telefonnummer mit höchstens 32 Zeichen ein",
+      "savedAddressGone": "Diese Adresse ist nicht mehr in deinem Adressbuch. Wähl eine andere oder füg eine neue hinzu."
+    },
+    "provider": {
+      "body": "Du bezahlst mit {{provider}}, sobald du die Bestellung aufgibst."
+    },
+    "reviewOrder": "Bestellung prüfen",
+    "card": {
+      "notConfirmed": "Die Zahlung wurde nicht bestätigt",
+      "unavailable": "Kartenzahlungen sind gerade nicht verfügbar. Wähle eine andere Zahlungsart.",
+      "preparing": "Das Kartenformular wird vorbereitet…",
+      "unprepared": "Das Kartenformular konnte nicht vorbereitet werden. Bitte versuche es erneut.",
+      "belowMinimum": "Der Restbetrag ist kleiner als {{minimum}}, der kleinste Betrag, den eine Karte zahlen kann. Entferne deine Geschenkkarte oder dein Guthaben und füge es erneut hinzu – dann behalten wir einen kleinen Teil zurück, damit die Kartenzahlung groß genug ist.",
+      "retry": "Erneut versuchen"
+    },
+    "saved": {
+      "legend": "Bezahlen mit",
+      "newCard": "Neue Karte verwenden",
+      "default": "Standard",
+      "expired": "Abgelaufen",
+      "cardName": "{brand} mit Endziffern {last4}, gültig bis {expiry}",
+      "endingIn": "Endziffern {last4}"
+    },
+    "signIn": {
+      "heading": "Melde dich an und bestell schneller",
+      "body": "Deine gespeicherten Adressen stehen dann bereit, und dein Warenkorb bleibt, wie er ist. Oder bestell unten einfach als Gast weiter.",
+      "action": "Anmelden"
+    },
+    "savedAddresses": {
+      "legend": "Liefern an",
+      "billingLegend": "Rechnungsadresse",
+      "newAddress": "Eine neue Adresse verwenden",
+      "default": "Standard",
+      "edit": "Bearbeiten",
+      "delete": "Löschen",
+      "editName": "{address} bearbeiten",
+      "deleteName": "{address} löschen",
+      "unavailable": "In dieses Land liefern wir nicht",
+      "deleteTitle": "Diese Adresse löschen?",
+      "deleteDescription": "Sie wird aus deinem Adressbuch entfernt. Bestellungen, die du schon aufgegeben hast, behalten ihre Adresse.",
+      "deleteConfirm": "Adresse löschen",
+      "deleteCancel": "Adresse behalten",
+      "save": "Diese Adresse in meinem Adressbuch speichern",
+      "editSave": "Adresse speichern",
+      "editCancel": "Abbrechen",
+      "notSaved": "Wir verwenden diese Adresse für deine Bestellung, konnten sie aber gerade nicht in deinem Adressbuch speichern.",
+      "editFailed": "Deine Änderungen konnten wir gerade nicht speichern. Probierst du es noch einmal?",
+      "deleteFailed": "Diese Adresse konnten wir gerade nicht löschen. Probierst du es noch einmal?",
+      "reselected": "Wir liefern stattdessen an {{address}}.",
+      "notSavedBecause": "Wir verwenden diese Adresse für deine Bestellung, konnten sie aber nicht in deinem Adressbuch speichern. {{reason}}",
+      "refused": {
+        "phone": "Prüfe die Telefonnummer: nur Ziffern, gern mit + und Ländervorwahl.",
+        "country": "Eine Adresse in diesem Land können wir nicht speichern.",
+        "invalid": "Einige Angaben wurden nicht angenommen. Prüfe sie und versuche es noch einmal.",
+        "notFound": "Diese Adresse ist nicht mehr in deinem Adressbuch.",
+        "signedOut": "Melde dich erneut an, um dein Adressbuch zu ändern."
+      }
+    },
+    "compact": {
+      "editSection": "{section} bearbeiten",
+      "chooseSection": "{section} wählen",
+      "deliveryOptions": "Verfügbare Lieferoptionen",
+      "paymentOptions": "Verfügbare Zahlungsarten",
+      "deliveryPending": "Nach deinen Angaben zeigen wir die Lieferoptionen.",
+      "paymentPending": "Nach der Lieferung zeigen wir die Zahlungsarten.",
+      "pending": "Einen Moment…",
+      "noDelivery": "Keine Lieferung erforderlich"
+    },
+    "paymentChanged": "Deine Bestelldaten haben sich geändert. Prüfe deine Zahlungsangaben und gib deine Bestellung erneut auf.",
+    "paymentUnavailable": "Für diese Bestellung sind keine Zahlungsarten verfügbar. Bitte kontaktiere den Salon.",
+    "choiceSummary": {
+      "billing": "Rechnungsadresse",
+      "fee": "Versandkosten",
+      "free": "Kostenlos",
+      "estimated": "Voraussichtliche Lieferung",
+      "openingHours": "Öffnungszeiten",
+      "distance": "{distance} entfernt",
+      "locker": "Paketstation",
+      "parcelShop": "Paketshop"
+    },
+    "memberSignIn": {
+      "heading": "Willkommen zurück",
+      "hint": "Melde dich an, um schneller zu bezahlen, oder fahre als Gast fort.",
+      "password": "Passwort",
+      "passwordSubmit": "Anmelden",
+      "code": "6-stelliger Anmeldecode",
+      "codeSubmit": "Mit Code anmelden",
+      "request": "Anmeldecode per E-Mail senden",
+      "resend": "Neuen Code senden",
+      "sent": "Wir haben einen Code an diese E-Mail-Adresse gesendet. Er ist 10 Minuten gültig.",
+      "passkey": "Mit einem Passkey anmelden",
+      "loading": "Einen Moment…",
+      "errors": {
+        "credentials": "E-Mail-Adresse und Passwort stimmen nicht überein. Versuche es erneut oder fahre als Gast fort.",
+        "invalid-code": "Der Code ist falsch oder abgelaufen. Fordere einen neuen Code an oder fahre als Gast fort.",
+        "incomplete-code": "Gib alle sechs Ziffern des Codes ein und versuche es erneut.",
+        "cart": "Wir konnten deinen Warenkorb nicht verknüpfen. Melde dich erneut an oder fahre als Gast fort.",
+        "session": "Die Anmeldung konnte nicht abgeschlossen werden. Bitte versuche es erneut.",
+        "human-check": "Schließe die Sicherheitsprüfung ab oder fahre als Gast fort.",
+        "rate-limited": "Warte bitte, bevor du einen neuen Code anforderst. Du kannst weiterhin als Gast fortfahren.",
+        "unavailable": "Die Anmeldung ist gerade nicht verfügbar. Du kannst als Gast fortfahren."
+      }
+    },
+    "noDeliveryCountry": {
+      "title": "Wir liefern noch nicht in dein Land",
+      "body": "Wir haben die Lieferung in dein Land noch nicht eingerichtet, deshalb können wir diese Bestellung gerade nicht annehmen. Dein Warenkorb bleibt gespeichert. Melde dich bei uns, dann helfen wir dir weiter.",
+      "backToCart": "Zurück zu deinem Warenkorb"
+    },
+    "onePage": {
+      "addressRulesFailed": "Wir konnten die Adressregeln für dieses Land nicht prüfen.",
+      "retryRules": "Erneut versuchen",
+      "loadFailed": {
+        "lines": "Wir konnten deine Bestellung nicht laden.",
+        "delivery": "Wir konnten deine Lieferoptionen nicht laden.",
+        "payment": "Wir konnten die Zahlungsarten nicht laden.",
+        "summary": "Wir konnten deine Gesamtsumme nicht laden."
+      },
+      "heading": "Fast deins",
+      "back": "Zurück zu deinem Warenkorb",
+      "secure": "Sicher bezahlen",
+      "expressTitle": "Schnell bezahlen",
+      "expressDivider": "oder gib deine Daten ein",
+      "deliveryAddress": "Lieferadresse",
+      "collecting": "Du holst diese Bestellung ab, also brauchen wir keine Lieferadresse.",
+      "lines": {
+        "title": "Deine Bestellung",
+        "count": "{{count}} Artikel",
+        "countOne": "{{count}} Artikel",
+        "region": "Artikel in deiner Bestellung",
+        "scrollHint": "Scrolle, um alle {{count}} Produkte zu sehen",
+        "mobileShow": "{{count}} · {{total}} — Bestellung anzeigen",
+        "mobileHide": "{{count}} · {{total}} — Bestellung verbergen"
+      },
+      "codes": "Geschenkkarte oder Rabattcode",
+      "payment": {
+        "legend": "Wie möchtest du bezahlen?",
+        "none": "Diese Bestellung kann gerade nicht bezahlt werden. Bitte wende dich an den Shop.",
+        "tiles": {
+          "card": {
+            "label": "Karte",
+            "detail": "Visa, Mastercard und mehr",
+            "panel": "Gib unten deine Kartendaten ein."
+          },
+          "ideal": {
+            "label": "iDEAL | Wero",
+            "detail": "Zahle über deine Bank",
+            "panel": "Du gehst zu deiner Bank, bestätigst die Zahlung und kommst direkt zurück."
+          },
+          "klarna": {
+            "label": "Später bezahlen",
+            "detail": "Mit Klarna",
+            "panel": "Du bezahlst später mit Klarna. Gib unten deine Daten ein."
+          },
+          "paypal": {
+            "label": "PayPal",
+            "detail": "Zahle mit deinem PayPal-Konto",
+            "panel": "Du meldest dich bei PayPal an, bezahlst und kommst direkt zurück."
+          },
+          "pay_in_store": {
+            "label": "Im Salon bezahlen",
+            "detail": "Bei der Abholung",
+            "panel": "Du bezahlst im Salon, wenn du deine Bestellung abholst."
+          },
+          "bank_transfer": {
+            "label": "Banküberweisung",
+            "detail": "Wir schicken dir die Daten",
+            "panel": "Nach deiner Bestellung schicken wir dir die Bankdaten per E-Mail."
+          },
+          "manual": {
+            "label": "Direkt beim Shop bezahlen",
+            "detail": "Der Shop meldet sich",
+            "panel": "Der Shop meldet sich bei dir, wie du bezahlen kannst."
+          }
+        }
+      },
+      "summary": {
+        "title": "Übersicht",
+        "updating": "Deine Summe wird aktualisiert…",
+        "total": "Deine Summe beträgt {{total}}",
+        "pay": "{{total}} bezahlen",
+        "payIdeal": "{{total}} mit iDEAL | Wero bezahlen",
+        "payKlarna": "Weiter mit Klarna",
+        "payPaypal": "Weiter zu PayPal",
+        "taxChanged": "Deine Summe hat sich auf {{total}} geändert.",
+        "taxOk": "OK",
+        "invalid": "Bitte prüfe {{count}} Angaben, bevor du bezahlst.",
+        "paypalNote": "Bezahle mit dem PayPal-Button im Zahlungsbereich."
+      }
+    }
+  },
+  "confirmation": {
+    "heading": "Danke – Bestellung {number} ist bestätigt",
+    "emailed": "Wir haben deine Bestätigung an {email} geschickt.",
+    "delivery": "Lieferung",
+    "items": "Deine Bestellung",
+    "downloads": "Deine Downloads",
+    "bookings": "Deine Termine",
+    "continueShopping": "Weiter einkaufen",
+    "nextHeading": "Das könnte dir auch gefallen",
+    "arriving": "Lieferung {window} · {option}",
+    "arrivingWindow": "Lieferung {window}",
+    "collection": "Abholung im Geschäft",
+    "pickupLine": {
+      "awaitingStock": "Unterwegs nach {store}",
+      "toPrepare": "Wird in {store} vorbereitet",
+      "ready": "Abholbereit in {store}",
+      "collected": "Abgeholt",
+      "expired": "Nicht rechtzeitig abgeholt"
+    },
+    "pickup": {
+      "openUntil": "Jetzt geöffnet, schließt um {time}",
+      "closed": "Jetzt geschlossen",
+      "hoursNotSet": "Öffnungszeiten nicht angegeben",
+      "instructions": "Abholung in diesem Geschäft",
+      "phone": "Telefon",
+      "heading": "Dein Abholcode",
+      "explain": "Zeig diesen Code an der Abholtheke oder lies ihn vor.",
+      "copy": "Code kopieren",
+      "copied": "Code kopiert",
+      "collectBy": "Abholen bis {date}",
+      "notReady": "Wir schicken dir deinen Abholcode, sobald die Bestellung bereit ist."
+    },
+    "upsell": {
+      "heading": "Speichere deine Daten für das nächste Mal",
+      "pitch": "Verfolge diese Bestellung und bestelle schneller: Lege ein Passwort für das Konto {email} fest.",
+      "sendCode": "Code senden",
+      "codeSent": "Wir haben einen 6-stelligen Code an {email} geschickt.",
+      "code": "Code",
+      "password": "Wähle ein Passwort",
+      "submit": "Konto erstellen",
+      "resend": "Neuen Code senden",
+      "badCode": "Gib den 6-stelligen Code aus der E-Mail ein",
+      "shortPassword": "Nutze 8 bis 100 Zeichen mit Groß- und Kleinbuchstaben, einer Zahl und einem Symbol (@ $ ! % * ? & ^ # .). Keine Leerzeichen oder anderen Zeichen.",
+      "doneHeading": "Konto erstellt",
+      "done": "Melde dich beim nächsten Mal mit {email} an.",
+      "retry": "Erneut versuchen",
+      "signIn": "Anmelden",
+      "sendFailed": "Der Code konnte nicht gesendet werden. Bitte versuche es erneut.",
+      "upgradeFailed": "Das Konto konnte nicht erstellt werden. Bitte versuche es erneut."
+    }
+  },
+  "meta": {
+    "checkout": "Kasse",
+    "pay": "Bestellung bezahlen",
+    "confirmation": "Bestellung bestätigt"
+  },
+  "hostedCheckout": {
+    "starting": "Wir bringen dich zur Kasse…",
+    "expiredTitle": "Dieser Kassenlink ist abgelaufen",
+    "expiredBody": "Damit deine Bestellung sicher bleibt, gilt ein Kassenlink nur einmal und zehn Minuten lang. Geh zurück zum Shop und wähle erneut „Zur Kasse“ – dein Warenkorb ist noch da.",
+    "goBack": "Zurück",
+    "unavailable": "Wir konnten die Kasse gerade nicht öffnen. Versuch es gleich noch einmal.",
+    "tryAgain": "Erneut versuchen"
+  },
+  "taxDocuments": {
+    "show": "Rechnungen und Gutschriften",
+    "opening": "Wird geöffnet…",
+    "failed": "Das hat gerade nicht geklappt. Versuchst du es noch einmal?",
+    "none": "Für diese Bestellung gibt es keine Rechnung mit MwSt.",
+    "invoice": "Rechnung {number}",
+    "invoicePlain": "Rechnung",
+    "creditNote": "Gutschrift {number}",
+    "creditNotePlain": "Gutschrift",
+    "noCopy": "ausgestellt. Frag den Shop gern nach einer Kopie.",
+    "invoicePending": "Deine Rechnung wird gerade erstellt.",
+    "creditNotePending": "Deine Gutschrift wird gerade erstellt.",
+    "invoiceAttention": "Deine Rechnung dauert länger als üblich. Der Shop kümmert sich darum.",
+    "creditNoteAttention": "Deine Gutschrift dauert länger als üblich. Der Shop kümmert sich darum."
+  }
+}

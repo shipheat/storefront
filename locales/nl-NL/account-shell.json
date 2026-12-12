@@ -1,0 +1,106 @@
+{
+  "heading": "Je account",
+  "navLabel": "Account",
+  "signedInAs": "Ingelogd als {name}",
+  "signOut": "Uitloggen",
+  "backTo": "Terug naar {{name}}",
+  "nav": {
+    "orders": "Bestellingen",
+    "cases": "Retouren & problemen",
+    "reviews": "Reviews",
+    "addresses": "Adressen",
+    "paymentMethods": "Betaalmethoden",
+    "wishlist": "Verlanglijst",
+    "downloads": "Downloads",
+    "giftCardBalance": "Saldo cadeaukaart",
+    "loyalty": "Punten",
+    "bookings": "Afspraken",
+    "questions": "Vragen",
+    "profile": "Je gegevens",
+    "security": "Beveiliging",
+    "agreements": "Akkoorden",
+    "privacy": "Privacy & voorkeuren"
+  },
+  "signOutPage": {
+    "heading": "Uitloggen",
+    "body": "Je wordt op dit apparaat uitgelogd en de winkelwagen op dit apparaat wordt geleegd.",
+    "confirm": "Uitloggen",
+    "pending": "Bezig met uitloggen…",
+    "failed": "We konden je niet uitloggen. Probeer het opnieuw.",
+    "signedOut": "Je bent uitgelogd.",
+    "home": "Verder winkelen"
+  },
+  "notFound": {
+    "heading": "Pagina niet gevonden",
+    "body": "We konden die pagina niet vinden in je account. Kies een andere in het menu."
+  },
+  "sessionRestore": {
+    "pending": "Je sessie wordt hersteld…"
+  },
+  "myQuestions": {
+    "heading": "Je vragen",
+    "failed": "We konden je vragen niet laden. Probeer het opnieuw.",
+    "empty": "Je hebt nog niets gevraagd.",
+    "asked": "Gevraagd op {date}",
+    "answer": "Antwoord",
+    "awaitingAnswer": "Nog geen antwoord.",
+    "statusPending": "Wacht op controle",
+    "statusApproved": "Gepubliceerd",
+    "statusRejected": "Niet gepubliceerd",
+    "pagination": "Pagina's van vragen",
+    "previous": "Vorige",
+    "next": "Volgende",
+    "goToPage": "Pagina {{page}}"
+  },
+  "privacy": {
+    "heading": "Privacy & voorkeuren",
+    "preferencesHeading": "Wat we je sturen",
+    "channels": {
+      "email_marketing": "Aanbiedingen en nieuws per e-mail",
+      "sms_marketing": "Sms-berichten"
+    },
+    "channelHints": {
+      "email_marketing": "Nieuwe producten, aanbiedingen en de nieuwsbrief.",
+      "sms_marketing": "Af en toe een aanbieding per sms, naar het nummer in je account."
+    },
+    "lastChanged": "Laatst gewijzigd op {date}, {source}",
+    "sources": {
+      "signup": "bij het aanmelden",
+      "preferences": "hier",
+      "unsubscribe_link": "via een afmeldlink",
+      "newsletter_form": "via het nieuwsbriefformulier"
+    },
+    "saving": "Opslaan…",
+    "saved": "Opgeslagen",
+    "note": "Bestel- en accountmails staan niet op deze lijst: die sturen we omdat je iets kocht of erom vroeg.",
+    "failed": "Je keuze kon niet worden opgeslagen. Probeer het opnieuw.",
+    "dataHeading": "Je gegevens",
+    "export": {
+      "title": "Een kopie van je gegevens",
+      "description": "We zetten alles wat je account bevat — je bestellingen, adressen en voorkeuren — in één bestand om te downloaden.",
+      "request": "Mijn gegevens opvragen",
+      "requestAgain": "Opnieuw opvragen",
+      "preparing": "We stellen je bestand samen. We mailen je zodra het klaar is.",
+      "asked": "Opgevraagd op {date}",
+      "download": "Mijn gegevens downloaden",
+      "expires": "De link werkt tot {date}.",
+      "failed": "Er ging iets mis bij het maken van je bestand.",
+      "failedRequest": "Je verzoek kon niet worden verstuurd. Probeer het opnieuw."
+    }
+  },
+  "titles": {
+    "agreements": "Je toestemmingen",
+    "addresses": "Adresbeheer",
+    "orders": "Je bestellingen",
+    "order": "Bestelling",
+    "exchange": "Je omruiling",
+    "exchangeRequest": "Artikel omruilen",
+    "problem": "Probleem met deze bestelling?",
+    "returnRequest": "Artikelen retourneren",
+    "return": "Je retour",
+    "reviews": "Je beoordelingen",
+    "claimRequest": "Probleem melden",
+    "claim": "Je claim",
+    "addressesDescription": "Beheer je adressen"
+  }
+}

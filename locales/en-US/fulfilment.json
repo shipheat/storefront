@@ -1,0 +1,298 @@
+{
+  "giftCard": {
+    "notADenomination": "Choose one of the amounts shown.",
+    "failed": {
+      "invalid_recipient": "Check who the gift card is for and the day to send it.",
+      "invalid_quantity": "Choose at least one gift card.",
+      "recipient_conflict": "Your cart already has a gift card of this amount for someone else. Change who that one is for in your cart, or choose another amount.",
+      "not_added": "The gift card could not be added. Please try again.",
+      "kind_not_sellable": "Gift cards are not available right now.",
+      "recipient_not_saved": "We couldn’t save who the gift card is for, so nothing was added. Please try again.",
+      "rollback_failed": "The gift card is in your cart without a recipient. Say who it is for in your cart before you pay.",
+      "unreachable": "The cart could not be reached. Nothing was added."
+    },
+    "cart": {
+      "required": "Tell us who this gift card is for before you pay.",
+      "saveFailed": "We couldn’t save who the gift card is for. Please try again."
+    },
+    "recipient": {
+      "heading": "Who is this gift card for?",
+      "email": "Their email",
+      "name": "Their name",
+      "message": "Message",
+      "deliverAt": "Send it on",
+      "submit": "Save",
+      "busy": "Saving…",
+      "invalidEmail": "Enter a valid email address"
+    },
+    "redeem": {
+      "label": "Gift card",
+      "placeholder": "Enter a gift card number",
+      "apply": "Apply",
+      "remove": "Remove {code}",
+      "failed": {
+        "empty": "Enter a gift card number.",
+        "not_found": "We couldn’t find a gift card with that number.",
+        "currency_mismatch": "This gift card is in another currency than your cart.",
+        "already_applied": "This gift card is already applied to your cart.",
+        "nothing_due": "Your cart already owes nothing.",
+        "below_minimum": "This gift card can’t be used on this order: what’s left to pay would be less than the smallest card payment. Your balance stays on the card.",
+        "unusable": "This gift card can’t be used right now.",
+        "too_many_attempts": "That’s quite a few tries in a row. Please wait a minute, then try again.",
+        "human_check_required": "Please tick the box below to show you’re not a robot, then try your code again.",
+        "unreachable": "The cart could not be reached. Please try again."
+      },
+      "keptBack": "We’ve kept {kept} of your credit back, because this payment has to be at least {minimum}. It stays on your gift card or account for next time.",
+      "idealOffer": "Paying with iDEAL? It has no minimum, so we’ll use all of your credit.",
+      "idealFull": "You’re paying with iDEAL, which has no minimum, so we’ve used all of your credit.",
+      "payAnotherWay": "Pay another way",
+      "nothingToPay": {
+        "heading": "Nothing to pay",
+        "body": "Your gift card covers this order. Review it and place it — no payment details are needed.",
+        "review": "Review order"
+      }
+    },
+    "points": {
+      "field": "Points to use",
+      "balance": "{points} points available",
+      "useAll": "Use all {points}",
+      "submit": "Use points",
+      "remove": "Remove",
+      "applied": "{points} points off this order",
+      "tooMany": "You can use up to {points} points on this order",
+      "applyFailed": "Your points became gift card {code}, but it could not be applied. Enter it above to use it.",
+      "failed": "We could not use your points. Please try again."
+    },
+    "storeCredit": {
+      "toggle": "Use my store credit ({amount} available)",
+      "applied": "{amount} of store credit applied",
+      "failed": {
+        "empty": "Sign in to use your store credit.",
+        "not_found": "Your store credit could not be found.",
+        "currency_mismatch": "Your store credit is in another currency than your cart.",
+        "already_applied": "Your store credit is already applied to your cart.",
+        "nothing_due": "Your cart already owes nothing.",
+        "below_minimum": "Your store credit can’t be used on this order: what’s left to pay would be less than the smallest card payment. It stays in your account.",
+        "unusable": "Your store credit can’t be used right now.",
+        "too_many_attempts": "That’s quite a few tries in a row. Please wait a minute, then try again.",
+        "human_check_required": "Please tick the box below to show you’re not a robot, then try your code again.",
+        "unreachable": "The cart could not be reached. Please try again.",
+        "not_signed_in": "Sign in to use your store credit."
+      }
+    },
+    "earn": {
+      "one": "Earn {count} point",
+      "other": "Earn {count} points"
+    },
+    "options": {
+      "toggle": "This is a gift",
+      "message": "Gift message",
+      "messagePlaceholder": "The note we send with it",
+      "remaining": "{count} characters left",
+      "wrap": "Add gift wrap ({price})",
+      "wrapFree": "Add gift wrap",
+      "reasons": {
+        "gift_options_unavailable": "This shop does not offer gift options.",
+        "gift_options_not_marked": "Mark the item as a gift first.",
+        "gift_options_kind": "This item cannot be sent as a gift.",
+        "gift_message_unavailable": "This shop does not send gift messages.",
+        "gift_message_too_long": "That message is too long.",
+        "gift_wrap_unavailable": "This shop does not offer gift wrap.",
+        "gift_wrap_excluded": "This item cannot be wrapped."
+      }
+    }
+  },
+  "cartLine": "Or pick up at {{store}}",
+  "methods": {
+    "group": "How to get this order",
+    "delivery": "Deliver",
+    "pickup": "Pick up in store",
+    "pickupPoint": "Pickup point"
+  },
+  "stores": {
+    "group": "Choose a store",
+    "empty": "No store can hand over this order.",
+    "free": "Free",
+    "distance": "{distance} away",
+    "openUntil": "Open now, closes {time}",
+    "closed": "Closed now",
+    "hoursNotSet": "Opening hours not listed",
+    "showHours": "Opening hours and how to find {store}",
+    "instructions": "Picking up from this store",
+    "inStock": "In stock",
+    "shipToStore": "Ships to store",
+    "unavailable": "Unavailable",
+    "reasonOutOfStock": "Out of stock at this store",
+    "reasonPreorder": "Not released yet",
+    "reasonClosed": "This store is not taking pickups"
+  },
+  "availability": {
+    "title": "Check store availability",
+    "loading": "Checking the stores near you…",
+    "error": "We couldn’t check the stores just now. Please try again.",
+    "empty": "None of our stores has this at the moment.",
+    "inStock": "In stock",
+    "low": "Low stock",
+    "out": "Out of stock",
+    "unknown": "Ask in store",
+    "distance": "{distance} away"
+  },
+  "points": {
+    "search": "Find a pickup point",
+    "queryLabel": "ZIP code",
+    "queryPlaceholder": "e.g. 10001",
+    "submit": "Search",
+    "idle": "Enter a ZIP code to see the pickup points near you.",
+    "loading": "Looking for pickup points…",
+    "empty": "No pickup points near {query}. Try a nearby ZIP code.",
+    "unavailable": "We can’t show pickup points at the moment. Please choose another method.",
+    "group": "Choose a pickup point",
+    "distance": "{distance} away",
+    "openUntil": "Open now, closes {time}",
+    "closed": "Closed now",
+    "locker": "Locker",
+    "shop": "Store"
+  },
+  "map": {
+    "show": "Show map",
+    "hide": "Hide map",
+    "storesLabel": "Map of the stores in the list below",
+    "storesList": "Every store is in the list below, map or no map.",
+    "pointsLabel": "Map of the pickup points in the list below",
+    "pointsList": "Every pickup point is in the list below, map or no map.",
+    "failed": "The map could not be loaded. Use the list below to choose."
+  },
+  "vouchers": {
+    "note": {
+      "not_targeted": "{codes}: not valid for this item",
+      "voucher_codes_excluded": "{codes}: this item is excluded from voucher codes",
+      "promotions_not_allowed": "{codes}: this item is excluded from discounts",
+      "gift_card": "{codes}: vouchers cannot be used on gift cards",
+      "other": "{codes}: does not apply to this item"
+    },
+    "summary": {
+      "covers": "Covers {covered} of {total} items",
+      "remove": "Remove {code}",
+      "removeShort": "Remove",
+      "delivery": "{amount} delivery"
+    },
+    "notice": {
+      "replaced": "{new} replaced {old}.",
+      "droppedOne": "{codes} was removed from your cart.",
+      "droppedMany": "{codes} were removed from your cart.",
+      "nothing": "{code} does not apply to anything in your cart.",
+      "limitHint": "Remove one to use another.",
+      "limitOne": "This shop allows one voucher per order.",
+      "limitMany": "This shop allows {limit} vouchers per order."
+    },
+    "refused": {
+      "voucher_limit_reached": "This shop allows {limit} vouchers per order. Remove one to use another.",
+      "limit_unknown": "Your cart already has the most vouchers this shop allows. Remove one to use another.",
+      "voucher_covers_nothing": "{code} does not apply to anything in your cart.",
+      "not_eligible": "Your cart does not meet the conditions of {code}.",
+      "invalid": "We don’t know that code, or it is no longer valid.",
+      "too_many_attempts": "That’s quite a few codes in a row. Please wait a minute, then try again.",
+      "human_check_required": "Please tick the box below to show you’re not a robot, then try your code again.",
+      "failed": "The code could not be checked. Please try again."
+    },
+    "dropped": {
+      "voucher_covers_nothing": "{codes} no longer applies to anything in your cart and was removed.",
+      "not_eligible": "{codes} was removed: your cart no longer meets its conditions."
+    },
+    "picker": {
+      "trigger": "Use a voucher",
+      "triggerCount": "Use a voucher ({count})",
+      "title": "Your vouchers",
+      "description": "Choose a voucher to use on this cart.",
+      "empty": "You have no vouchers yet.",
+      "loading": "Loading your vouchers",
+      "error": "We couldn’t load your vouchers.",
+      "retry": "Try again",
+      "saveLabel": "Add a voucher code",
+      "savePlaceholder": "Enter a code",
+      "save": "Save",
+      "saved": "{code} is saved to your account.",
+      "saveFailed": {
+        "signed-out": "Sign in to save a voucher.",
+        "invalid": "We don’t know that code, or it is no longer valid.",
+        "already-saved": "That voucher is already on your account.",
+        "not-allowed": "This shop does not let vouchers be saved.",
+        "too-many-attempts": "That’s quite a few codes in a row. Please wait a minute, then try again.",
+        "human-check-required": "Please tick the box below to show you’re not a robot, then try your code again.",
+        "failed": "The voucher could not be saved. Please try again."
+      },
+      "forgetFailed": {
+        "signed-out": "Your sign-in has ended. Sign in again to remove {code}.",
+        "not-allowed": "{code} is from the shop, so it stays on your account.",
+        "failed": "We couldn’t remove {code} just now. Try once more?"
+      }
+    },
+    "card": {
+      "percentOff": "{percent}% off",
+      "amountOff": "{amount} off",
+      "validUntil": "Valid until {date}",
+      "applied": "On your cart",
+      "apply": "Apply",
+      "useInstead": "Use instead",
+      "remove": "Remove",
+      "applyName": "Apply {code}",
+      "useInsteadName": "Use {code} instead",
+      "removeName": "Remove {code}",
+      "takesOff": "Takes {amount} off this cart.",
+      "coversAll": "Covers every item.",
+      "coversSome": "Covers {covered} of {total} items.",
+      "notCovered": "Not covered: {items}.",
+      "replaces": "Replaces {code} on your cart.",
+      "shippingPending": "The delivery discount is applied at checkout.",
+      "blockedLimit": "Your cart already has {limit} vouchers. Remove one to use this.",
+      "blockedOther": "Cannot be used on this cart.",
+      "source": {
+        "staff": "From the shop",
+        "saved": "Saved by you",
+        "welcome": "Welcome gift",
+        "birthday": "Birthday gift"
+      },
+      "blocked": {
+        "voucher_limit_reached": "Your cart already has the most vouchers this shop allows.",
+        "voucher_covers_nothing": "Does not apply to anything in your cart.",
+        "not_eligible": "Your cart does not meet this voucher’s conditions.",
+        "expired": "This voucher has expired."
+      },
+      "forget": "Remove from my account",
+      "forgetName": "Remove from my account: {code}",
+      "forgetTitle": "Remove {code} from your account?",
+      "forgetDescription": "It won’t be in your vouchers any more, and you’ll need the code to add it again.",
+      "forgetConfirm": "Remove voucher",
+      "forgetCancel": "Keep voucher"
+    },
+    "shipping": {
+      "items": "Does not include delivery",
+      "itemsAndShipping": "Includes delivery",
+      "shipping": "Delivery only",
+      "pending": "applied at checkout"
+    },
+    "checkout": {
+      "deliveryDiscount": "Includes {amount} off delivery."
+    }
+  },
+  "express": {
+    "divider": "or",
+    "paypalNotStarted": "PayPal could not be started. Please try again.",
+    "repriced": "Your address changed the total. Take a look, then pay again."
+  },
+  "summary": {
+    "ready": {
+      "today": "Ready today from {time}",
+      "tomorrow": "Ready tomorrow from {time}",
+      "weekday": "Ready {weekday}",
+      "date": "Ready {date}"
+    },
+    "hours": {
+      "closed": "Closed",
+      "dayRange": "{from}–{to}",
+      "timeRange": "{open}–{close}",
+      "spanSeparator": ", "
+    },
+    "dateRange": "{from}–{to}"
+  }
+}

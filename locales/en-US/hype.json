@@ -1,0 +1,21 @@
+{
+  "claim": {
+    "deadHeading": "That link is no longer valid",
+    "wonHeading": "You won",
+    "dead": "This claim link has already been used, or the offer has passed.",
+    "done": "It is in your cart. Check out before the hold runs out.",
+    "held": "Your pair is held under {{variant}}.",
+    "claimWithin": "Claim within",
+    "expired": "The claim window has closed.",
+    "cta": "Add to cart",
+    "failed": "Could not claim that. Please try again."
+  },
+  "unsubscribe": {
+    "heading": "Leave the list",
+    "dead": "This link is missing its token, so we cannot tell which list to take you off.",
+    "done": "You are off the list. We will not email you about this again.",
+    "intro": "We will stop emailing you about this launch.",
+    "cta": "Unsubscribe",
+    "failed": "Could not take you off the list."
+  }
+}

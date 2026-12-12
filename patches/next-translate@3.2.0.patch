@@ -1,0 +1,65 @@
+diff --git a/lib/cjs/AppDirI18nProvider.js b/lib/cjs/AppDirI18nProvider.js
+--- a/lib/cjs/AppDirI18nProvider.js
++++ b/lib/cjs/AppDirI18nProvider.js
+@@ -2,8 +2,20 @@
+ 'use client';
+ Object.defineProperty(exports, "__esModule", { value: true });
+ function AppDirI18nProvider(_a) {
+-    var lang = _a.lang, _b = _a.namespaces, namespaces = _b === void 0 ? {} : _b, config = _a.config, children = _a.children;
+-    globalThis.__NEXT_TRANSLATE__ = { lang: lang, namespaces: namespaces, config: config };
++    var lang = _a.lang, _b = _a.namespaces, namespaces = _b === void 0 ? {} : _b, config = _a.config, children = _a.children, fallback = _a.fallback;
++    // paakd (B561): every segment's provider sets this one global as it
++    // renders, and the last one decides the words of what renders after it.
++    // A segment that gets no `lang` (the root layout, a loading or not-found
++    // boundary) is handed the default locale on a fresh worker, and rendered
++    // after the page it put the page's language and namespaces away. Such a
++    // `fallback` provider only fills an empty global. Any other keeps what is
++    // there for its language and adds its own; another language starts again.
++    var previous = globalThis.__NEXT_TRANSLATE__;
++    var locales = (config && config.locales) || [];
++    if (fallback && previous && locales.indexOf(previous.lang) !== -1)
++        return children;
++    var kept = previous && previous.lang === lang && previous.namespaces ? previous.namespaces : {};
++    globalThis.__NEXT_TRANSLATE__ = { lang: lang, namespaces: Object.assign({}, kept, namespaces), config: config };
+     return children;
+ }
+ exports.default = AppDirI18nProvider;
+diff --git a/lib/esm/AppDirI18nProvider.js b/lib/esm/AppDirI18nProvider.js
+--- a/lib/esm/AppDirI18nProvider.js
++++ b/lib/esm/AppDirI18nProvider.js
+@@ -1,6 +1,18 @@
+ 'use client';
+ export default function AppDirI18nProvider(_a) {
+-    var lang = _a.lang, _b = _a.namespaces, namespaces = _b === void 0 ? {} : _b, config = _a.config, children = _a.children;
+-    globalThis.__NEXT_TRANSLATE__ = { lang: lang, namespaces: namespaces, config: config };
++    var lang = _a.lang, _b = _a.namespaces, namespaces = _b === void 0 ? {} : _b, config = _a.config, children = _a.children, fallback = _a.fallback;
++    // paakd (B561): every segment's provider sets this one global as it
++    // renders, and the last one decides the words of what renders after it.
++    // A segment that gets no `lang` (the root layout, a loading or not-found
++    // boundary) is handed the default locale on a fresh worker, and rendered
++    // after the page it put the page's language and namespaces away. Such a
++    // `fallback` provider only fills an empty global. Any other keeps what is
++    // there for its language and adds its own; another language starts again.
++    var previous = globalThis.__NEXT_TRANSLATE__;
++    var locales = (config && config.locales) || [];
++    if (fallback && previous && locales.indexOf(previous.lang) !== -1)
++        return children;
++    var kept = previous && previous.lang === lang && previous.namespaces ? previous.namespaces : {};
++    globalThis.__NEXT_TRANSLATE__ = { lang: lang, namespaces: Object.assign({}, kept, namespaces), config: config };
+     return children;
+ }
+diff --git a/package.json b/package.json
+--- a/package.json
++++ b/package.json
+@@ -95,6 +95,11 @@
+       "types": "./context.d.ts",
+       "import": "./lib/esm/context.js",
+       "require": "./lib/cjs/context.js"
++    },
++    "./transCore": {
++      "types": "./transCore.d.ts",
++      "import": "./lib/esm/transCore.js",
++      "require": "./lib/cjs/transCore.js"
+     },
+     "./createTranslation": {
+       "types": "./createTranslation.d.ts",

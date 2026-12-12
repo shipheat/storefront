@@ -1,0 +1,722 @@
+{
+  "en-GB": "Englisch (en-GB)",
+  "nl-NL": "Niederländisch (nl-NL)",
+  "de-DE": "Deutsch (de-DE)",
+  "en-US": "Englisch (en-US)",
+  "headerLoginIcon": "Zur Anmeldung",
+  "headerWhishlistIcon": "Wunschzettel",
+  "headerAccountIcon": "Konto",
+  "headerCartIcon": "Einkaufswagen",
+  "loading": "Laden...",
+  "productCard": {
+    "productReviews": "(<link>{{count}} Bewertung</link>)",
+    "addToCart": "In den Warenkorb",
+    "peopleHaveThisInTheirCart_one": "{{count}} Person hat das im Warenkorb",
+    "peopleHaveThisInTheirCart_other": "{{count}} Personen haben das im Warenkorb"
+  },
+  "footer": {
+    "copyRight": "© {{storeName}} {{copyRightDate}}. Alle Rechte vorbehalten.",
+    "serviceProvided": "Dienstleistungen erbracht von",
+    "customerServiceContact": "Kundenservice Kontakt",
+    "shopByCategories": "Shop nach Kategorien",
+    "connectWithUs": "Verbinde dich mit uns",
+    "paymentTypes": "Zahlungsarten",
+    "navLinks": "Links",
+    "newsletterTitle": "Bleib auf dem Laufenden",
+    "newsletterText": "Neuigkeiten, Angebote und Geschichten direkt in dein Postfach.",
+    "cookieSettings": "Cookie-Einstellungen"
+  },
+  "recommended": {
+    "needsOwnPage": "Füge {title} auf der eigenen Seite hinzu — dafür wird zuerst eine Zeit oder ein Empfänger benötigt.",
+    "forYou": "Für dich ausgewählt",
+    "popular": "Beliebt"
+  },
+  "digital": {
+    "note": {
+      "title": "Lieferung als Download",
+      "body": "Deine Datei steht zum Download bereit, sobald deine Zahlung eingegangen ist. Den Link schicken wir dir per E-Mail."
+    },
+    "confirmation": {
+      "emailedWithLink": "Wir haben deine Bestätigung und deinen Download-Link an {email} geschickt.",
+      "emailedLinkFollows": "Wir haben deine Bestätigung an {email} geschickt. Dein Download-Link folgt per E-Mail, sobald deine Zahlung bestätigt ist.",
+      "downloads": "Deine Downloads"
+    }
+  },
+  "reviews": {
+    "voteFailed": "Wir konnten deine Stimme gerade nicht zählen. Bitte versuche es erneut.",
+    "posted": "Danke — deine Bewertung ist veröffentlicht.",
+    "postedPending": "Danke — deine Bewertung wartet auf Prüfung und erscheint, sobald der Shop sie freigibt.",
+    "updated": "Deine Bewertung ist aktualisiert.",
+    "updatedPending": "Deine Änderungen sind gespeichert und warten auf Prüfung.",
+    "deleted": "Deine Bewertung ist gelöscht.",
+    "confirmDelete": "Deine Bewertung löschen? Das kann nicht rückgängig gemacht werden.",
+    "errors": {
+      "already_reviewed": "Du hast dieses Produkt bereits bewertet.",
+      "purchase_required": "Dieser Shop nimmt Bewertungen nur von Kundinnen und Kunden an, die das Produkt gekauft haben.",
+      "not_found": "Diese Bewertung gibt es nicht mehr.",
+      "invalid": "Prüfe deine Sternebewertung und schreibe mindestens einen Satz.",
+      "failed": "Wir konnten deine Bewertung gerade nicht speichern. Bitte versuche es erneut."
+    },
+    "photoErrors": {
+      "empty": "Wähle zuerst ein Foto.",
+      "too_many": "Eine Bewertung kann bis zu 5 Fotos haben.",
+      "wrong_type": "Fotos müssen JPEG-, PNG-, WebP- oder GIF-Bilder sein.",
+      "too_large": "Jedes Foto darf höchstens 10 MB groß sein.",
+      "failed": "Deine Fotos konnten nicht hochgeladen werden. Versuche es erneut oder veröffentliche ohne Fotos."
+    },
+    "account": {
+      "heading": "Deine Bewertungen",
+      "count": "{{count}} Bewertungen",
+      "empty": "Du hast noch nichts bewertet.",
+      "failed": "Wir konnten deine Bewertungen gerade nicht laden. Bitte versuche es erneut.",
+      "viewProduct": "Auf der Produktseite ansehen",
+      "pending": "Wartet auf Prüfung",
+      "approved": "Veröffentlicht",
+      "rejected": "Nicht veröffentlicht",
+      "pagination": "Bewertungsseiten",
+      "previous": "Zurück",
+      "next": "Weiter",
+      "goToPage": "Seite {{page}}"
+    }
+  },
+  "humanCheck": {
+    "legend": "Bestätige, dass du ein Mensch bist",
+    "hint": "Eine kurze Prüfung hält Bots fern. Meist läuft sie von selbst durch.",
+    "verifying": "Wird geprüft…",
+    "passed": "Danke, du bist verifiziert.",
+    "failed": "Wir konnten nicht bestätigen, dass du ein Mensch bist.",
+    "retry": "Erneut versuchen"
+  },
+  "supportView": {
+    "claim": {
+      "heading": "Support-Ansicht öffnen",
+      "hint": "Sie sehen den Shop fünfzehn Minuten lang so, wie diese Kundin oder dieser Kunde ihn sieht. Alles, was Geld bewegt oder das Konto ändert, bleibt deren Sache.",
+      "submit": "Support-Ansicht öffnen",
+      "invalid-link": "Dieser Link wurde bereits verwendet oder ist abgelaufen. Starten Sie eine neue Support-Ansicht in der Verwaltung.",
+      "unavailable": "Die Support-Ansicht konnte gerade nicht geöffnet werden. Versuchen Sie es erneut."
+    },
+    "banner": {
+      "region": "Support-Ansicht",
+      "staff": "Unser Support-Team",
+      "viewing": "{staff} sieht das Konto von {customer} ein.",
+      "remaining": "noch {time}",
+      "expired": "Die Zeit ist abgelaufen — diese Ansicht ist beendet.",
+      "end": "Support-Ansicht beenden"
+    }
+  },
+  "compare": {
+    "checkbox": "Vergleichen",
+    "bar": {
+      "compare": "Vergleichen ({count})",
+      "clear": "Leeren",
+      "remove": "{title} entfernen",
+      "emptySlot": "Leerer Vergleichsplatz",
+      "full": "Du kannst bis zu {max} Produkte vergleichen. Entferne eines, um ein weiteres hinzuzufügen."
+    },
+    "page": {
+      "heading": "Produkte vergleichen",
+      "specification": "Spezifikation",
+      "empty": "Noch nichts zu vergleichen. Markiere „Vergleichen“ bei bis zu vier Produkten.",
+      "browse": "Produkte ansehen",
+      "one": "Füge ein weiteres Produkt zum Vergleichen hinzu.",
+      "add": "In den Warenkorb",
+      "adding": "Wird hinzugefügt…",
+      "choose": "Optionen wählen",
+      "remove": "Entfernen",
+      "added": "{title} wurde in deinen Warenkorb gelegt.",
+      "failed": "Das hat nicht geklappt. Bitte versuche es erneut."
+    }
+  },
+  "productDepth": {
+    "family": "Mehr aus der {name}-Familie",
+    "stories": "Geschichten",
+    "readMore": "Weiterlesen",
+    "tags": "Schlagwörter"
+  },
+  "productQuestions": {
+    "heading": "Fragen und Antworten",
+    "ask": "Frage stellen",
+    "empty": "Zu diesem Produkt wurde noch nichts gefragt.",
+    "loadMore": "Weitere Fragen anzeigen",
+    "official": "Offizielle Antwort",
+    "verifiedBuyer": "Verifizierter Käufer",
+    "pending": "Wartet auf Veröffentlichung — wir prüfen jede Frage vorher.",
+    "unanswered": "Noch keine Antwort.",
+    "askedBy": "{name} fragte am {date}",
+    "askedOn": "Gefragt am {date}",
+    "answered": "Beantwortet am {date}",
+    "countOne": "{count} Frage",
+    "countOther": "{count} Fragen",
+    "asked": "Danke — deine Frage erscheint, sobald wir sie geprüft haben.",
+    "askFailed": "Wir konnten deine Frage nicht senden. Bitte versuche es erneut.",
+    "rateLimited": "Gerade wurden zu viele Fragen gestellt. Bitte versuche es später erneut.",
+    "humanCheck": "Bestätige, dass du ein Mensch bist, und sende deine Frage erneut.",
+    "invalid": "Prüfe deine Frage und deine E-Mail-Adresse und versuche es erneut.",
+    "voteFailed": "Wir konnten deine Stimme nicht speichern. Bitte versuche es erneut.",
+    "loadFailed": "Wir konnten keine weiteren Fragen laden. Bitte versuche es erneut.",
+    "form": {
+      "body": "Deine Frage",
+      "bodyPlaceholder": "Was möchtest du über dieses Produkt wissen?",
+      "bodyRequired": "Schreibe deine Frage (mindestens 10 Zeichen)",
+      "email": "E-Mail-Adresse",
+      "emailPlaceholder": "du@beispiel.de",
+      "emailRequired": "Wir brauchen eine Adresse, an die wir die Antwort senden",
+      "emailInvalid": "Prüfe die E-Mail-Adresse",
+      "notice": "Fragen und Antworten werden auf dieser Seite veröffentlicht. Wir prüfen jede Frage, bevor sie erscheint.",
+      "submit": "Frage senden",
+      "cancel": "Abbrechen",
+      "remaining": "Noch {count} Zeichen"
+    }
+  },
+  "guidedFinder": {
+    "step": "Frage {step} von {total}",
+    "back": "Zurück",
+    "next": "Weiter",
+    "finish": "{count} Produkte ansehen",
+    "skip": "Frage überspringen",
+    "optionCount": "{count} passend",
+    "matchCount": "Bisher passen {count} Produkte",
+    "results": "Deine Treffer",
+    "restart": "Neu beginnen",
+    "failed": "Die nächste Frage konnte nicht geladen werden.",
+    "retry": "Erneut versuchen"
+  },
+  "productPage": {
+    "rafflesUnavailable": "Die Anmeldung zur Verlosung ist im Moment pausiert.",
+    "preordersUnavailable": "Vorbestellungen sind im Moment pausiert.",
+    "overview": "Überblick",
+    "specs": "Technische Daten",
+    "components": "Komponenten",
+    "geometry": "Geometrie",
+    "accessories": "Vervollständige dein Setup",
+    "delivery": "Lieferung und Rückgabe",
+    "faq": "Häufige Fragen",
+    "similar": "Das könnte dir auch gefallen",
+    "recentlyViewed": "Zuletzt angesehen",
+    "anchors": {
+      "overview": "Überblick",
+      "specs": "Daten",
+      "reviews": "Bewertungen",
+      "accessories": "Passt gut dazu",
+      "delivery": "Lieferung"
+    },
+    "scene": {
+      "added": "Zum Warenkorb hinzugefügt",
+      "failed": "Wir konnten das nicht zu deinem Warenkorb hinzufügen",
+      "cartHeading": "Dein Warenkorb ({count})",
+      "entered": "Du nimmst an der Verlosung teil",
+      "notified": "Wir schreiben dir, sobald der Artikel wieder da ist"
+    },
+    "reviewSort": {
+      "recent": "Neueste",
+      "helpful": "Hilfreichste",
+      "rating_desc": "Beste Bewertung",
+      "rating_asc": "Schlechteste Bewertung"
+    },
+    "sizeAdvice": {
+      "yourSize": "Deine Größe: {label}",
+      "trySize": "Probiere {label}",
+      "select": "Größe {label} wählen",
+      "basedOn": "Basierend auf {count} früheren Bestellungen ({level})",
+      "runsSmall": "Fällt klein aus",
+      "runsLarge": "Fällt groß aus",
+      "trueToSize": "Größengetreu",
+      "sample": "aus {count} Bestellungen"
+    },
+    "sizeGuide": {
+      "title": "Größenhilfe",
+      "description": "Die Größen, in denen es {title} gibt, und wie es passt.",
+      "sizes": "Größen",
+      "fit": "Passform"
+    },
+    "buyBox": {
+      "colour": "Farbe",
+      "reviews": {
+        "one": "{count} Bewertung",
+        "other": "{count} Bewertungen"
+      },
+      "addToCart": "In den Warenkorb",
+      "selectSize": "Größe wählen",
+      "comingSoon": "Bald erhältlich",
+      "soldOut": "Ausverkauft",
+      "notify": "Benachrichtige mich",
+      "notifyEmail": "E-Mail",
+      "notifyPlaceholder": "du@beispiel.de",
+      "notifySubmit": "Benachrichtige mich, wenn wieder da",
+      "notifyInvalid": "Gib eine gültige E-Mail-Adresse ein",
+      "compare": "Vergleichen",
+      "configure": "Anpassen",
+      "hypeCap": {
+        "one": "Max. {count} pro Kunde",
+        "other": "Max. {count} pro Kunde"
+      },
+      "hypeHold": "Für dich reserviert",
+      "price": {
+        "from": "Ab",
+        "youSave": "Du sparst",
+        "inclTax": "inkl. MwSt.",
+        "exclTax": "zzgl. MwSt.",
+        "unavailable": "Preis nicht verfügbar"
+      },
+      "availability": {
+        "in_stock": "Auf Lager",
+        "low_stock": "Nur noch wenige",
+        "low_stock_count": "Nur noch {count} übrig",
+        "coming_soon": "Bald erhältlich",
+        "sold_out": "Ausverkauft",
+        "preorder": "Vorbestellung",
+        "notify": "Benachrichtige mich"
+      },
+      "sizeSelector": {
+        "legend": "Größe",
+        "help": "Welche Größe passt mir?"
+      },
+      "quantity": {
+        "quantity": "Menge",
+        "decrease": "Menge verringern",
+        "increase": "Menge erhöhen"
+      },
+      "rating": {
+        "outOf": "{value} von {max}"
+      },
+      "delivery": {
+        "shipping": "Lieferung",
+        "returns": "Rückgabe",
+        "warranty": "Garantie",
+        "financing": "Finanzierung",
+        "returnsLink": "Rückgabebedingungen lesen"
+      },
+      "preorder": {
+        "chargedNow": "Jetzt bezahlt, Versand um den {date}",
+        "undatedNow": "Jetzt bezahlt, Versand sobald Ware eintrifft"
+      },
+      "earn": {
+        "earn": {
+          "one": "Sammle {count} Punkt",
+          "other": "Sammle {count} Punkte"
+        }
+      },
+      "notifyMe": {
+        "launchTitle": "Launch-Benachrichtigung erhalten",
+        "restockTitle": "Sag mir Bescheid, wenn es wieder da ist",
+        "email": "E-Mail",
+        "placeholder": "du@beispiel.de",
+        "submit": "Benachrichtige mich",
+        "consent": "Ja, benachrichtige mich dazu. Ich kann mich jederzeit wieder abmelden.",
+        "invalid": "Gib eine gültige E-Mail-Adresse ein",
+        "joined": "Du stehst auf der Liste — wir schreiben dir einmal.",
+        "already": "Diese Adresse steht bereits auf der Liste.",
+        "error": "Das hat nicht geklappt. Bitte versuche es erneut."
+      },
+      "raffle": {
+        "title": "Verlosung",
+        "upcoming": "Teilnahme bald möglich",
+        "open": "Teilnahme endet in",
+        "entered": "Du bist dabei — wir schreiben dir nach der Ziehung.",
+        "won": "Du hast gewonnen — sichere ihn dir innerhalb von",
+        "lost": "Diesmal nicht. Danke fürs Mitmachen.",
+        "closed": "Diese Verlosung ist beendet.",
+        "email": "E-Mail",
+        "placeholder": "du@beispiel.de",
+        "submit": "An der Verlosung teilnehmen",
+        "invalid": "Gib eine gültige E-Mail-Adresse ein",
+        "claim": "Dein Paar sichern"
+      },
+      "countdownStarts": {
+        "minutes": "Beginnt in {count} Minuten",
+        "seconds": "Beginnt in {count} Sekunden",
+        "elapsed": "Beginnt jetzt"
+      },
+      "countdownHold": {
+        "minutes": "Noch {count} Min. zum Bestätigen",
+        "seconds": "Noch {count} Sekunden zum Bestätigen",
+        "elapsed": "Deine Reservierung ist abgelaufen"
+      },
+      "giftCard": {
+        "amount": "Betrag",
+        "custom": "Anderer Betrag",
+        "customAmount": "Betrag",
+        "email": "E-Mail des Empfängers",
+        "emailPlaceholder": "empfaenger@beispiel.de",
+        "name": "Name des Empfängers",
+        "message": "Nachricht",
+        "messagePlaceholder": "Schreib etwas (optional)",
+        "deliverAt": "Senden am",
+        "deliverAtHelp": "Leer lassen, um sie zu senden, sobald die Bestellung bezahlt ist.",
+        "submit": "In den Warenkorb",
+        "invalidEmail": "Gib eine gültige E-Mail-Adresse ein",
+        "outOfRange": "Wähle einen Betrag zwischen {min} und {max}",
+        "optional": "(optional)"
+      }
+    },
+    "deliveryPromise": {
+      "free": "Kostenlose Lieferung",
+      "paid": "Lieferung {price}",
+      "line": "{cost} · Zustellung {window} ({country})",
+      "unserved": "In dieses Land liefern wir noch nicht: {country}",
+      "dependsOnAddress": "Ob wir liefern, hängt von deiner Adresse ab: {country}",
+      "freeOver": "Kostenlose Lieferung bei Bestellungen über {amount}",
+      "conditional": "{cost} bei Bestellungen über {amount}",
+      "conditionalItems": "{cost} ab {count} Artikeln",
+      "conditionalBoth": "{cost} bei Bestellungen über {amount} ab {count} Artikeln",
+      "changeCountry": "{country} — Land ändern",
+      "loading": "Lieferung wird geprüft…",
+      "error": "Wir konnten die Lieferung gerade nicht prüfen.",
+      "range": "{from} – {to}",
+      "within": "bestelle innerhalb von {hours} Std. {minutes} Min.",
+      "by": "bestelle bis {weekday} {time} {zone}"
+    },
+    "gallery": {
+      "thumbnails": "Produktbilder",
+      "position": "Bild {index} von {total}",
+      "open": "Bild {index} von {total} im Vollbild öffnen",
+      "thumbnail": "Bild {index} von {total} anzeigen",
+      "thumbnailRole": "Bild {index} von {total} anzeigen, {role}",
+      "positionRole": "Bild {index} von {total}, {role}",
+      "video": "Video {index} von {total} anzeigen: {title}",
+      "positionVideo": "Video {index} von {total}: {title}",
+      "play": "{title} abspielen",
+      "viewerFailed": "Die Fotoansicht konnte nicht geöffnet werden. Prüfe deine Verbindung und versuche es noch einmal.",
+      "viewerRetry": "Erneut versuchen",
+      "viewerClose": "Schließen",
+      "roles": {
+        "in_scale": "Im Größenvergleich",
+        "on_model": "Am Model",
+        "detail": "Detail",
+        "lifestyle": "Im Einsatz"
+      }
+    },
+    "anchorNav": {
+      "nav": "Auf dieser Seite"
+    },
+    "stickyCartBar": {
+      "region": "Schnell hinzufügen",
+      "addToCart": "In den Warenkorb"
+    },
+    "geometryTable": {
+      "caption": "Rahmengeometrie",
+      "measure": "Maß",
+      "unit": "Einheiten"
+    },
+    "boughtTogether": {
+      "heading": "Wird oft zusammen gekauft",
+      "addSelected": "Auswahl hinzufügen"
+    },
+    "reviews": {
+      "heading": "Bewertungen",
+      "write": "Bewertung schreiben",
+      "loadMore": "Weitere Bewertungen anzeigen",
+      "empty": "Noch keine Bewertungen — schreib die erste.",
+      "withPhotos": "Mit Fotos",
+      "verified": "Verifizierte Käufe",
+      "stars": {
+        "one": "{count} Stern",
+        "other": "{count} Sterne"
+      },
+      "clearAll": "Alle löschen",
+      "matching": {
+        "one": "{count} Bewertung",
+        "other": "{count} Bewertungen"
+      },
+      "noMatch": "Keine Bewertungen passen zu diesen Filtern.",
+      "clearFilters": "Filter löschen",
+      "photos": "Kundenfotos",
+      "seeAllPhotos": "Alle {count} Bewertungen mit Fotos ansehen",
+      "openStripPhoto": "Kundenfoto {index} von {total} von {author} öffnen",
+      "sortBy": "Sortieren nach",
+      "removeFilter": "{label} entfernen",
+      "summary": {
+        "reviews": {
+          "one": "{count} Bewertung",
+          "other": "{count} Bewertungen"
+        },
+        "bar": {
+          "one": "{count} Stern",
+          "other": "{count} Sterne"
+        },
+        "filterBar": {
+          "one": "Die {count} Bewertung mit {stars} Sternen anzeigen",
+          "other": "Die {count} Bewertungen mit {stars} Sternen anzeigen"
+        },
+        "outOf": "{value} von {max}"
+      },
+      "card": {
+        "verified": "Verifizierter Kauf",
+        "pros": "Vorteile",
+        "cons": "Nachteile",
+        "fitTooSmall": "Fällt klein aus",
+        "fitTrueToSize": "Größengerecht",
+        "fitTooLarge": "Fällt groß aus",
+        "reply": "Antwort von {author}",
+        "replyAnonymous": "Antwort des Shops",
+        "photos": "Fotos von {author}",
+        "openPhoto": "Foto {index} von {total} von {author} öffnen",
+        "outOf": "{value} von {max}",
+        "erased": "Gelöscht",
+        "anonymous": "Anonym"
+      },
+      "myReview": {
+        "mine": "Deine Bewertung",
+        "pending": "Wartet auf Freigabe",
+        "rejected": "Nicht veröffentlicht",
+        "edit": "Bearbeiten",
+        "delete": "Löschen"
+      },
+      "helpful": {
+        "vote": "Hilfreich",
+        "count": {
+          "one": "{count} Person fand das hilfreich",
+          "other": "{count} Personen fanden das hilfreich"
+        }
+      },
+      "photoViewer": {
+        "caption": "{author} · {rating} von 5",
+        "position": "Foto {index} von {total}",
+        "failed": "Die Fotoansicht konnte nicht geöffnet werden. Prüfe deine Verbindung und versuche es noch einmal.",
+        "retry": "Erneut versuchen",
+        "close": "Schließen"
+      },
+      "writeForm": {
+        "rating": "Deine Bewertung",
+        "star": "{count} Stern",
+        "stars": "{count} Sterne",
+        "title": "Überschrift",
+        "titlePlaceholder": "Fass es in wenigen Worten zusammen",
+        "body": "Dein Erfahrungsbericht",
+        "bodyPlaceholder": "Wofür hast du es gekauft, und wie hat es sich bewährt?",
+        "fit": "Wie fällt die Größe aus?",
+        "fitTooSmall": "Fällt klein aus",
+        "fitTrueToSize": "Größengerecht",
+        "fitTooLarge": "Fällt groß aus",
+        "submit": "Bewertung veröffentlichen",
+        "save": "Änderungen speichern",
+        "cancel": "Abbrechen",
+        "verified": "Verifizierter Kauf — wir sehen diese Bestellung in deinem Konto.",
+        "ratingRequired": "Wähle eine Bewertung",
+        "bodyRequired": "Schreib mindestens einen Satz",
+        "photos": "Fotos",
+        "optional": "(optional)",
+        "photosHint": "Bis zu {count} Fotos — JPEG, PNG, WebP oder GIF, je 10 MB.",
+        "photosTooMany": "Du kannst bis zu {count} Fotos hinzufügen.",
+        "photosWrongType": "{name} ist kein JPEG-, PNG-, WebP- oder GIF-Bild.",
+        "photosTooLarge": "{name} ist größer als 10 MB.",
+        "removePhoto": "{name} entfernen",
+        "currentPhotos": "Deine aktuellen Fotos",
+        "removeCurrentPhoto": "Foto {index} entfernen"
+      }
+    },
+    "deliveryReturns": {
+      "free": "Kostenlose Lieferung",
+      "freeOver": "Kostenlose Lieferung bei Bestellungen über {amount}"
+    },
+    "save": {
+      "save": "{product} merken",
+      "remove": "{product} vom Wunschzettel entfernen",
+      "saveText": "Merken",
+      "savedText": "Gemerkt",
+      "failed": "Das hat nicht geklappt – versuch es noch einmal"
+    }
+  },
+  "listingTile": {
+    "compare": "Vergleichen",
+    "configure": "Konfigurieren",
+    "price": {
+      "from": "Ab",
+      "youSave": "Du sparst",
+      "unavailable": "Preis nicht verfügbar"
+    }
+  },
+  "listing": {
+    "results": "Produkte",
+    "editorial": "Weiterlesen",
+    "guides": "Ratgeber",
+    "header": {
+      "filters": "Filter ({count})",
+      "filtersEmpty": "Filter",
+      "grid": "Rasteransicht",
+      "list": "Listenansicht",
+      "view": "Ansicht",
+      "items": {
+        "one": "{count} Artikel",
+        "other": "{count} Artikel"
+      },
+      "sortBy": "Sortieren nach"
+    },
+    "filters": {
+      "heading": "Filter",
+      "help": "Welche Größe passt mir?",
+      "price": {
+        "min": "Mindestpreis",
+        "max": "Höchstpreis"
+      },
+      "rating": {
+        "option": {
+          "one": "{stars} Stern und mehr",
+          "other": "{stars} Sterne und mehr"
+        },
+        "andUp": "und mehr",
+        "count": {
+          "one": "{count} Produkt",
+          "other": "{count} Produkte"
+        }
+      },
+      "seeMore": "Mehr anzeigen ({count})",
+      "seeLess": "Weniger anzeigen"
+    },
+    "chips": {
+      "reset": "Zurücksetzen",
+      "remove": "{label} entfernen"
+    },
+    "sheet": {
+      "heading": "Filter",
+      "reset": "Zurücksetzen",
+      "show": {
+        "one": "{count} Ergebnis anzeigen",
+        "other": "{count} Ergebnisse anzeigen"
+      }
+    },
+    "seeMore": {
+      "progress": "{shown} von {total} Produkten",
+      "more": "Weitere Produkte anzeigen"
+    },
+    "sort": {
+      "featured": "Empfohlen",
+      "price_asc": "Preis: aufsteigend",
+      "price_desc": "Preis: absteigend",
+      "newest": "Neueste",
+      "top_rated": "Am besten bewertet",
+      "best_selling": "Bestseller"
+    }
+  },
+  "regionSwitch": {
+    "trigger": "Region und Währung ändern",
+    "title": "Region und Währung",
+    "description": "Preise, Versand und Zahlung richten sich nach der Region, in der du einkaufst.",
+    "confirmIntro": "Der Wechsel zu {region} ändert deinen Warenkorb:",
+    "unsellable": "{title} wird dort nicht verkauft und wird entfernt",
+    "untitled": "Ein Artikel",
+    "dropsDelivery": "Du wählst den Versand erneut",
+    "dropsCredit": "Ein Gutschein oder Guthaben in der alten Währung wird entfernt",
+    "confirm": "Region wechseln",
+    "cancel": "Hier bleiben",
+    "failed": "Die Region konnte nicht geändert werden. Bitte versuche es erneut."
+  },
+  "addressHelp": {
+    "label": "Adresse finden",
+    "placeholder": "Straße oder Postleitzahl eingeben",
+    "loading": "Suche…",
+    "noResults": "Keine Treffer. Gib die Adresse unten selbst ein.",
+    "title": "Adresse prüfen",
+    "description": "Wir haben eine leicht abweichende Version dieser Adresse gefunden.",
+    "yours": "Deine Eingabe",
+    "theirs": "Unser Vorschlag",
+    "accept": "Vorschlag übernehmen",
+    "keepMine": "Meine Eingabe behalten",
+    "unknown": "Wir konnten diese Adresse nicht prüfen. Du kannst mit deiner Eingabe fortfahren.",
+    "fields": {
+      "address1": "Adresse",
+      "city": "Ort",
+      "province": "Bundesland",
+      "postalCode": "Postleitzahl",
+      "countryCode": "Land"
+    }
+  },
+  "access": {
+    "refused": {
+      "signed-out": "Melde dich an, um dies zu tun.",
+      "support-view": "Das kann nur die Kundin oder der Kunde selbst tun, nicht die Support-Ansicht.",
+      "unavailable": "Dein Konto konnte gerade nicht geprüft werden. Lade die Seite neu, um es erneut zu versuchen.",
+      "not-allowed": "Mit deinem Konto ist dies nicht möglich."
+    }
+  },
+  "notFound": {
+    "title": "Diese Seite gibt es nicht",
+    "body": "Der Link ist vielleicht veraltet, oder die Seite ist umgezogen.",
+    "home": "Zurück zum Shop"
+  },
+  "navigation": {
+    "viewAll": "Alle {{name}} ansehen",
+    "searchPlaceholder": "Im Shop suchen",
+    "book": "Termin buchen",
+    "utility": {
+      "help": "Hilfe",
+      "trackOrder": "Bestellung verfolgen",
+      "giftCardBalance": "Geschenkkarten-Guthaben",
+      "contact": "Kontakt"
+    }
+  },
+  "preview": {
+    "draft": "Entwurfsvorschau: Du siehst unveröffentlichte Inhalte.",
+    "checkoutExtension": {
+      "message": "Du siehst eine Vorschau von {title}, Version {version}. Nur du kannst sie sehen."
+    },
+    "exit": "Vorschau beenden"
+  },
+  "error": {
+    "title": "Etwas ist schiefgelaufen",
+    "body": "Bitte versuche es erneut.",
+    "retry": "Erneut versuchen",
+    "home": "Startseite",
+    "reference": "Referenz: {{reference}}"
+  },
+  "home": {
+    "heroCta": "Jetzt einkaufen",
+    "heroRegion": "Höhepunkte",
+    "heroPause": "Dias pausieren",
+    "heroPlay": "Dias abspielen",
+    "heroPreviousSlide": "Vorheriges Dia",
+    "heroNextSlide": "Nächstes Dia",
+    "heroGoToSlide": "Zu Dia {number}",
+    "heroSlidePosition": "Dia {current} von {total}",
+    "heroSlide": "Dia {current} von {total}",
+    "heroProgress": "Diafortschritt",
+    "categoriesTitle": "Nach Kategorie einkaufen",
+    "productsTitle": "Unsere Produkte",
+    "bookCta": "Termin buchen",
+    "bookingTitle": "Zeit für dich",
+    "bookingText": "Wähle eine Behandlung und eine Zeit, die dir passt. Das geht ganz schnell.",
+    "bookingAll": "Alle Behandlungen",
+    "bookingBook": "Buchen",
+    "bookingDurationRange": "{min} – {max}",
+    "dealCta": "Ansehen"
+  },
+  "newsletterForm": {
+    "email": "E-Mail",
+    "placeholder": "du@beispiel.de",
+    "submit": "Anmelden",
+    "invalid": "Diese E-Mail-Adresse sieht nicht ganz richtig aus. Prüfst du sie noch einmal?",
+    "success": "Danke — schau in dein Postfach und bestätige deine Anmeldung.",
+    "error": "Das hat nicht geklappt. Versuchst du es noch einmal?",
+    "consentRequired": "Setz das Häkchen, um weiterzumachen"
+  },
+  "checkoutChrome": {
+    "skipToContent": "Zum Inhalt springen",
+    "backToCart": "Zurück zum Einkaufswagen, {count} Artikel",
+    "backToShop": "Zurück zu {{shop}}",
+    "legal": "Rechtliches"
+  },
+  "cookieBanner": {
+    "region": "Cookie-Hinweis",
+    "ok": "OK",
+    "acceptAll": "Alle akzeptieren",
+    "rejectAll": "Alle ablehnen",
+    "choose": "Cookies auswählen",
+    "save": "Meine Auswahl speichern",
+    "choicesTitle": "Wähle, welche Cookies wir verwenden dürfen",
+    "necessary": "Notwendig",
+    "necessaryHelp": "Halten deinen Warenkorb, den Checkout und deine Anmeldung am Laufen. Immer an.",
+    "analytics": "Analyse",
+    "analyticsHelp": "Zeigen uns, wie der Shop genutzt wird, damit wir ihn verbessern und dir Passendes zeigen können.",
+    "marketing": "Marketing",
+    "marketingHelp": "Informieren Werbepartner über deinen Besuch und deine Einkäufe, um Anzeigen zu messen und anzupassen."
+  },
+  "checkoutExtensions": {
+    "panBlocked": "Kartendaten gehören nur in das Zahlungsformular."
+  },
+  "termsNotice": {
+    "region": "Aktualisierte Bedingungen",
+    "message": "Wir haben unsere {documents} aktualisiert. Wenn du weitermachst, stimmst du der neuesten Fassung zu.",
+    "dismiss": "Hinweis schließen",
+    "newTab": "(öffnet in einem neuen Tab)"
+  }
+}

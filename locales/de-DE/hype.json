@@ -1,0 +1,21 @@
+{
+  "claim": {
+    "deadHeading": "Dieser Link ist nicht mehr gültig",
+    "wonHeading": "Du hast gewonnen",
+    "dead": "Dieser Link wurde schon verwendet, oder das Angebot ist vorbei.",
+    "done": "Er liegt in deinem Warenkorb. Bestelle, bevor die Reservierung abläuft.",
+    "held": "Dein Paar ist unter {{variant}} für dich reserviert.",
+    "claimWithin": "Einlösen innerhalb von",
+    "expired": "Die Frist zum Einlösen ist abgelaufen.",
+    "cta": "In den Warenkorb",
+    "failed": "Das konnte nicht eingelöst werden. Bitte versuche es erneut."
+  },
+  "unsubscribe": {
+    "heading": "Von der Liste abmelden",
+    "dead": "Diesem Link fehlt sein Token, darum wissen wir nicht, von welcher Liste wir dich abmelden sollen.",
+    "done": "Du bist von der Liste abgemeldet. Wir schreiben dir dazu keine E-Mails mehr.",
+    "intro": "Wir schicken dir zu diesem Launch keine E-Mails mehr.",
+    "cta": "Abmelden",
+    "failed": "Wir konnten dich nicht von der Liste abmelden."
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "heading": "Check a gift card balance",
+  "hint": "Enter the code from your gift card, or from the email it came in.",
+  "form": {
+    "label": "Gift card code",
+    "placeholder": "Enter the code",
+    "submit": "Check balance",
+    "busy": "Checking the balance…",
+    "notFound": "We could not find a gift card you can use with that code"
+  },
+  "rateLimited": "Too many balance checks just now. Please try again in a few minutes.",
+  "failed": "We could not check that gift card just now. Please try again.",
+  "card": {
+    "available": "Available to spend",
+    "validUntil": "Use it by {date}",
+    "spent": "Spent",
+    "disabled": "Not usable"
+  },
+  "humanCheck": "Complete the check below, then try again."
+}

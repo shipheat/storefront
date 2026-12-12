@@ -1,0 +1,24 @@
+{
+  "heading": "Points",
+  "noAccount": "You have no points yet. You earn them with every order.",
+  "failed": "We could not load your points just now. Please try again.",
+  "ledger": "History",
+  "older": "Older",
+  "newer": "Newer",
+  "redeem": {
+    "heading": "Turn points into a gift card",
+    "field": "Points to redeem",
+    "balance": "{points} points available",
+    "useAll": "Redeem all {points}",
+    "submit": "Redeem",
+    "tooMany": "You can redeem up to {points} points",
+    "done": "Your gift card code: {code}. Use it at checkout.",
+    "failed": "We could not redeem your points. Please try again."
+  },
+  "entries": {
+    "empty": "No points activity yet",
+    "pending": "Pending",
+    "reversed": "Reversed",
+    "order": "Order {number}"
+  }
+}

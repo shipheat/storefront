@@ -1,0 +1,26 @@
+{
+  "heading": "Downloads",
+  "empty": "Nog niets om te downloaden",
+  "notOffered": "Deze winkel verkoopt niets om te downloaden.",
+  "failed": "We konden je downloads nu niet laden. Probeer het opnieuw.",
+  "fromEmail": "Je kunt ook de link gebruiken in de e-mail die we je stuurden toen je elk bestand kocht.",
+  "row": {
+    "order": "Bestelling {number}",
+    "remaining": "Nog {left} van {max} downloads",
+    "unlimited": "Onbeperkt downloaden",
+    "none": "Geen downloads meer",
+    "expires": "Beschikbaar tot {date}",
+    "download": "Downloaden",
+    "active": "Klaar",
+    "exhausted": "Opgebruikt",
+    "expired": "Verlopen",
+    "revoked": "Ingetrokken"
+  },
+  "resolve": {
+    "not_signed_in": "Log opnieuw in om dit bestand te downloaden.",
+    "not_found": "We konden deze download niet vinden.",
+    "unusable": "Deze download is niet meer beschikbaar.",
+    "not_offered": "Deze winkel verkoopt niets om te downloaden.",
+    "failed": "De download kon niet starten. Probeer het opnieuw."
+  }
+}

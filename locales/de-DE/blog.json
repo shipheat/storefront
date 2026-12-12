@@ -1,0 +1,20 @@
+{
+  "index": {
+    "featured": "Empfohlen",
+    "latest": "Neueste Beiträge",
+    "all": "Alle",
+    "categories": "Kategorien",
+    "pagination": "Seitennavigation der Beiträge",
+    "previous": "Vorherige Seite",
+    "next": "Nächste Seite",
+    "goToPage": "Gehe zu Seite {page}",
+    "empty": "Hier gibt es noch keine Beiträge",
+    "emptyDescription": "Versuche eine andere Kategorie — der Rest des Blogs ist noch da."
+  },
+  "post": {
+    "tools": "Über diesen Beitrag",
+    "tableOfContents": "Auf dieser Seite",
+    "tags": "Tags",
+    "related": "Weiterlesen"
+  }
+}

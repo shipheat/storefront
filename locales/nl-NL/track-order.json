@@ -1,0 +1,91 @@
+{
+  "form": {
+    "heading": "Volg uw bestelling",
+    "hint": "Gebruik het bestelnummer uit uw bevestigingsmail.",
+    "orderNumber": "Bestelnummer",
+    "email": "E-mail",
+    "submit": "Zoek mijn bestelling",
+    "busy": "Bezig met zoeken…",
+    "notFound": "We konden geen bestelling met deze gegevens vinden",
+    "verifying": "Uw bestelling wordt gezocht…",
+    "required": "Dit veld is verplicht",
+    "invalidEmail": "Voer een geldig e-mailadres in"
+  },
+  "failed": "We konden uw bestelling nu niet opzoeken. Probeer het opnieuw.",
+  "another": "Een andere bestelling opzoeken",
+  "order": {
+    "heading": "Bestelling {number}",
+    "items": "Wat u heeft besteld",
+    "total": "Totaal",
+    "shipping": "Bezorgadres",
+    "billing": "Factuuradres",
+    "cancel": "Bestelling annuleren",
+    "cancelKeep": "Bestelling houden",
+    "cancellationRequested": "Annulering aangevraagd",
+    "declinedTitle": "De winkel kon deze bestelling niet annuleren",
+    "arriving": "Verwacht {window}",
+    "delivered": "Bezorgd op {date}",
+    "requestTitle": "De winkel vragen om te annuleren?",
+    "requestDescription": "Er verandert niets tot de winkel reageert. We mailen u hoe dan ook.",
+    "requestReason": "Waarom wilt u annuleren? (optioneel)",
+    "requestSubmit": "Annulering aanvragen",
+    "requestPending": "Uw aanvraag wordt verstuurd…",
+    "refundPendingTitle": "Terugbetaling in behandeling",
+    "refundPendingBody": "De winkel moet uw terugbetaling vrijgeven voordat deze kan worden uitbetaald.",
+    "collectFrom": "Ophalen bij",
+    "refusedShipped": "De bestelling is al verzonden en kan niet meer worden geannuleerd. Je kunt hem retourneren zodra hij is aangekomen.",
+    "refusedDelivered": "De bestelling is al geleverd of opgehaald en kan niet meer worden geannuleerd. Neem contact op met de winkel als er iets niet klopt.",
+    "refusedClosed": "Deze bestelling kan niet meer worden geannuleerd."
+  },
+  "tracking": {
+    "heading": "Volgen",
+    "notShipped": "Er is nog niets verzonden."
+  },
+  "cases": {
+    "heading": "Retouren en claims"
+  },
+  "delivery": {
+    "heading": "Bezorging",
+    "headingOf": "Bezorging {n} van {total}",
+    "arriving": "Verwacht {window}",
+    "delivered": "Bezorgd op {date}",
+    "updatedByCarrier": "Bijgewerkt door de vervoerder",
+    "updatedByShop": "Bijgewerkt door de winkel",
+    "newTab": "(opent in een nieuw tabblad)",
+    "contents": "In deze bezorging",
+    "quantity": "× {quantity}",
+    "history": "Volggeschiedenis",
+    "exchangeReplacement": "Vervanging voor uw ruil",
+    "claimReplacement": "Vervanging voor uw claim"
+  },
+  "statusBar": {
+    "progress": "Voortgang van de bezorging",
+    "ordered": "Besteld",
+    "shipped": "Verzonden",
+    "outForDelivery": "Onderweg naar u",
+    "readyToCollect": "Klaar om op te halen",
+    "delivered": "Bezorgd",
+    "stepOf": "Stap {n} van {total}: {step}",
+    "failure": "Er is een probleem met deze bezorging. De winkel is op de hoogte.",
+    "returnToSender": "Dit pakket gaat terug naar de winkel.",
+    "cancelled": "Deze bezorging is geannuleerd."
+  },
+  "events": {
+    "showAll": "Toon alle {count} updates",
+    "showFewer": "Toon minder",
+    "merchant": "Toegevoegd door de winkel",
+    "statuses": {
+      "unknown": "Bestelling ontvangen",
+      "pre_transit": "Label aangemaakt",
+      "in_transit": "Onderweg",
+      "out_for_delivery": "Onderweg naar u",
+      "available_for_pickup": "Klaar om op te halen",
+      "delivered": "Bezorgd",
+      "return_to_sender": "Terug naar de winkel",
+      "failure": "Bezorgprobleem",
+      "cancelled": "Bezorging geannuleerd"
+    }
+  },
+  "humanCheck": "Rond de controle hieronder af en probeer het opnieuw.",
+  "problem": "Probleem met deze bestelling?"
+}

@@ -1,0 +1,176 @@
+{
+  "heading": "Beveiliging",
+  "password": {
+    "heading": "Wachtwoord",
+    "current": "Huidig wachtwoord",
+    "new": "Nieuw wachtwoord",
+    "confirm": "Nieuw wachtwoord nogmaals",
+    "submit": "Wachtwoord wijzigen",
+    "busy": "Bezig met wijzigen…",
+    "changed": "Je wachtwoord is gewijzigd",
+    "required": "Dit veld is verplicht",
+    "short": "Gebruik minstens 8 tekens met hoofdletters en kleine letters, een cijfer en een symbool (@ $ ! % * ? & ^ # .). Geen spaties of andere tekens.",
+    "mismatch": "Beide wachtwoorden moeten overeenkomen"
+  },
+  "sessions": {
+    "heading": "Waar je bent ingelogd",
+    "hint": "Overal uitloggen beëindigt elke sessie, ook deze — handig als je een gedeelde computer hebt gebruikt. Daarna log je opnieuw in.",
+    "revoke": "Overal uitloggen",
+    "revokeTitle": "Uitloggen op elk apparaat?",
+    "revokeDescription": "Je moet opnieuw inloggen, hier, op je telefoon, je tablet en overal waar je dit account gebruikt.",
+    "keep": "Ingelogd blijven",
+    "list": {
+      "heading": "Je apparaten",
+      "thisDevice": "Dit apparaat",
+      "lastUsed": "Laatst gebruikt",
+      "signedIn": "Ingelogd",
+      "revoke": "{device} uitloggen",
+      "revokeTitle": "{device} uitloggen?",
+      "revokeDescription": "Wie dat apparaat gebruikt, moet opnieuw inloggen. Herken je het niet, wijzig dan ook je wachtwoord.",
+      "confirm": "Uitloggen",
+      "onlyThis": "Je bent nergens anders ingelogd.",
+      "unavailable": "Je apparaten kunnen nu niet worden getoond."
+    }
+  },
+  "delete": {
+    "heading": "Je account verwijderen",
+    "hint": "Je bestellingen, adressen en opgeslagen gegevens verdwijnen mee, en we kunnen ze niet terughalen.",
+    "open": "Mijn account verwijderen",
+    "title": "Je account verwijderen?",
+    "description": "Je bestellingen, adressen en opgeslagen gegevens verdwijnen mee, en we kunnen ze niet terughalen.",
+    "prompt": "Typ je e-mailadres, {word}, om te bevestigen",
+    "confirm": "Mijn account verwijderen",
+    "cancel": "Mijn account houden",
+    "busy": "Bezig met verwijderen…"
+  },
+  "notices": {
+    "signedOutEverywhere": "Je bent overal uitgelogd. Log opnieuw in om verder te gaan."
+  },
+  "errors": {
+    "signed-out": "Je sessie is verlopen. Log opnieuw in.",
+    "invalid": "Sommige gegevens zijn niet geaccepteerd. Controleer ze en probeer het opnieuw.",
+    "wrong-password": "Je huidige wachtwoord klopt niet.",
+    "weak-password": "Gebruik hoofdletters en kleine letters, een cijfer en een speciaal teken (@$!%*?&^#.).",
+    "email-change": "Je e-mailadres kan hier niet worden gewijzigd.",
+    "mismatch": "Dat is niet het e-mailadres van dit account.",
+    "open-orders": "Je account heeft nog lopende bestellingen. Probeer het opnieuw zodra ze zijn afgerond.",
+    "open-cases": "Over een retour, ruil of claim op bestelling {{orders}} is nog geen besluit genomen. Je kunt je account verwijderen zodra die is afgerond.",
+    "unavailable": "Dat lukte nu niet. Probeer het later opnieuw.",
+    "same-email": "Dat is al je e-mailadres.",
+    "invalid-link": "Die link is ongeldig, verlopen of al gebruikt."
+  },
+  "email": {
+    "heading": "E-mailadres",
+    "current": "Je e-mailadres is {email}.",
+    "newEmail": "Nieuw e-mailadres",
+    "password": "Huidig wachtwoord",
+    "code": "Code uit de e-mail aan je huidige adres",
+    "requestCode": "Stuur een code naar {email}",
+    "submit": "E-mailadres wijzigen",
+    "busy": "Versturen…",
+    "hint": "We sturen een link naar het nieuwe adres. Er verandert niets tot je die opent, en we laten het ook je huidige adres weten.",
+    "pending": "We hebben op {date} een link naar {email} gestuurd. Open die om af te ronden — tot dan is je e-mailadres niet gewijzigd.",
+    "invalidEmail": "Vul een e-mailadres in zoals naam@voorbeeld.nl",
+    "invalidCode": "Stuur eerst een code en vul daarna alle 6 cijfers in."
+  },
+  "emailLink": {
+    "confirm": {
+      "heading": "Bevestig je nieuwe e-mailadres",
+      "hint": "Druk op de knop om dit je inlogadres te maken.",
+      "submit": "Mijn nieuwe adres bevestigen",
+      "done": "Je e-mailadres is gewijzigd. Log voortaan in met je nieuwe adres.",
+      "next": "Inloggen"
+    },
+    "cancel": {
+      "heading": "E-mailwijziging annuleren",
+      "hint": "Iemand heeft gevraagd het e-mailadres van je account te wijzigen. Was jij het niet, annuleer het dan hier en wijzig je wachtwoord.",
+      "submit": "Wijziging annuleren",
+      "done": "De wijziging is geannuleerd. Je e-mailadres is niet gewijzigd.",
+      "next": "Naar mijn account"
+    }
+  },
+  "passkeys": {
+    "heading": "Passkeys",
+    "empty": "Je hebt nog geen passkeys.",
+    "add": "Passkey toevoegen",
+    "added": "Toegevoegd op {date}",
+    "lastUsed": "Laatst gebruikt op {date}",
+    "neverUsed": "Nooit gebruikt",
+    "renameAction": "Hernoemen",
+    "rename": "{name} hernoemen",
+    "name": "Naam van de passkey",
+    "save": "Opslaan",
+    "cancel": "Annuleren",
+    "remove": "{name} verwijderen",
+    "removeTitle": "{name} verwijderen?",
+    "removeDescription": "Je kunt er dan niet meer mee inloggen.",
+    "removeConfirm": "Verwijderen",
+    "keep": "Behouden",
+    "unavailable": "Je passkeys kunnen nu niet worden getoond.",
+    "errors": {
+      "signed-out": "Je sessie is verlopen. Log opnieuw in.",
+      "expired": "Dat duurde te lang. Probeer het opnieuw.",
+      "refused": "Die passkey werd niet geaccepteerd. Probeer het opnieuw.",
+      "last-method": "Dit is je enige manier om in te loggen. Voeg eerst een andere toe of stel een wachtwoord in.",
+      "unavailable": "Dat lukte nu niet. Probeer het later opnieuw."
+    }
+  },
+  "supportView": {
+    "refused": "Dit is een supportweergave. Hoe de klant inlogt — wachtwoord, e-mailadres, passkeys, sessies — en het verwijderen van het account blijven aan de klant."
+  },
+  "signInMethods": {
+    "heading": "Gekoppelde accounts",
+    "unlinkAction": "Ontkoppelen",
+    "unlink": "{name} ontkoppelen",
+    "unlinkTitle": "{name} ontkoppelen?",
+    "unlinkDescription": "Je kunt er dan niet meer mee inloggen. Je kunt het later opnieuw koppelen.",
+    "keep": "Behouden",
+    "link": "{name} koppelen",
+    "errors": {
+      "last-method": "Dit is je enige manier om in te loggen. Stel eerst een wachtwoord of passkey in.",
+      "expired": "Dat duurde te lang. Probeer het opnieuw.",
+      "signed-out": "Je sessie is verlopen. Log opnieuw in.",
+      "connect-first": "Log eerst in op dit account en koppel daarna de aanbieder.",
+      "unverified": "De aanbieder heeft dat e-mailadres niet bevestigd.",
+      "taken": "Dat account bij de aanbieder is hier al aan een ander account gekoppeld.",
+      "unavailable": "Dat lukte nu niet. Probeer het opnieuw."
+    }
+  },
+  "supportViews": {
+    "heading": "Wanneer medewerkers je account bekeken",
+    "empty": "Niemand van de winkel heeft je account bekeken.",
+    "unavailable": "De weergaven van je account konden niet worden geladen.",
+    "viewed": "Bekeken door de klantenservice van de winkel",
+    "status": {
+      "pending": "Aangevraagd, nog niet geopend",
+      "active": "Nu geopend",
+      "ended": "Beëindigd",
+      "expired": "Verlopen"
+    }
+  },
+  "emailCode": {
+    "heading": "Inloggen met een e-mailcode",
+    "hint": "Log in met een eenmalige code die je per e-mail ontvangt. Bevestig eerst je e-mailadres om dit aan te zetten.",
+    "enabled": "Inloggen met een e-mailcode staat aan.",
+    "disabled": "Inloggen met een e-mailcode staat uit.",
+    "unavailable": "We konden je instellingen voor e-mailcodes niet laden.",
+    "request": "Stuur een code om dit aan te zetten",
+    "sent": "We hebben een code naar het e-mailadres van je account gestuurd. De code is 10 minuten geldig.",
+    "code": "6-cijferige code",
+    "verify": "Bevestigen en aanzetten",
+    "resend": "Stuur een nieuwe code",
+    "cancel": "Annuleren",
+    "disable": "Inloggen met een e-mailcode uitzetten",
+    "retry": "Opnieuw proberen",
+    "loading": "Je instellingen worden bijgewerkt…",
+    "errors": {
+      "invalid-code": "Die code is onjuist of verlopen. Probeer het opnieuw of vraag een nieuwe code aan.",
+      "last-method": "Dit is je enige manier om in te loggen. Voeg eerst een andere inlogmethode toe.",
+      "signed-out": "Je sessie is verlopen. Log opnieuw in.",
+      "read-only": "Alleen jij kunt je inlogmethoden wijzigen. Sluit eerst de ondersteuningsweergave.",
+      "rate-limited": "Je hebt meerdere codes aangevraagd. Wacht even voordat je het opnieuw probeert.",
+      "human-check": "Rond de beveiligingscontrole af en probeer het opnieuw.",
+      "unavailable": "Dat lukte even niet. Probeer het opnieuw."
+    }
+  }
+}

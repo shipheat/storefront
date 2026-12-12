@@ -1,0 +1,94 @@
+name: Storefront checks
+
+'on':
+  push:
+    branches: ['**']
+
+jobs:
+  check:
+    runs-on: self-hosted
+    timeout-minutes: 60
+    permissions:
+      contents: read
+      packages: read
+    container:
+      image: ghcr.io/shipheat/paakd/public/node:22-alpine@sha256:1314fb30ec37592d5845e5a160d522c0e680972aa534549940b8d73bde88481a
+      credentials:
+        username: ${{ github.actor }}
+        password: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: corepack enable
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm lint
+      - run: pnpm check-types
+      - run: pnpm build
+      - run: pnpm test
+
+  e2e:
+    needs: check
+    environment: storefront-payment
+    runs-on: self-hosted
+    timeout-minutes: 60
+    permissions:
+      contents: read
+      packages: read
+    container:
+      image: ghcr.io/shipheat/paakd/mcr.microsoft.com/playwright:v1.62.1-jammy@sha256:b3251f7ff1a9fa559a28d1c67eaa15fc1a9800f7845e82756caea7842967f615
+      credentials:
+        username: ${{ github.actor }}
+        password: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: corepack enable
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm build
+      - name: Run the hosted checkout journey
+        shell: bash
+        env:
+          PAAKD_API_URL: ${{ vars.PAAKD_TEST_API_URL }}
+          PAAKD_HOSTED_URL: ${{ vars.PAAKD_TEST_HOSTED_URL }}
+          PAAKD_STOREFRONT_URL: http://localhost:3000
+          PAAKD_STOREFRONT_KEY: ${{ secrets.PAAKD_TEST_STOREFRONT_KEY }}
+          PAAKD_TEST_STOREFRONT_KEY: ${{ secrets.PAAKD_TEST_STOREFRONT_KEY }}
+          PAAKD_TEST_SHOPPER_EMAIL: ${{ secrets.PAAKD_TEST_SHOPPER_EMAIL }}
+          PAAKD_TEST_SHOPPER_PASSWORD:
+            ${{ secrets.PAAKD_TEST_SHOPPER_PASSWORD }}
+          PAAKD_TEST_SHOPPER_FIRST_NAME:
+            ${{ vars.PAAKD_TEST_SHOPPER_FIRST_NAME }}
+          PAAKD_TEST_PRODUCT_NAME: ${{ vars.PAAKD_TEST_PRODUCT_NAME }}
+          PAAKD_TEST_EXPECTED_TOTAL: ${{ vars.PAAKD_TEST_EXPECTED_TOTAL }}
+          PAAKD_TEST_SHOP_ID: ${{ vars.PAAKD_TEST_SHOP_ID }}
+          PAAKD_TEST_SHOP_NAME: ${{ vars.PAAKD_TEST_SHOP_NAME }}
+        run: |
+          set -euo pipefail
+          if [ -n "${PAAKD_TEST_SUPERVISED_PAYMENT-}" ]; then
+            echo 'PAAKD_TEST_SUPERVISED_PAYMENT is forbidden in CI' >&2
+            exit 1
+          fi
+          for name in PAAKD_API_URL PAAKD_HOSTED_URL PAAKD_STOREFRONT_KEY PAAKD_TEST_SHOPPER_EMAIL PAAKD_TEST_SHOPPER_PASSWORD PAAKD_TEST_SHOPPER_FIRST_NAME PAAKD_TEST_PRODUCT_NAME PAAKD_TEST_EXPECTED_TOTAL PAAKD_TEST_SHOP_ID PAAKD_TEST_SHOP_NAME; do
+            if [ -z "${!name-}" ]; then
+              echo "$name is required" >&2
+              exit 1
+            fi
+          done
+          node scripts/check-test-shop.mjs
+          secret="$(openssl rand -hex 24)"
+          echo "::add-mask::$secret"
+          export SESSION_SECRET="$secret"
+          pnpm start > /tmp/storefront-next.log 2>&1 &
+          server=$!
+          trap 'kill "$server" 2>/dev/null || true' EXIT
+          ready=0
+          for attempt in $(seq 1 45); do
+            if curl --silent --output /dev/null http://localhost:3000/; then
+              ready=1
+              break
+            fi
+            sleep 1
+          done
+          if [ "$ready" -ne 1 ]; then
+            echo 'The storefront did not start on localhost:3000' >&2
+            exit 1
+          fi
+          pnpm e2e

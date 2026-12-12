@@ -1,0 +1,24 @@
+{
+  "heading": "Punkte",
+  "noAccount": "Du hast noch keine Punkte. Du sammelst sie mit jeder Bestellung.",
+  "failed": "Deine Punkte konnten gerade nicht geladen werden. Bitte versuche es erneut.",
+  "ledger": "Verlauf",
+  "older": "Älter",
+  "newer": "Neuer",
+  "redeem": {
+    "heading": "Punkte in einen Geschenkgutschein umwandeln",
+    "field": "Einzulösende Punkte",
+    "balance": "{points} Punkte verfügbar",
+    "useAll": "Alle {points} einlösen",
+    "submit": "Einlösen",
+    "tooMany": "Du kannst bis zu {points} Punkte einlösen",
+    "done": "Dein Gutscheincode: {code}. Löse ihn an der Kasse ein.",
+    "failed": "Deine Punkte konnten nicht eingelöst werden. Bitte versuche es erneut."
+  },
+  "entries": {
+    "empty": "Noch keine Punktebewegungen",
+    "pending": "Ausstehend",
+    "reversed": "Storniert",
+    "order": "Bestellung {number}"
+  }
+}

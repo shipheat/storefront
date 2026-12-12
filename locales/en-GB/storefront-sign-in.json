@@ -1,0 +1,11 @@
+{
+  "title": "We couldn't sign you in",
+  "client": "This storefront link isn't ready. Ask the shop for a new link.",
+  "request": "This sign-in link didn't work. Please ask the shop for a new one.",
+  "expired": "This sign-in link has expired. Please ask the shop for a new one.",
+  "signedOutTitle": "You are signed out",
+  "signedOut": "You're signed out. You can return to the shop whenever you're ready.",
+  "signOutFailedTitle": "We could not sign you out",
+  "signOutFailed": "We could not finish signing you out. Please try the sign-out link again.",
+  "home": "Go to the home page"
+}

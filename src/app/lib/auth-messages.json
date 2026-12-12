@@ -1,0 +1,17 @@
+{
+  "en": {
+    "signInFailed": "We couldn't finish signing you in. Try again from the shop.",
+    "signOutFailed": "We couldn't sign you out just now. Try again in a moment.",
+    "notFound": "We couldn't find that page."
+  },
+  "nl": {
+    "signInFailed": "Inloggen is niet gelukt. Probeer het opnieuw via de winkel.",
+    "signOutFailed": "Uitloggen is nu niet gelukt. Probeer het zo nog eens.",
+    "notFound": "Die pagina kunnen we niet vinden."
+  },
+  "de": {
+    "signInFailed": "Wir konnten dich nicht anmelden. Versuch es noch einmal über den Shop.",
+    "signOutFailed": "Wir konnten dich gerade nicht abmelden. Versuch es gleich noch einmal.",
+    "notFound": "Wir konnten diese Seite nicht finden."
+  }
+}

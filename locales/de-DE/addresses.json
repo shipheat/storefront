@@ -1,0 +1,73 @@
+{
+  "addAddressTitle": "Neue Adresse hinzufügen",
+  "address": {
+    "address1": {
+      "caption": "Straßennummer und Name (keine Postfächer)",
+      "error": "Bitte gib eine gültige Straßenadresse ein",
+      "label": "Straßenadresse",
+      "placeholder": "Gib deine Straßenadresse ein"
+    },
+    "address2": {
+      "caption": "Zusätzliche Adressinformationen (optional)",
+      "error": "Bitte gib eine gültige Adresszeile 2 ein",
+      "label": "Adresszeile 2",
+      "placeholder": "Wohnung, Einheit, etc. (optional)"
+    },
+    "city": {
+      "caption": "Stadt- oder Ortsname",
+      "error": "Bitte gib einen gültigen Stadtnamen ein",
+      "label": "Stadt",
+      "placeholder": "Gib deine Stadt ein"
+    },
+    "country": {
+      "label": "Land"
+    },
+    "countyProvince": {
+      "caption": "Wähle dein Bundesland oder Gebiet",
+      "error": "Bitte wähle ein gültiges Bundesland",
+      "label": "Bundesland",
+      "placeholder": "Wähle dein Bundesland"
+    },
+    "email": {
+      "caption": "Wir verwenden diese, um dir Bestellupdates zu senden",
+      "error": "Bitte gib eine gültige E-Mail-Adresse ein",
+      "label": "E-Mail-Adresse",
+      "placeholder": "Gib deine E-Mail-Adresse ein"
+    },
+    "firstName": {
+      "caption": "Dein gesetzlicher Vorname, wie er auf deinem Ausweis steht",
+      "error": "Bitte gib einen gültigen Vornamen ein",
+      "label": "Vorname",
+      "placeholder": "Gib deinen Vornamen ein"
+    },
+    "lastName": {
+      "caption": "Dein gesetzlicher Nachname, wie er auf deinem Ausweis steht",
+      "error": "Bitte gib einen gültigen Nachnamen ein",
+      "label": "Nachname",
+      "placeholder": "Gib deinen Nachnamen ein"
+    },
+    "phone": {
+      "caption": "Deine Kontakt-Telefonnummer (optional)",
+      "error": "Bitte gib eine gültige Telefonnummer ein",
+      "label": "Telefonnummer",
+      "placeholder": "Gib deine Telefonnummer ein"
+    },
+    "zipCode": {
+      "caption": "Deutsche Postleitzahl (z.B. 10115)",
+      "error": "Bitte gib eine gültige Postleitzahl ein",
+      "label": "Postleitzahl",
+      "placeholder": "Gib deine Postleitzahl ein"
+    }
+  },
+
+  "editAddressTitle": "Adresse bearbeiten",
+  "messages": {
+    "editErrorMessage": "Beim Aktualisieren deiner Adresse ist ein Fehler aufgetreten. Bitte versuche es erneut.",
+    "removeError": "Fehler beim Entfernen der Adresse."
+  },
+  "successCallout": {
+    "goToAddresses": "Zu meinen Adressen",
+    "subTitle": "Deine neue Adresse wurde deinem Konto hinzugefügt.",
+    "title": "Adresse erfolgreich hinzugefügt"
+  }
+}

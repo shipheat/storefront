@@ -1,0 +1,53 @@
+{
+  "buttons": {
+    "save": "Save"
+  },
+  "inputs": {
+    "select": {
+      "placeholder": "Choose {{fieldName}}...",
+      "searchPlaceholder": "Search {{fieldName}}..."
+    }
+  },
+  "messages": {
+    "updateErrorTitle": "There was an error updating your account. Please try again.",
+    "updateSuccess": "Success! Your changes have been saved",
+    "updateSuccessTitle": "Your account has been updated successfully."
+  },
+  "orderEdit": {
+    "heading": "Order change",
+    "subtotal": "Subtotal",
+    "discount": "Discount",
+    "shipping": "Shipping",
+    "tax": "Tax",
+    "total": "New total",
+    "difference": "Difference due",
+    "provider": "Payment method",
+    "chooseProvider": "Choose how to pay",
+    "approve": "Approve change",
+    "reject": "Reject change",
+    "completePayment": "Complete payment and approve",
+    "pending": "Applying your change…",
+    "refused": "The change could not be approved. Please try again.",
+    "intro": "Approve the change, or reject it and keep the order as it was.",
+    "toRefund": "To be refunded",
+    "noDifference": "Nothing more to pay",
+    "methodRequired": "Choose how to pay the difference first."
+  },
+  "agreements": {
+    "heading": "Your agreements",
+    "empty": "You have not agreed to anything yet",
+    "version": "v{version}",
+    "agreedOn": "Agreed {date}",
+    "declinedOn": "Declined {date}",
+    "source": "at {source}",
+    "declined": "Declined",
+    "outdated": "Newer version",
+    "outdatedLink": "Read the current version",
+    "terms": "Terms",
+    "privacy": "Privacy",
+    "returns": "Returns",
+    "cookies": "Cookies",
+    "newsletter": "Newsletter",
+    "custom": "Other"
+  }
+}

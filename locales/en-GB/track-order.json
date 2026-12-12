@@ -1,0 +1,91 @@
+{
+  "form": {
+    "heading": "Track your order",
+    "hint": "Use the order number from your confirmation email.",
+    "orderNumber": "Order number",
+    "email": "Email",
+    "submit": "Find my order",
+    "busy": "Looking…",
+    "notFound": "We could not find an order with those details",
+    "verifying": "Finding your order…",
+    "required": "This field is required",
+    "invalidEmail": "Enter a valid email address"
+  },
+  "failed": "We could not look your order up just now. Please try again.",
+  "another": "Look up another order",
+  "order": {
+    "heading": "Order {number}",
+    "items": "What you ordered",
+    "total": "Total",
+    "shipping": "Delivery address",
+    "billing": "Billing address",
+    "cancel": "Cancel order",
+    "cancelKeep": "Keep order",
+    "cancellationRequested": "Cancellation requested",
+    "declinedTitle": "The shop could not cancel this order",
+    "arriving": "Arriving {window}",
+    "delivered": "Delivered {date}",
+    "requestTitle": "Ask the shop to cancel?",
+    "requestDescription": "Nothing changes until the shop replies. We will email you either way.",
+    "requestReason": "Why do you want to cancel? (optional)",
+    "requestSubmit": "Request cancellation",
+    "requestPending": "Sending your request…",
+    "refundPendingTitle": "Refund pending",
+    "refundPendingBody": "The shop must release your refund before it can be sent.",
+    "collectFrom": "Collect from",
+    "refusedShipped": "It has already been sent, so it can no longer be cancelled. You can return it once it arrives.",
+    "refusedDelivered": "It has already been delivered or collected, so it can no longer be cancelled. Contact the shop if something is wrong.",
+    "refusedClosed": "This order can no longer be cancelled."
+  },
+  "tracking": {
+    "heading": "Tracking",
+    "notShipped": "Nothing has left the shop yet."
+  },
+  "cases": {
+    "heading": "Returns and claims"
+  },
+  "delivery": {
+    "heading": "Delivery",
+    "headingOf": "Delivery {n} of {total}",
+    "arriving": "Arriving {window}",
+    "delivered": "Delivered {date}",
+    "updatedByCarrier": "Updated by the carrier",
+    "updatedByShop": "Updated by the shop",
+    "newTab": "(opens in a new tab)",
+    "contents": "In this delivery",
+    "quantity": "× {quantity}",
+    "history": "Tracking history",
+    "exchangeReplacement": "Replacement for your exchange",
+    "claimReplacement": "Replacement for your claim"
+  },
+  "statusBar": {
+    "progress": "Delivery progress",
+    "ordered": "Ordered",
+    "shipped": "Shipped",
+    "outForDelivery": "Out for delivery",
+    "readyToCollect": "Ready to collect",
+    "delivered": "Delivered",
+    "stepOf": "Step {n} of {total}: {step}",
+    "failure": "There is a problem with this delivery. The shop has been told.",
+    "returnToSender": "This parcel is on its way back to the shop.",
+    "cancelled": "This delivery was cancelled."
+  },
+  "events": {
+    "showAll": "Show all {count} updates",
+    "showFewer": "Show fewer",
+    "merchant": "Added by the shop",
+    "statuses": {
+      "unknown": "Order received",
+      "pre_transit": "Label created",
+      "in_transit": "In transit",
+      "out_for_delivery": "Out for delivery",
+      "available_for_pickup": "Ready to collect",
+      "delivered": "Delivered",
+      "return_to_sender": "Returning to the shop",
+      "failure": "Delivery problem",
+      "cancelled": "Delivery cancelled"
+    }
+  },
+  "humanCheck": "Complete the check below, then try again.",
+  "problem": "Problem with this order?"
+}

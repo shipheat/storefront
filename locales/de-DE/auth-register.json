@@ -1,0 +1,37 @@
+{
+  "form": {
+    "heading": "Konto erstellen",
+    "firstName": "Vorname",
+    "lastName": "Nachname",
+    "email": "E-Mail",
+    "password": "Passwort",
+    "submit": "Konto erstellen",
+    "busy": "Dein Code wird gesendet…",
+    "loginPrompt": "Du hast schon ein Konto? Anmelden",
+    "required": "Dieses Feld ist erforderlich",
+    "invalidEmail": "Gib eine gültige E-Mail-Adresse ein",
+    "shortPassword": "Nutze mindestens 8 Zeichen mit Groß- und Kleinbuchstaben, einer Zahl und einem Symbol (@ $ ! % * ? & ^ # .). Keine Leerzeichen oder anderen Zeichen.",
+    "acceptRequired": "Akzeptiere die Bedingungen oben, um dein Konto zu erstellen.",
+    "consentImplied": "Mit deinem Konto akzeptierst du unsere {documents}."
+  },
+  "marketing": "Ich möchte Neuigkeiten und Angebote per E-Mail erhalten. Ich kann mich jederzeit abmelden.",
+  "code": {
+    "heading": "Gib deinen Code ein",
+    "hint": "Wir haben einen 6-stelligen Code an {destination} gesendet.",
+    "code": "Code",
+    "resend": "Neuen Code senden",
+    "back": "Meine Angaben ändern"
+  },
+  "done": {
+    "heading": "Dein Konto ist bereit",
+    "body": "Melde dich mit deiner E-Mail-Adresse und dem gewählten Passwort an.",
+    "login": "Anmelden"
+  },
+  "errors": {
+    "humanCheck": "Schließe die Prüfung unten ab und versuche es erneut.",
+    "sendCode": "Wir konnten keinen Code an diese Adresse senden. Prüfe sie und versuche es erneut.",
+    "code": "Dieser Code ist nicht richtig oder abgelaufen. Versuche es erneut oder fordere einen neuen an.",
+    "register": "Dein Konto konnte nicht erstellt werden. Prüfe deine Angaben: Das Passwort braucht Groß- und Kleinbuchstaben, eine Ziffer und ein Sonderzeichen.",
+    "unavailable": "Das hat gerade nicht geklappt. Versuche es später erneut."
+  }
+}

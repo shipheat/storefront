@@ -1,0 +1,20 @@
+{
+  "heading": "Saldo van een cadeaukaart bekijken",
+  "hint": "Vul de code in van je cadeaukaart, of uit de e-mail waarin je hem kreeg.",
+  "form": {
+    "label": "Cadeaukaartcode",
+    "placeholder": "Vul de code in",
+    "submit": "Saldo bekijken",
+    "busy": "Saldo wordt opgehaald…",
+    "notFound": "We konden met die code geen bruikbare cadeaukaart vinden"
+  },
+  "rateLimited": "Er is zojuist te vaak een saldo opgevraagd. Probeer het over een paar minuten opnieuw.",
+  "failed": "We konden die cadeaukaart nu niet controleren. Probeer het opnieuw.",
+  "card": {
+    "available": "Beschikbaar saldo",
+    "validUntil": "Te gebruiken tot en met {date}",
+    "spent": "Opgemaakt",
+    "disabled": "Niet bruikbaar"
+  },
+  "humanCheck": "Rond de controle hieronder af en probeer het opnieuw."
+}

@@ -1,0 +1,82 @@
+{
+  "locales": ["en-GB", "nl-NL", "en-US", "de-DE"],
+  "defaultLocale": "en-GB",
+  "pages": {
+    "*": ["common", "design", "account-shell", "register", "auth-register"],
+    "/[lang]/cart": ["cart", "fulfilment", "bookings"],
+    "/[lang]/checkout": ["fulfilment", "payments", "cart"],
+    "/[lang]/checkout/start": ["payments"],
+    "/[lang]/p/[productId]": ["fulfilment", "bookings", "cart"],
+    "/[lang]/search": ["search"],
+    "/[lang]/c/[handle]": ["search"],
+    "/[lang]/co/[handle]": ["search"],
+    "/[lang]/(auth)/sign-up": ["register", "auth-register"],
+    "/[lang]/(auth)/sign-in": ["register", "security"],
+    "/[lang]/(auth)/forgot-password": ["register"],
+    "/[lang]/(auth)/reset-password": ["register"],
+    "/[lang]/(auth)/sign-in-problem": ["storefront-sign-in"],
+    "/[lang]/email-change/confirm": ["security"],
+    "/[lang]/email-change/cancel": ["security"],
+    "/[lang]/newsletter/confirm": ["mail-links"],
+    "/[lang]/unsubscribe": ["mail-links"],
+    "/[lang]/downloads/[token]": ["mail-links"],
+    "/[lang]/account": ["account", "profile"],
+    "/[lang]/account/security": ["account", "security"],
+    "/[lang]/account/address": ["account", "address-book"],
+    "/[lang]/account/address/(manage)/add": ["account", "address-book"],
+    "/[lang]/account/address/(manage)/edit/[addressId]": [
+      "account",
+      "address-book"
+    ],
+    "/[lang]/account/orders": ["orders"],
+    "/[lang]/account/orders/[orderId]": ["orders", "account", "payments"],
+    "/[lang]/account/downloads": ["downloads"],
+    "/[lang]/account/loyalty": ["loyalty"],
+    "/[lang]/account/agreements": ["account"],
+    "/[lang]/account/bookings": ["bookings"],
+    "/[lang]/bookings/claim": ["bookings"],
+    "/[lang]/book": ["bookings"],
+    "/[lang]/hype/claim": ["hype"],
+    "/[lang]/hype/unsubscribe": ["hype"],
+    "/[lang]/help": ["help"],
+    "/[lang]/checkout/confirmation/[order]": [
+      "bookings",
+      "payments",
+      "cart",
+      "downloads"
+    ],
+    "/[lang]/account/orders/[orderId]/exchange": ["account", "returns"],
+    "/[lang]/account/orders/[orderId]/claim": ["account", "returns"],
+    "/[lang]/account/orders/[orderId]/return": ["account", "returns"],
+    "/[lang]/account/orders/[orderId]/problem": ["account", "returns"],
+    "/[lang]/account/exchanges/[exchangeId]": [
+      "account",
+      "returns",
+      "payments"
+    ],
+    "/[lang]/account/exchanges/[exchangeId]/pay": ["account", "payments"],
+    "/[lang]/account/claims/[claimId]": ["account", "returns"],
+    "/[lang]/account/returns/[returnId]": ["account", "returns"],
+    "/[lang]/account/cases": ["account", "returns"],
+    "/[lang]/track-order": ["track-order", "returns", "payments"],
+    "/[lang]/gift-card-balance": ["gift-card-balance"],
+    "/[lang]/blog": ["blog"],
+    "/[lang]/blog/[slug]": ["blog"],
+    "/[lang]/blog/category/[slug]": ["blog"],
+    "/[lang]/checkout/amazon-pay/problem": ["payments"],
+    "/[lang]/checkout/stripe/problem": ["payments"],
+    "/[lang]/checkout/pay/[order]": ["payments"],
+    "/[lang]/account/payment-methods": ["payments"],
+    "/[lang]/products/[slug]": ["fulfilment", "bookings", "cart"],
+    "/[lang]/products/[slug]/(internal)/size-guide": [
+      "fulfilment",
+      "bookings",
+      "cart"
+    ],
+    "/[lang]/products/[slug]/@sizeGuide/(.)size-guide": [
+      "fulfilment",
+      "bookings",
+      "cart"
+    ]
+  }
+}

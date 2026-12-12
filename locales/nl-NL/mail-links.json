@@ -1,0 +1,45 @@
+{
+  "newsletter": {
+    "heading": "Nieuwsbrief",
+    "confirming": "Je inschrijving wordt bevestigd…",
+    "confirmed": "Je bent ingeschreven. Bedankt voor het bevestigen van je e-mailadres.",
+    "next": "Verder winkelen",
+    "invalid": "Deze bevestigingslink werkt niet meer. Misschien is hij al gebruikt. Schrijf je opnieuw in via de winkel om je aan te melden.",
+    "failed": "We konden je inschrijving nu niet bevestigen.",
+    "retry": "Opnieuw proberen"
+  },
+  "unsubscribe": {
+    "heading": "Afmelden",
+    "hint": "Druk op de knop om onze marketingmails naar dit adres te stoppen. Mails over bestellingen en je account blijven komen.",
+    "submit": "Afmelden",
+    "done": "Je bent afgemeld. We sturen geen marketingmails meer naar dit adres.",
+    "next": "Terug naar de winkel",
+    "invalid": "Deze afmeldlink werkt niet. Je kunt marketingmails uitzetten in je accountinstellingen.",
+    "failed": "We konden je nu niet afmelden. Probeer het opnieuw."
+  },
+  "calendar": {
+    "notFound": "Deze agendalink werkt niet. Open de link opnieuw vanuit de bevestigingsmail van je afspraak.",
+    "failed": "We konden het agendabestand nu niet maken. Probeer het later opnieuw."
+  },
+  "download": {
+    "heading": "Je download",
+    "hint": "Druk op Downloaden om je bestand op te halen.",
+    "hintGuest": "Vul het e-mailadres in waarmee je hebt besteld, dan starten we je download.",
+    "email": "E-mailadres van je bestelling",
+    "emailRequired": "Vul het e-mailadres in waarmee je hebt besteld.",
+    "emailInvalid": "Dit e-mailadres klopt niet helemaal. Kijk je het even na?",
+    "submit": "Downloaden",
+    "started": "Je download is gestart.",
+    "not_found": "Deze downloadlink werkt niet. Een aankoop die je ingelogd hebt gedaan, kan alleen met dat account worden gedownload.",
+    "notMatched": "We kunnen geen download vinden bij deze link en dit e-mailadres. Kijk je het adres even na en probeer je het nog eens?",
+    "notInAccount": "We kunnen deze download niet in je account vinden. Heb je besteld zonder in te loggen? Vul dan het e-mailadres in waarmee je hebt besteld.",
+    "humanCheck": "Rond de controle hieronder af en probeer het opnieuw.",
+    "signIn": "Besteld met je account? Log in en probeer het opnieuw",
+    "limit": "Dit bestand is al zo vaak gedownload als de aankoop toestaat.",
+    "expired": "Deze downloadlink is verlopen.",
+    "revoked": "Deze download is niet meer beschikbaar: de bestelling is geannuleerd of terugbetaald.",
+    "unusable": "Deze downloadlink kan niet meer worden gebruikt.",
+    "not_offered": "Deze winkel biedt geen downloads aan.",
+    "failed": "We konden je download nu niet starten. Probeer het opnieuw."
+  }
+}

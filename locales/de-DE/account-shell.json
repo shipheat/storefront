@@ -1,0 +1,106 @@
+{
+  "heading": "Dein Konto",
+  "navLabel": "Konto",
+  "signedInAs": "Angemeldet als {name}",
+  "signOut": "Abmelden",
+  "backTo": "Zurück zu {{name}}",
+  "nav": {
+    "orders": "Bestellungen",
+    "cases": "Rücksendungen & Probleme",
+    "reviews": "Bewertungen",
+    "addresses": "Adressen",
+    "paymentMethods": "Zahlungsmethoden",
+    "wishlist": "Wunschliste",
+    "downloads": "Downloads",
+    "giftCardBalance": "Gutscheinguthaben",
+    "loyalty": "Punkte",
+    "bookings": "Termine",
+    "questions": "Fragen",
+    "profile": "Deine Daten",
+    "security": "Sicherheit",
+    "agreements": "Zustimmungen",
+    "privacy": "Datenschutz & Einstellungen"
+  },
+  "signOutPage": {
+    "heading": "Abmelden",
+    "body": "Du wirst auf diesem Gerät abgemeldet, und der Warenkorb auf diesem Gerät wird geleert.",
+    "confirm": "Abmelden",
+    "pending": "Wird abgemeldet…",
+    "failed": "Die Abmeldung ist fehlgeschlagen. Bitte versuche es erneut.",
+    "signedOut": "Du bist abgemeldet.",
+    "home": "Weiter einkaufen"
+  },
+  "notFound": {
+    "heading": "Seite nicht gefunden",
+    "body": "Diese Seite gibt es in deinem Konto nicht. Wähle eine andere im Menü."
+  },
+  "sessionRestore": {
+    "pending": "Deine Sitzung wird wiederhergestellt …"
+  },
+  "myQuestions": {
+    "heading": "Deine Fragen",
+    "failed": "Wir konnten deine Fragen nicht laden. Bitte versuche es erneut.",
+    "empty": "Du hast noch nichts gefragt.",
+    "asked": "Gefragt am {date}",
+    "answer": "Antwort",
+    "awaitingAnswer": "Noch keine Antwort.",
+    "statusPending": "Wartet auf Prüfung",
+    "statusApproved": "Veröffentlicht",
+    "statusRejected": "Nicht veröffentlicht",
+    "pagination": "Seiten der Fragen",
+    "previous": "Zurück",
+    "next": "Weiter",
+    "goToPage": "Seite {{page}}"
+  },
+  "privacy": {
+    "heading": "Datenschutz & Einstellungen",
+    "preferencesHeading": "Was wir dir senden",
+    "channels": {
+      "email_marketing": "Angebote und Neuigkeiten per E-Mail",
+      "sms_marketing": "SMS"
+    },
+    "channelHints": {
+      "email_marketing": "Neuheiten, Angebote und der Newsletter.",
+      "sms_marketing": "Gelegentliche Angebote per SMS an die Nummer in deinem Konto."
+    },
+    "lastChanged": "Zuletzt geändert am {date}, {source}",
+    "sources": {
+      "signup": "bei der Registrierung",
+      "preferences": "hier",
+      "unsubscribe_link": "über einen Abmeldelink",
+      "newsletter_form": "über das Newsletter-Formular"
+    },
+    "saving": "Wird gespeichert…",
+    "saved": "Gespeichert",
+    "note": "Bestell- und Konto-E-Mails stehen nicht auf dieser Liste: Diese senden wir, weil du etwas gekauft oder angefragt hast.",
+    "failed": "Deine Auswahl konnte nicht gespeichert werden. Bitte versuche es erneut.",
+    "dataHeading": "Deine Daten",
+    "export": {
+      "title": "Eine Kopie deiner Daten",
+      "description": "Wir stellen alles, was dein Konto enthält — Bestellungen, Adressen und Einstellungen — als eine Datei zum Herunterladen zusammen.",
+      "request": "Meine Daten anfordern",
+      "requestAgain": "Erneut anfordern",
+      "preparing": "Wir stellen deine Datei zusammen. Wir benachrichtigen dich per E-Mail, sobald sie bereit ist.",
+      "asked": "Angefordert am {date}",
+      "download": "Meine Daten herunterladen",
+      "expires": "Der Link funktioniert bis zum {date}.",
+      "failed": "Beim Erstellen deiner Datei ist etwas schiefgegangen.",
+      "failedRequest": "Deine Anfrage konnte nicht gesendet werden. Bitte versuche es erneut."
+    }
+  },
+  "titles": {
+    "agreements": "Deine Zustimmungen",
+    "addresses": "Adressverwaltung",
+    "orders": "Deine Bestellungen",
+    "order": "Bestellung",
+    "exchange": "Dein Umtausch",
+    "exchangeRequest": "Artikel umtauschen",
+    "problem": "Problem mit dieser Bestellung?",
+    "returnRequest": "Artikel zurücksenden",
+    "return": "Deine Rücksendung",
+    "reviews": "Deine Bewertungen",
+    "claimRequest": "Problem melden",
+    "claim": "Deine Reklamation",
+    "addressesDescription": "Verwalte deine Adressen"
+  }
+}

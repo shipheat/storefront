@@ -1,0 +1,176 @@
+{
+  "heading": "Security",
+  "password": {
+    "heading": "Password",
+    "current": "Current password",
+    "new": "New password",
+    "confirm": "New password again",
+    "submit": "Change password",
+    "busy": "Changing…",
+    "changed": "Your password has been changed",
+    "required": "This field is required",
+    "short": "Use 8 or more characters with upper and lower case letters, a number and a symbol (@ $ ! % * ? & ^ # .). No spaces or other characters.",
+    "mismatch": "Both passwords must match"
+  },
+  "sessions": {
+    "heading": "Where you are signed in",
+    "hint": "Signing out everywhere ends every session, this one included — useful if you have used a shared computer. You will log in again afterwards.",
+    "revoke": "Sign out everywhere",
+    "revokeTitle": "Sign out of every device?",
+    "revokeDescription": "You will have to log in again here, on your phone, your tablet and anywhere else you use this account.",
+    "keep": "Stay signed in",
+    "list": {
+      "heading": "Your devices",
+      "thisDevice": "This device",
+      "lastUsed": "Last used",
+      "signedIn": "Signed in",
+      "revoke": "Sign out {device}",
+      "revokeTitle": "Sign out of {device}?",
+      "revokeDescription": "Anyone using that device will have to sign in again. If you do not recognise it, change your password too.",
+      "confirm": "Sign out",
+      "onlyThis": "You are not signed in anywhere else.",
+      "unavailable": "Your devices could not be shown just now."
+    }
+  },
+  "delete": {
+    "heading": "Delete your account",
+    "hint": "Your orders, addresses and saved details go with it, and we cannot get them back.",
+    "open": "Delete my account",
+    "title": "Delete your account?",
+    "description": "Your orders, addresses and saved details go with it, and we cannot get them back.",
+    "prompt": "Type your email address, {word}, to confirm",
+    "confirm": "Delete my account",
+    "cancel": "Keep my account",
+    "busy": "Deleting…"
+  },
+  "notices": {
+    "signedOutEverywhere": "You have been signed out everywhere. Log in again to continue."
+  },
+  "errors": {
+    "signed-out": "Your session has ended. Log in again.",
+    "invalid": "Some details were not accepted. Check them and try again.",
+    "wrong-password": "Your current password is not right.",
+    "weak-password": "Use upper and lower case letters, a digit and a special character (@$!%*?&^#.).",
+    "email-change": "Your email address cannot be changed here.",
+    "mismatch": "That is not the email address of this account.",
+    "open-orders": "Your account has orders still in progress. Try again once they are complete.",
+    "open-cases": "A return, exchange or claim on order {{orders}} is still being decided. You can delete your account once it is closed.",
+    "unavailable": "That did not work just now. Try again later.",
+    "same-email": "That is already your email address.",
+    "invalid-link": "That link is invalid, has expired or was already used."
+  },
+  "email": {
+    "heading": "Email address",
+    "current": "Your email is {email}.",
+    "newEmail": "New email address",
+    "password": "Current password",
+    "code": "Code from your current email",
+    "requestCode": "Send a code to {email}",
+    "submit": "Change email",
+    "busy": "Sending…",
+    "hint": "We will send a link to the new address. Nothing changes until you open it, and we will tell your current address too.",
+    "pending": "We sent a link to {email} on {date}. Open it to finish — until then, your email has not changed.",
+    "invalidEmail": "Enter an email address like name@example.com",
+    "invalidCode": "Send a code first, then enter all 6 digits."
+  },
+  "emailLink": {
+    "confirm": {
+      "heading": "Confirm your new email address",
+      "hint": "Press the button to make this your sign-in address.",
+      "submit": "Confirm my new address",
+      "done": "Your email address has been changed. Log in with your new address from now on.",
+      "next": "Log in"
+    },
+    "cancel": {
+      "heading": "Cancel the email change",
+      "hint": "Someone asked to change the email address of your account. If it was not you, cancel it here and change your password.",
+      "submit": "Cancel the change",
+      "done": "The change was cancelled. Your email address has not changed.",
+      "next": "Go to my account"
+    }
+  },
+  "passkeys": {
+    "heading": "Passkeys",
+    "empty": "You have no passkeys yet.",
+    "add": "Add a passkey",
+    "added": "Added {date}",
+    "lastUsed": "Last used {date}",
+    "neverUsed": "Never used",
+    "renameAction": "Rename",
+    "rename": "Rename {name}",
+    "name": "Passkey name",
+    "save": "Save",
+    "cancel": "Cancel",
+    "remove": "Remove {name}",
+    "removeTitle": "Remove {name}?",
+    "removeDescription": "You will no longer be able to sign in with it.",
+    "removeConfirm": "Remove",
+    "keep": "Keep it",
+    "unavailable": "Your passkeys could not be shown just now.",
+    "errors": {
+      "signed-out": "Your session has ended. Log in again.",
+      "expired": "That took too long. Try again.",
+      "refused": "That passkey was not accepted. Try again.",
+      "last-method": "This is your only way to sign in. Add another first, or set a password.",
+      "unavailable": "That did not work just now. Try again later."
+    }
+  },
+  "supportView": {
+    "refused": "This is a support view. How the customer signs in — password, email address, passkeys, sessions — and deleting the account stay theirs to change."
+  },
+  "signInMethods": {
+    "heading": "Connected accounts",
+    "unlinkAction": "Disconnect",
+    "unlink": "Disconnect {name}",
+    "unlinkTitle": "Disconnect {name}?",
+    "unlinkDescription": "You will no longer be able to sign in with it. You can connect it again later.",
+    "keep": "Keep it",
+    "link": "Connect {name}",
+    "errors": {
+      "last-method": "This is your only way to sign in. Set a password or add a passkey first.",
+      "expired": "That took too long. Try again.",
+      "signed-out": "Your session has ended. Sign in again.",
+      "connect-first": "Sign in to this account first, then connect the provider.",
+      "unverified": "The provider has not confirmed that email address.",
+      "taken": "That provider account is already connected to another account here.",
+      "unavailable": "That did not work just now. Try again."
+    }
+  },
+  "supportViews": {
+    "heading": "When staff viewed your account",
+    "empty": "Nobody from the shop has viewed your account.",
+    "unavailable": "The views of your account could not be loaded.",
+    "viewed": "Viewed by the shop's support",
+    "status": {
+      "pending": "Asked for, not opened yet",
+      "active": "Open now",
+      "ended": "Ended",
+      "expired": "Expired"
+    }
+  },
+  "emailCode": {
+    "heading": "Sign in with an email code",
+    "hint": "Use a one-time code sent to your email to sign in. Confirm your email first to turn this on.",
+    "enabled": "Email-code sign-in is on.",
+    "disabled": "Email-code sign-in is off.",
+    "unavailable": "We could not load your email-code settings.",
+    "request": "Send a code to enable",
+    "sent": "We sent a code to your account email. It expires in 10 minutes.",
+    "code": "6-digit code",
+    "verify": "Verify and enable",
+    "resend": "Send another code",
+    "cancel": "Cancel",
+    "disable": "Turn off email-code sign-in",
+    "retry": "Try again",
+    "loading": "Updating your settings…",
+    "errors": {
+      "invalid-code": "That code is incorrect or has expired. Try again or ask for a new code.",
+      "last-method": "This is your only way to sign in. Add another sign-in method first.",
+      "signed-out": "Your session has ended. Sign in again.",
+      "read-only": "Only you can change how you sign in. Leave the support view first.",
+      "rate-limited": "You have asked for several codes. Please wait before trying again.",
+      "human-check": "Please complete the security check and try again.",
+      "unavailable": "That did not work just now. Try again."
+    }
+  }
+}

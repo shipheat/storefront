@@ -1,0 +1,26 @@
+{
+  "heading": "Downloads",
+  "empty": "Nothing to download yet",
+  "notOffered": "This shop sells nothing to download.",
+  "failed": "We could not load your downloads just now. Please try again.",
+  "fromEmail": "You can also use the link in the email we sent when you bought each file.",
+  "row": {
+    "order": "Order {number}",
+    "remaining": "{left} of {max} downloads left",
+    "unlimited": "Unlimited downloads",
+    "none": "No downloads left",
+    "expires": "Available until {date}",
+    "download": "Download",
+    "active": "Ready",
+    "exhausted": "Used up",
+    "expired": "Expired",
+    "revoked": "Withdrawn"
+  },
+  "resolve": {
+    "not_signed_in": "Please sign in again to download this file.",
+    "not_found": "We could not find that download.",
+    "unusable": "This download is no longer available.",
+    "not_offered": "This shop sells nothing to download.",
+    "failed": "The download could not start. Please try again."
+  }
+}

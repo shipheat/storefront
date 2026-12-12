@@ -1,0 +1,156 @@
+{
+  "actionTitle": "Create account",
+  "actionSubTitle": "Enter an email address to join us.",
+  "serverErrorTitle": "Something went wrong",
+  "formOne": {
+    "email": {
+      "label": "Email",
+      "placeholder": "Enter your email address"
+    },
+    "continue": "Continue"
+  },
+  "formFooter": {
+    "or": "OR",
+    "googleLogin": "Sign in with Google",
+    "facebookLogin": "Sign in with Facebook"
+  },
+  "loginCallout": {
+    "alreadyHaveAccount": "Already have an account?",
+    "login": "Log in"
+  },
+  "formTwo": {
+    "subTitle": "We sent a code to your email address.",
+    "createAccount": "Create account",
+    "editEmail": "Edit Email Address",
+    "resendCodeIn": "Resend Code in <timer>{{time}}</timer> sec",
+    "resendCodeBtn": "Resend Code",
+    "otp": {
+      "label": "Enter the 6-digit code"
+    },
+    "firstName": {
+      "label": "First Name",
+      "placeholder": "enter your first name"
+    },
+    "lastName": {
+      "label": "Last Name",
+      "placeholder": "enter your last name"
+    },
+    "password": {
+      "label": "Password",
+      "placeholder": "enter your password",
+      "strong": "Strong",
+      "medium": "Medium",
+      "weak": "Weak",
+      "arialToggleLabel": "toggle password visibility"
+    },
+    "terms": {
+      "ageConsent": {
+        "label": "I am 16 years of age or older and agree with <terms>Terms of Service</terms> and the <privacy>Privacy Policy</privacy>."
+      }
+    }
+  },
+  "passwordReset": {
+    "backToLogin": "Back to log in",
+    "retry": "Request another reset link",
+    "success": "Your password was reset. You can now log in.",
+    "request": {
+      "heading": "Reset your password",
+      "hint": "We will email you a link to set a new password.",
+      "email": "Email",
+      "submit": "Send reset link",
+      "busy": "Sending…",
+      "sent": "If that address has an account, a reset link is on its way.",
+      "invalidEmail": "Enter a valid email address",
+      "rateLimited": "Too many attempts. Try again later.",
+      "notConfigured": "Password recovery is not available for this shop.",
+      "error": "Password recovery is unavailable just now. Try again later.",
+      "humanCheck": "Complete the check below, then try again."
+    },
+    "reset": {
+      "heading": "Set a new password",
+      "password": "New password",
+      "confirm": "New password again",
+      "submit": "Set password",
+      "busy": "Saving…",
+      "shortPassword": "Use 8 to 128 characters with upper and lower case letters, a number and a symbol (@ $ ! % * ? & ^ # .). No spaces or other characters.",
+      "mismatch": "Both passwords must match",
+      "invalid": "That reset link is invalid or has expired.",
+      "weakPassword": "Use 8 to 128 characters with upper and lower case letters, a number and a symbol (@ $ ! % * ? & ^ # .). No spaces or other characters.",
+      "rateLimited": "Too many attempts. Try again later.",
+      "error": "Password recovery is unavailable just now. Try again later."
+    }
+  },
+  "successFlow": {
+    "title": "Welcome to the family!",
+    "subTitle": "Your account has been successfully created!",
+    "continue": "Proceed to Login"
+  },
+  "login": {
+    "humanCheck": "Complete the check below, then log in again.",
+    "passkey": {
+      "title": "Use a passkey",
+      "hint": "Sign in with your fingerprint, face or screen lock — no password to type.",
+      "signIn": "Sign in with a passkey"
+    },
+    "passkeyUnavailable": "Passkey sign-in is not available just now. Use your password.",
+    "passkeyFailed": "That passkey could not sign you in. Try again or use your password.",
+    "social": {
+      "continueWith": "Continue with {provider}",
+      "separator": "or",
+      "errors": {
+        "expired": "That sign-in took too long or was started in another browser. Try again.",
+        "connect-first": "An account already uses this email address. Sign in to it, then connect this provider under Account security.",
+        "unverified": "The provider has not confirmed this email address, so we cannot sign you in with it.",
+        "taken": "That provider account is already connected to another account here.",
+        "unavailable": "Signing in this way is not available right now. Use your password instead."
+      }
+    },
+    "heading": "Log in",
+    "email": "Email",
+    "password": "Password",
+    "submit": "Log in",
+    "busy": "Logging in…",
+    "forgot": "Forgot your password?",
+    "register": "New here? Create an account",
+    "invalidEmail": "Enter a valid email address",
+    "passwordRequired": "Enter your password",
+    "errorTitle": "We couldn’t log you in",
+    "sheetDescription": "Sign in to continue where you left off.",
+    "emailCode": {
+      "heading": "Sign in with an email code",
+      "hint": "Use a one-time code sent to your email to sign in.",
+      "code": "6-digit sign-in code",
+      "codeSubmit": "Sign in with code",
+      "request": "Email me a sign-in code",
+      "resend": "Send another code",
+      "sent": "We sent a code to this email. It is valid for 10 minutes.",
+      "loading": "Working…",
+      "errors": {
+        "credentials": "That email and password do not match. Try again, or continue as a guest.",
+        "invalid-code": "That code is incorrect or has expired. Try again or ask for a new code.",
+        "incomplete-code": "Enter all six digits of the code, then try again.",
+        "cart": "We could not reconnect your basket. Try signing in again, or continue as a guest.",
+        "session": "We could not finish signing you in. Please try again.",
+        "human-check": "Please complete the security check and try again.",
+        "rate-limited": "Please wait before asking for another code.",
+        "unavailable": "Sign-in is not available just now. Please try again."
+      }
+    }
+  },
+  "socialSignUp": {
+    "heading": "Create your account",
+    "intro": "You are signing in for the first time with this address:",
+    "firstName": "First name",
+    "lastName": "Last name",
+    "marketing": "Email me news and offers. I can unsubscribe at any time.",
+    "submit": "Create account",
+    "acceptRequired": "Accept the required terms above to create your account.",
+    "nameLength": "Each name needs between 2 and 20 characters.",
+    "backToLogin": "Back to sign in",
+    "errors": {
+      "expired": "This sign-up has expired. Sign in with the provider again.",
+      "unavailable": "We could not create your account just now. Try again."
+    },
+    "consentImplied": "By creating an account you agree to our {documents}."
+  }
+}

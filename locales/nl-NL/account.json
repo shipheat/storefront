@@ -1,0 +1,53 @@
+{
+  "buttons": {
+    "save": "Opslaan"
+  },
+  "inputs": {
+    "select": {
+      "placeholder": "Kies {{fieldName}}...",
+      "searchPlaceholder": "Zoek {{fieldName}}..."
+    }
+  },
+  "messages": {
+    "updateErrorTitle": "Er is een fout opgetreden bij het bijwerken van uw account. Probeer het opnieuw.",
+    "updateSuccess": "Succes! Uw wijzigingen zijn opgeslagen",
+    "updateSuccessTitle": "Uw account is succesvol bijgewerkt."
+  },
+  "orderEdit": {
+    "heading": "Bestellingswijziging",
+    "subtotal": "Subtotaal",
+    "discount": "Korting",
+    "shipping": "Verzending",
+    "tax": "Belasting",
+    "total": "Nieuw totaal",
+    "difference": "Te betalen verschil",
+    "provider": "Betaalmethode",
+    "chooseProvider": "Kies hoe u wilt betalen",
+    "approve": "Wijziging goedkeuren",
+    "reject": "Wijziging weigeren",
+    "completePayment": "Betaling voltooien en goedkeuren",
+    "pending": "Uw wijziging wordt toegepast…",
+    "refused": "De wijziging kon niet worden goedgekeurd. Probeer het opnieuw.",
+    "intro": "Keur de wijziging goed, of weiger deze en houd de bestelling zoals die was.",
+    "toRefund": "Terug te betalen",
+    "noDifference": "Geen verschil te betalen",
+    "methodRequired": "Kies eerst hoe u het verschil wilt betalen."
+  },
+  "agreements": {
+    "heading": "Je toestemmingen",
+    "empty": "Je hebt nog nergens mee ingestemd",
+    "version": "v{version}",
+    "agreedOn": "Akkoord op {date}",
+    "declinedOn": "Geweigerd op {date}",
+    "source": "bij {source}",
+    "declined": "Geweigerd",
+    "outdated": "Nieuwere versie",
+    "outdatedLink": "Huidige versie lezen",
+    "terms": "Voorwaarden",
+    "privacy": "Privacy",
+    "returns": "Retourneren",
+    "cookies": "Cookies",
+    "newsletter": "Nieuwsbrief",
+    "custom": "Overig"
+  }
+}

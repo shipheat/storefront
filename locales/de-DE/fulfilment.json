@@ -1,0 +1,298 @@
+{
+  "giftCard": {
+    "notADenomination": "Wähle einen der angezeigten Beträge.",
+    "failed": {
+      "invalid_recipient": "Prüfe, für wen der Geschenkgutschein ist und an welchem Tag er verschickt wird.",
+      "invalid_quantity": "Wähle mindestens einen Geschenkgutschein.",
+      "recipient_conflict": "In deinem Warenkorb liegt schon ein Geschenkgutschein über diesen Betrag für jemand anderen. Ändere im Warenkorb, für wen er ist, oder wähle einen anderen Betrag.",
+      "not_added": "Der Geschenkgutschein konnte nicht hinzugefügt werden. Bitte versuche es erneut.",
+      "kind_not_sellable": "Geschenkgutscheine sind im Moment nicht verfügbar.",
+      "recipient_not_saved": "Wir konnten nicht speichern, für wen der Geschenkgutschein ist, daher wurde nichts hinzugefügt. Bitte versuche es erneut.",
+      "rollback_failed": "Der Geschenkgutschein liegt ohne Empfänger in deinem Warenkorb. Gib im Warenkorb an, für wen er ist, bevor du bezahlst.",
+      "unreachable": "Der Warenkorb ist nicht erreichbar. Es wurde nichts hinzugefügt."
+    },
+    "cart": {
+      "required": "Sag uns, für wen dieser Geschenkgutschein ist, bevor du bezahlst.",
+      "saveFailed": "Wir konnten nicht speichern, für wen der Geschenkgutschein ist. Bitte versuche es erneut."
+    },
+    "recipient": {
+      "heading": "Für wen ist dieser Geschenkgutschein?",
+      "email": "Deine E-Mail-Adresse",
+      "name": "Dein Name",
+      "message": "Nachricht",
+      "deliverAt": "Verschicken am",
+      "submit": "Speichern",
+      "busy": "Wird gespeichert…",
+      "invalidEmail": "Gib eine gültige E-Mail-Adresse ein"
+    },
+    "redeem": {
+      "label": "Geschenkkarte",
+      "placeholder": "Geschenkkartennummer eingeben",
+      "apply": "Einlösen",
+      "remove": "{code} entfernen",
+      "failed": {
+        "empty": "Gib eine Geschenkkartennummer ein.",
+        "not_found": "Wir konnten keine Geschenkkarte mit dieser Nummer finden.",
+        "currency_mismatch": "Diese Geschenkkarte hat eine andere Währung als dein Warenkorb.",
+        "already_applied": "Diese Geschenkkarte ist bereits auf deinen Warenkorb angewendet.",
+        "nothing_due": "Dein Warenkorb ist bereits vollständig gedeckt.",
+        "below_minimum": "Diese Geschenkkarte kann für diese Bestellung nicht verwendet werden: Der Restbetrag wäre kleiner als die kleinste mögliche Kartenzahlung. Das Guthaben bleibt auf der Karte.",
+        "unusable": "Diese Geschenkkarte kann derzeit nicht verwendet werden.",
+        "too_many_attempts": "Das waren viele Versuche hintereinander. Warte bitte eine Minute und versuche es dann erneut.",
+        "human_check_required": "Bitte setze unten das Häkchen, um zu zeigen, dass du kein Roboter bist, und versuche deinen Code dann noch einmal.",
+        "unreachable": "Der Warenkorb war nicht erreichbar. Bitte versuche es erneut."
+      },
+      "keptBack": "Wir haben {kept} deines Guthabens zurückbehalten, weil diese Zahlung mindestens {minimum} betragen muss. Es bleibt auf deiner Geschenkkarte oder in deinem Konto für das nächste Mal.",
+      "idealOffer": "Zahlst du mit iDEAL? Dafür gibt es keinen Mindestbetrag, also nutzen wir dein ganzes Guthaben.",
+      "idealFull": "Du zahlst mit iDEAL. Dafür gibt es keinen Mindestbetrag, also haben wir dein ganzes Guthaben genutzt.",
+      "payAnotherWay": "Anders bezahlen",
+      "nothingToPay": {
+        "heading": "Nichts zu zahlen",
+        "body": "Deine Geschenkkarte deckt diese Bestellung. Prüfe sie und gib sie auf – Zahlungsdaten sind nicht nötig.",
+        "review": "Bestellung prüfen"
+      }
+    },
+    "points": {
+      "field": "Punkte einsetzen",
+      "balance": "{points} Punkte verfügbar",
+      "useAll": "Alle {points} einsetzen",
+      "submit": "Punkte einsetzen",
+      "remove": "Entfernen",
+      "applied": "{points} Punkte auf diese Bestellung",
+      "tooMany": "Du kannst bis zu {points} Punkte für diese Bestellung einsetzen",
+      "applyFailed": "Aus deinen Punkten wurde die Geschenkkarte {code}, sie konnte aber nicht angewendet werden. Gib sie oben ein.",
+      "failed": "Wir konnten deine Punkte nicht einsetzen. Bitte versuche es erneut."
+    },
+    "storeCredit": {
+      "toggle": "Mein Guthaben einsetzen ({amount} verfügbar)",
+      "applied": "{amount} Guthaben angewendet",
+      "failed": {
+        "empty": "Melde dich an, um dein Guthaben zu nutzen.",
+        "not_found": "Dein Guthaben wurde nicht gefunden.",
+        "currency_mismatch": "Dein Guthaben hat eine andere Währung als dein Warenkorb.",
+        "already_applied": "Dein Guthaben ist bereits auf deinen Warenkorb angewendet.",
+        "nothing_due": "Dein Warenkorb ist bereits vollständig gedeckt.",
+        "below_minimum": "Dein Guthaben kann für diese Bestellung nicht verwendet werden: Der Restbetrag wäre kleiner als die kleinste mögliche Kartenzahlung. Es bleibt in deinem Konto.",
+        "unusable": "Dein Guthaben kann derzeit nicht verwendet werden.",
+        "too_many_attempts": "Das waren viele Versuche hintereinander. Warte bitte eine Minute und versuche es dann erneut.",
+        "human_check_required": "Bitte setze unten das Häkchen, um zu zeigen, dass du kein Roboter bist, und versuche deinen Code dann noch einmal.",
+        "unreachable": "Der Warenkorb war nicht erreichbar. Bitte versuche es erneut.",
+        "not_signed_in": "Melde dich an, um dein Guthaben zu nutzen."
+      }
+    },
+    "earn": {
+      "one": "{count} Punkt sammeln",
+      "other": "{count} Punkte sammeln"
+    },
+    "options": {
+      "toggle": "Das ist ein Geschenk",
+      "message": "Grußbotschaft",
+      "messagePlaceholder": "Die Notiz, die wir beilegen",
+      "remaining": "Noch {count} Zeichen",
+      "wrap": "Geschenkverpackung hinzufügen ({price})",
+      "wrapFree": "Geschenkverpackung hinzufügen",
+      "reasons": {
+        "gift_options_unavailable": "Dieser Shop bietet keine Geschenkoptionen an.",
+        "gift_options_not_marked": "Markiere den Artikel zuerst als Geschenk.",
+        "gift_options_kind": "Dieser Artikel kann nicht als Geschenk gesendet werden.",
+        "gift_message_unavailable": "Dieser Shop legt keine Grußbotschaften bei.",
+        "gift_message_too_long": "Diese Botschaft ist zu lang.",
+        "gift_wrap_unavailable": "Dieser Shop bietet keine Geschenkverpackung an.",
+        "gift_wrap_excluded": "Dieser Artikel kann nicht verpackt werden."
+      }
+    }
+  },
+  "cartLine": "Oder abholen in {{store}}",
+  "methods": {
+    "group": "Wie du diese Bestellung erhältst",
+    "delivery": "Liefern",
+    "pickup": "Im Geschäft abholen",
+    "pickupPoint": "Abholstation"
+  },
+  "stores": {
+    "group": "Geschäft wählen",
+    "empty": "Kein Geschäft kann diese Bestellung übergeben.",
+    "free": "Kostenlos",
+    "distance": "{distance} entfernt",
+    "openUntil": "Jetzt geöffnet, schließt um {time}",
+    "closed": "Jetzt geschlossen",
+    "hoursNotSet": "Öffnungszeiten nicht angegeben",
+    "showHours": "Öffnungszeiten und Anfahrt zu {store}",
+    "instructions": "Abholung in diesem Geschäft",
+    "inStock": "Auf Lager",
+    "shipToStore": "Wird ins Geschäft geliefert",
+    "unavailable": "Nicht verfügbar",
+    "reasonOutOfStock": "In diesem Geschäft nicht auf Lager",
+    "reasonPreorder": "Noch nicht erschienen",
+    "reasonClosed": "Dieses Geschäft nimmt keine Abholungen an"
+  },
+  "availability": {
+    "title": "Verfügbarkeit im Geschäft prüfen",
+    "loading": "Geschäfte in deiner Nähe werden geprüft…",
+    "error": "Wir konnten die Geschäfte gerade nicht prüfen. Bitte versuche es erneut.",
+    "empty": "Zurzeit hat keines unserer Geschäfte diesen Artikel.",
+    "inStock": "Auf Lager",
+    "low": "Geringer Bestand",
+    "out": "Nicht auf Lager",
+    "unknown": "Im Geschäft nachfragen",
+    "distance": "{distance} entfernt"
+  },
+  "points": {
+    "search": "Paketshop finden",
+    "queryLabel": "Postleitzahl",
+    "queryPlaceholder": "z. B. 10115",
+    "submit": "Suchen",
+    "idle": "Gib eine Postleitzahl ein, um Paketshops in deiner Nähe zu sehen.",
+    "loading": "Wir suchen Paketshops…",
+    "empty": "Keine Paketshops in der Nähe von {query}. Versuche eine Postleitzahl in der Umgebung.",
+    "unavailable": "Wir können gerade keine Paketshops anzeigen. Bitte wähle eine andere Methode.",
+    "group": "Paketshop auswählen",
+    "distance": "{distance} entfernt",
+    "openUntil": "Jetzt geöffnet, schließt um {time}",
+    "closed": "Jetzt geschlossen",
+    "locker": "Packstation",
+    "shop": "Paketshop"
+  },
+  "map": {
+    "show": "Karte anzeigen",
+    "hide": "Karte ausblenden",
+    "storesLabel": "Karte der Geschäfte aus der Liste unten",
+    "storesList": "Alle Geschäfte stehen in der Liste unten – mit oder ohne Karte.",
+    "pointsLabel": "Karte der Paketshops aus der Liste unten",
+    "pointsList": "Alle Paketshops stehen in der Liste unten – mit oder ohne Karte.",
+    "failed": "Die Karte konnte nicht geladen werden. Wähle über die Liste unten."
+  },
+  "vouchers": {
+    "note": {
+      "not_targeted": "{codes}: gilt nicht für diesen Artikel",
+      "voucher_codes_excluded": "{codes}: dieser Artikel ist von Gutscheincodes ausgeschlossen",
+      "promotions_not_allowed": "{codes}: dieser Artikel ist von Rabatten ausgeschlossen",
+      "gift_card": "{codes}: Gutscheine gelten nicht für Geschenkkarten",
+      "other": "{codes}: gilt nicht für diesen Artikel"
+    },
+    "summary": {
+      "covers": "Gilt für {covered} von {total} Artikeln",
+      "remove": "{code} entfernen",
+      "removeShort": "Entfernen",
+      "delivery": "{amount} Versand"
+    },
+    "notice": {
+      "replaced": "{new} hat {old} ersetzt.",
+      "droppedOne": "{codes} wurde aus dem Warenkorb entfernt.",
+      "droppedMany": "{codes} wurden aus dem Warenkorb entfernt.",
+      "nothing": "{code} gilt für keinen Artikel im Warenkorb.",
+      "limitHint": "Entferne einen, um einen anderen zu nutzen.",
+      "limitOne": "Dieser Shop erlaubt einen Gutschein pro Bestellung.",
+      "limitMany": "Dieser Shop erlaubt {limit} Gutscheine pro Bestellung."
+    },
+    "refused": {
+      "voucher_limit_reached": "Dieser Shop erlaubt {limit} Gutscheine pro Bestellung. Entferne einen, um einen anderen zu nutzen.",
+      "limit_unknown": "Dein Warenkorb enthält bereits so viele Gutscheine, wie dieser Shop erlaubt. Entferne einen, um einen anderen zu nutzen.",
+      "voucher_covers_nothing": "{code} gilt für keinen Artikel im Warenkorb.",
+      "not_eligible": "Dein Warenkorb erfüllt die Bedingungen von {code} nicht.",
+      "invalid": "Diesen Code kennen wir nicht, oder er ist nicht mehr gültig.",
+      "too_many_attempts": "Das waren viele Codes hintereinander. Warte bitte eine Minute und versuche es dann erneut.",
+      "human_check_required": "Bitte setze unten das Häkchen, um zu zeigen, dass du kein Roboter bist, und versuche deinen Code dann noch einmal.",
+      "failed": "Der Code konnte nicht geprüft werden. Bitte versuche es erneut."
+    },
+    "dropped": {
+      "voucher_covers_nothing": "{codes} gilt für keinen Artikel im Warenkorb mehr und wurde entfernt.",
+      "not_eligible": "{codes} wurde entfernt: Dein Warenkorb erfüllt die Bedingungen nicht mehr."
+    },
+    "picker": {
+      "trigger": "Gutschein einlösen",
+      "triggerCount": "Gutschein einlösen ({count})",
+      "title": "Deine Gutscheine",
+      "description": "Wähle einen Gutschein für diesen Warenkorb.",
+      "empty": "Du hast noch keine Gutscheine.",
+      "loading": "Deine Gutscheine werden geladen",
+      "error": "Deine Gutscheine konnten nicht geladen werden.",
+      "retry": "Erneut versuchen",
+      "saveLabel": "Gutscheincode hinzufügen",
+      "savePlaceholder": "Code eingeben",
+      "save": "Speichern",
+      "saved": "{code} ist in deinem Konto gespeichert.",
+      "saveFailed": {
+        "signed-out": "Melde dich an, um einen Gutschein zu speichern.",
+        "invalid": "Diesen Code kennen wir nicht, oder er ist nicht mehr gültig.",
+        "already-saved": "Dieser Gutschein ist bereits in deinem Konto.",
+        "not-allowed": "In diesem Shop können Gutscheine nicht gespeichert werden.",
+        "too-many-attempts": "Das waren viele Codes hintereinander. Warte bitte eine Minute und versuche es dann erneut.",
+        "human-check-required": "Bitte setze unten das Häkchen, um zu zeigen, dass du kein Roboter bist, und versuche deinen Code dann noch einmal.",
+        "failed": "Der Gutschein konnte nicht gespeichert werden. Bitte versuche es erneut."
+      },
+      "forgetFailed": {
+        "signed-out": "Deine Anmeldung ist abgelaufen. Melde dich erneut an, um {code} zu entfernen.",
+        "not-allowed": "{code} ist vom Shop und bleibt deshalb in deinem Konto.",
+        "failed": "Wir konnten {code} gerade nicht entfernen. Versuchst du es gleich noch einmal?"
+      }
+    },
+    "card": {
+      "percentOff": "{percent} % Rabatt",
+      "amountOff": "{amount} Rabatt",
+      "validUntil": "Gültig bis {date}",
+      "applied": "In deinem Warenkorb",
+      "apply": "Einlösen",
+      "useInstead": "Stattdessen nutzen",
+      "remove": "Entfernen",
+      "applyName": "{code} einlösen",
+      "useInsteadName": "Stattdessen {code} nutzen",
+      "removeName": "{code} entfernen",
+      "takesOff": "Zieht {amount} von diesem Warenkorb ab.",
+      "coversAll": "Gilt für alle Artikel.",
+      "coversSome": "Gilt für {covered} von {total} Artikeln.",
+      "notCovered": "Gilt nicht für: {items}.",
+      "replaces": "Ersetzt {code} in deinem Warenkorb.",
+      "shippingPending": "Der Versandrabatt wird an der Kasse abgezogen.",
+      "blockedLimit": "Dein Warenkorb enthält bereits {limit} Gutscheine. Entferne einen, um diesen zu nutzen.",
+      "blockedOther": "Kann für diesen Warenkorb nicht genutzt werden.",
+      "source": {
+        "staff": "Vom Shop",
+        "saved": "Von dir gespeichert",
+        "welcome": "Willkommensgeschenk",
+        "birthday": "Geburtstagsgeschenk"
+      },
+      "blocked": {
+        "voucher_limit_reached": "Dein Warenkorb enthält bereits so viele Gutscheine, wie dieser Shop erlaubt.",
+        "voucher_covers_nothing": "Gilt für keinen Artikel im Warenkorb.",
+        "not_eligible": "Dein Warenkorb erfüllt die Bedingungen dieses Gutscheins nicht.",
+        "expired": "Dieser Gutschein ist abgelaufen."
+      },
+      "forget": "Aus meinem Konto entfernen",
+      "forgetName": "{code} aus meinem Konto entfernen",
+      "forgetTitle": "{code} aus deinem Konto entfernen?",
+      "forgetDescription": "Er steht dann nicht mehr bei deinen Gutscheinen, und du brauchst den Code, um ihn wieder hinzuzufügen.",
+      "forgetConfirm": "Gutschein entfernen",
+      "forgetCancel": "Gutschein behalten"
+    },
+    "shipping": {
+      "items": "Versand nicht enthalten",
+      "itemsAndShipping": "Gilt auch für den Versand",
+      "shipping": "Nur für den Versand",
+      "pending": "wird an der Kasse abgezogen"
+    },
+    "checkout": {
+      "deliveryDiscount": "Enthält {amount} Rabatt auf den Versand."
+    }
+  },
+  "express": {
+    "divider": "oder",
+    "paypalNotStarted": "PayPal konnte nicht gestartet werden. Bitte versuche es erneut.",
+    "repriced": "Deine Adresse hat die Summe geändert. Sieh sie dir an und bezahle dann erneut."
+  },
+  "summary": {
+    "ready": {
+      "today": "Heute ab {time} abholbereit",
+      "tomorrow": "Morgen ab {time} abholbereit",
+      "weekday": "Am {weekday} abholbereit",
+      "date": "Am {date} abholbereit"
+    },
+    "hours": {
+      "closed": "Geschlossen",
+      "dayRange": "{from}–{to}",
+      "timeRange": "{open}–{close}",
+      "spanSeparator": ", "
+    },
+    "dateRange": "{from}–{to}"
+  }
+}

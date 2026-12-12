@@ -1,0 +1,111 @@
+{
+  "totals": {
+    "heading": "Bestellübersicht",
+    "subtotal": "Zwischensumme",
+    "discount": "Rabatt",
+    "giftCard": "Geschenkkarte",
+    "storeCredit": "Guthaben",
+    "shipping": "Versand",
+    "shippingFree": "Kostenlos",
+    "shippingUnknown": "Wird an der Kasse berechnet",
+    "tax": "MwSt.",
+    "taxIncluded": "Enthaltene MwSt.",
+    "total": "Gesamt",
+    "dueNow": "Jetzt fällig",
+    "dueLater": "Fällig bei deinem Termin",
+    "shippingEstimated": "Versand nach {country}",
+    "estimated": "{price} (geschätzt)",
+    "estimatedTotal": "Geschätzter Gesamtbetrag",
+    "voucherCovers": "Gilt für {covered} von {total} Artikeln",
+    "voucherRemove": "{code} entfernen",
+    "voucherRemoveShort": "Entfernen",
+    "voucherDelivery": "{amount} Versand"
+  },
+  "line": {
+    "quantity": "Menge {count}",
+    "remove": "Entfernen",
+    "saveForLater": "Für später merken",
+    "giftTo": "Für {name} ({email})",
+    "giftToEmail": "Für {email}",
+    "bookingWith": "{date}, {time} · {professional}",
+    "booking": "{date}, {time}",
+    "removeServiceTitle": "Diesen Termin entfernen?",
+    "removeServiceDescription": "Die Zeit ist für dich reserviert. Wenn du sie entfernst, wird sie wieder freigegeben – vielleicht ist sie dann nicht mehr da, wenn du es dir anders überlegst.",
+    "removeServiceConfirm": "Termin entfernen",
+    "removeServiceCancel": "Termin behalten",
+    "claimHold": "Für dich reserviert",
+    "editGiftRecipient": "Empfänger ändern",
+    "addGiftRecipient": "Empfänger angeben",
+    "giftRecipientTitle": "Empfänger der Geschenkkarte",
+    "giftSendOn": "Versand am {date}",
+    "editVariant": "Option ändern",
+    "editVariantName": "Option von {title} ändern",
+    "gift": "Geschenk",
+    "giftMessage": "„{message}“",
+    "holdLapsed": "Die für dich reservierte Zeit ist abgelaufen. Der Rest deines Warenkorbs bleibt erhalten.",
+    "rebook": "Andere Zeit wählen",
+    "notForCheckout": "Nicht bestellbar",
+    "notForCheckoutSoldOut": "Das ist ausverkauft. Entferne es, um den Rest deines Warenkorbs zu bestellen.",
+    "notForCheckoutShort": "Nur noch {count} übrig. Ändere die Menge auf {count} oder entferne es, um zu bestellen.",
+    "onlyLeft": "Nur noch {count} übrig"
+  },
+  "page": {
+    "heading": "Dein Warenkorb ({count})",
+    "checkout": "Zur Kasse",
+    "continueShopping": "Weiter einkaufen",
+    "empty": "Dein Warenkorb ist leer",
+    "emptyHint": "Sobald du etwas hinzufügst, erscheint es hier.",
+    "upsell": "Passt gut dazu",
+    "editVariantLoadFailed": "Wir konnten die Optionen für diesen Artikel nicht laden. Bitte versuche es erneut.",
+    "editVariantSaveFailed": "Wir konnten diesen Artikel nicht ändern. Bitte versuche es erneut.",
+    "checkoutBlocked": "Etwas in deinem Warenkorb kann nicht bestellt werden. Entferne es oder ändere die Menge, um weiterzumachen.",
+    "checkoutUnavailable": "Die Kasse ist vorübergehend geschlossen. Deine Artikel bleiben im Warenkorb.",
+    "checkoutLinkUnavailable": "Wir konnten die Kasse nicht starten. Deine Artikel sind noch im Warenkorb. Bitte versuche es erneut.",
+    "sessionExpired": "Deine Sitzung ist abgelaufen, deshalb haben wir deine Artikel und Preise noch einmal geprüft.",
+    "stockChanged": "Wir haben deine Artikel noch einmal geprüft: Etwas in deinem Warenkorb ist nicht mehr verfügbar."
+  },
+  "lineFailed": "Das hat nicht geklappt. Bitte versuche es erneut.",
+  "saved": {
+    "heading": "Für später gemerkt ({count})",
+    "item": {
+      "moveToCart": "In den Warenkorb",
+      "removeText": "Entfernen",
+      "remove": "{product} entfernen",
+      "unavailable": "Nicht mehr verfügbar",
+      "unknownProduct": "diesen Artikel"
+    }
+  },
+  "editVariant": {
+    "title": "Option ändern",
+    "loading": "Optionen werden geladen…",
+    "onlyOne": "Dieses Produkt gibt es nur in einer Ausführung.",
+    "update": "Warenkorb aktualisieren",
+    "cancel": "Abbrechen",
+    "close": "Schließen",
+    "colour": "Farbe"
+  },
+  "freeShipping": {
+    "remaining": "Noch {amount} bis zur kostenlosen Lieferung",
+    "reached": "Die Lieferung ist für dich kostenlos",
+    "progress": "Fortschritt bis zur kostenlosen Lieferung"
+  },
+  "estimator": {
+    "title": "Lieferkosten berechnen",
+    "country": "Land",
+    "postalCode": "Postleitzahl",
+    "optional": "(optional)",
+    "submit": "Berechnen",
+    "loading": "Wird berechnet…",
+    "error": "Wir konnten die Lieferkosten nicht berechnen. Bitte versuche es erneut.",
+    "invalidPostalCode": "Prüfe die Postleitzahl",
+    "unserved": "Wir liefern noch nicht nach {country}",
+    "free": "Kostenlos"
+  },
+  "mini": {
+    "checkout": "Zur Kasse",
+    "viewCart": "Warenkorb ansehen",
+    "empty": "Dein Warenkorb ist leer",
+    "emptyHint": "Sobald du etwas hinzufügst, erscheint es hier.",
+    "popular": "Gerade beliebt"
+  }
+}

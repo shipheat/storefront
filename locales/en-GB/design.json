@@ -1,0 +1,42 @@
+{
+  "webAddressOverview": {
+    "heading": "Web address",
+    "main": "Main address",
+    "permanent": "Your paakd address stays with your shop.",
+    "nextChange": "You can change your main address again from {date}.",
+    "extraChange": "One extra change is available for your shop.",
+    "switchTiming": "A switch takes effect within a minute. For up to five minutes, visitors may pass through your previous address first.",
+    "use": "Use {hostname}"
+  },
+  "webAddressDomains": {
+    "heading": "Your own domains",
+    "domain": "Domain",
+    "attach": "Attach domain",
+    "empty": "No own domain yet.",
+    "pending": "Waiting for your DNS record.",
+    "verifying": "Your certificate is being issued.",
+    "active": "Live.",
+    "failed": "Your domain no longer points to paakd. We moved your shop back to {fallback} and will switch again once it does.",
+    "alias": "For a bare domain, use an ALIAS or flattened CNAME if your DNS provider offers it.",
+    "www": "Otherwise, use www and forward the bare domain to it.",
+    "timing": "Your domain is usually live within 10 minutes of its DNS record being in place.",
+    "recovery": "If DNS stops pointing to paakd, we fall back after about 10 minutes and restore your domain when it returns.",
+    "check": "Check again",
+    "makeMain": "Make main",
+    "remove": "Remove",
+    "copy": "Copy {value}",
+    "nextChange": "You can switch again from {date}."
+  },
+  "webAddressSwitchDialog": {
+    "title": "Use {hostname} as your main address?",
+    "description": "Your other addresses will redirect to this one.",
+    "signIn": "You and your team may need to sign in again.",
+    "passkeys": "Passkeys may need to be set up again on the new address.",
+    "redirect": "Update these sign-in redirect addresses at your providers:",
+    "yearly": "This uses your yearly change.",
+    "timing": "The switch takes effect within a minute. For up to five minutes, visitors may pass through your previous address first.",
+    "copy": "Copy {value}",
+    "cancel": "Keep current address",
+    "confirm": "Use {hostname}"
+  }
+}

@@ -1,0 +1,298 @@
+{
+  "giftCard": {
+    "notADenomination": "Kies een van de getoonde bedragen.",
+    "failed": {
+      "invalid_recipient": "Controleer voor wie de cadeaukaart is en op welke dag we hem versturen.",
+      "invalid_quantity": "Kies minstens één cadeaukaart.",
+      "recipient_conflict": "Je winkelwagen heeft al een cadeaukaart van dit bedrag voor iemand anders. Wijzig in je winkelwagen voor wie die is, of kies een ander bedrag.",
+      "not_added": "De cadeaukaart kon niet worden toegevoegd. Probeer het opnieuw.",
+      "kind_not_sellable": "Cadeaukaarten zijn op dit moment niet beschikbaar.",
+      "recipient_not_saved": "We konden niet opslaan voor wie de cadeaukaart is, dus er is niets toegevoegd. Probeer het opnieuw.",
+      "rollback_failed": "De cadeaukaart staat in je winkelwagen zonder ontvanger. Geef in je winkelwagen aan voor wie hij is voordat je betaalt.",
+      "unreachable": "De winkelwagen is niet bereikbaar. Er is niets toegevoegd."
+    },
+    "cart": {
+      "required": "Vertel ons voor wie deze cadeaukaart is voordat je betaalt.",
+      "saveFailed": "We konden niet opslaan voor wie de cadeaukaart is. Probeer het opnieuw."
+    },
+    "recipient": {
+      "heading": "Voor wie is deze cadeaukaart?",
+      "email": "Hun e-mailadres",
+      "name": "Hun naam",
+      "message": "Bericht",
+      "deliverAt": "Versturen op",
+      "submit": "Opslaan",
+      "busy": "Opslaan…",
+      "invalidEmail": "Vul een geldig e-mailadres in"
+    },
+    "redeem": {
+      "label": "Cadeaukaart",
+      "placeholder": "Voer een cadeaukaartnummer in",
+      "apply": "Toepassen",
+      "remove": "{code} verwijderen",
+      "failed": {
+        "empty": "Voer een cadeaukaartnummer in.",
+        "not_found": "We konden geen cadeaukaart met dit nummer vinden.",
+        "currency_mismatch": "Deze cadeaukaart heeft een andere valuta dan je winkelwagen.",
+        "already_applied": "Deze cadeaukaart is al op je winkelwagen toegepast.",
+        "nothing_due": "Je winkelwagen is al volledig gedekt.",
+        "below_minimum": "Deze cadeaukaart kan niet voor deze bestelling worden gebruikt: wat er dan nog te betalen is, zou lager zijn dan de kleinste kaartbetaling. Het saldo blijft op de kaart.",
+        "unusable": "Deze cadeaukaart kan nu niet worden gebruikt.",
+        "too_many_attempts": "Dat zijn veel pogingen achter elkaar. Wacht even een minuutje en probeer het dan opnieuw.",
+        "human_check_required": "Vink het vakje hieronder aan om te laten zien dat je geen robot bent, en probeer je code dan opnieuw.",
+        "unreachable": "De winkelwagen was niet bereikbaar. Probeer het opnieuw."
+      },
+      "keptBack": "We hebben {kept} van je tegoed laten staan, omdat deze betaling minstens {minimum} moet zijn. Het blijft op je cadeaukaart of account staan voor een volgende keer.",
+      "idealOffer": "Betaal je met iDEAL? Daar geldt geen minimum, dus dan gebruiken we al je tegoed.",
+      "idealFull": "Je betaalt met iDEAL. Daar geldt geen minimum, dus we hebben al je tegoed gebruikt.",
+      "payAnotherWay": "Op een andere manier betalen",
+      "nothingToPay": {
+        "heading": "Niets te betalen",
+        "body": "Je cadeaukaart dekt deze bestelling. Controleer en plaats hem – betaalgegevens zijn niet nodig.",
+        "review": "Bestelling controleren"
+      }
+    },
+    "points": {
+      "field": "Punten gebruiken",
+      "balance": "{points} punten beschikbaar",
+      "useAll": "Alle {points} gebruiken",
+      "submit": "Punten gebruiken",
+      "remove": "Verwijderen",
+      "applied": "{points} punten korting op deze bestelling",
+      "tooMany": "Je kunt maximaal {points} punten voor deze bestelling gebruiken",
+      "applyFailed": "Je punten zijn cadeaukaart {code} geworden, maar die kon niet worden toegepast. Voer hem hierboven in.",
+      "failed": "We konden je punten niet gebruiken. Probeer het opnieuw."
+    },
+    "storeCredit": {
+      "toggle": "Mijn winkeltegoed gebruiken ({amount} beschikbaar)",
+      "applied": "{amount} winkeltegoed toegepast",
+      "failed": {
+        "empty": "Log in om je winkeltegoed te gebruiken.",
+        "not_found": "Je winkeltegoed is niet gevonden.",
+        "currency_mismatch": "Je winkeltegoed heeft een andere valuta dan je winkelwagen.",
+        "already_applied": "Je winkeltegoed is al op je winkelwagen toegepast.",
+        "nothing_due": "Je winkelwagen is al volledig gedekt.",
+        "below_minimum": "Je winkeltegoed kan niet voor deze bestelling worden gebruikt: wat er dan nog te betalen is, zou lager zijn dan de kleinste kaartbetaling. Het blijft in je account.",
+        "unusable": "Je winkeltegoed kan nu niet worden gebruikt.",
+        "too_many_attempts": "Dat zijn veel pogingen achter elkaar. Wacht even een minuutje en probeer het dan opnieuw.",
+        "human_check_required": "Vink het vakje hieronder aan om te laten zien dat je geen robot bent, en probeer je code dan opnieuw.",
+        "unreachable": "De winkelwagen was niet bereikbaar. Probeer het opnieuw.",
+        "not_signed_in": "Log in om je winkeltegoed te gebruiken."
+      }
+    },
+    "earn": {
+      "one": "Verdien {count} punt",
+      "other": "Verdien {count} punten"
+    },
+    "options": {
+      "toggle": "Dit is een cadeau",
+      "message": "Cadeauboodschap",
+      "messagePlaceholder": "Het briefje dat we meesturen",
+      "remaining": "Nog {count} tekens",
+      "wrap": "Cadeauverpakking toevoegen ({price})",
+      "wrapFree": "Cadeauverpakking toevoegen",
+      "reasons": {
+        "gift_options_unavailable": "Deze winkel biedt geen cadeau-opties.",
+        "gift_options_not_marked": "Markeer het artikel eerst als cadeau.",
+        "gift_options_kind": "Dit artikel kan niet als cadeau worden verstuurd.",
+        "gift_message_unavailable": "Deze winkel stuurt geen cadeauboodschappen mee.",
+        "gift_message_too_long": "Die boodschap is te lang.",
+        "gift_wrap_unavailable": "Deze winkel biedt geen cadeauverpakking.",
+        "gift_wrap_excluded": "Dit artikel kan niet worden ingepakt."
+      }
+    }
+  },
+  "cartLine": "Of afhalen bij {{store}}",
+  "methods": {
+    "group": "Hoe u deze bestelling ontvangt",
+    "delivery": "Bezorgen",
+    "pickup": "Afhalen in de winkel",
+    "pickupPoint": "Afhaalpunt"
+  },
+  "stores": {
+    "group": "Kies een winkel",
+    "empty": "Geen enkele winkel kan deze bestelling overhandigen.",
+    "free": "Gratis",
+    "distance": "{distance} verderop",
+    "openUntil": "Nu open, sluit om {time}",
+    "closed": "Nu gesloten",
+    "hoursNotSet": "Openingstijden niet vermeld",
+    "showHours": "Openingstijden en route naar {store}",
+    "instructions": "Afhalen in deze winkel",
+    "inStock": "Op voorraad",
+    "shipToStore": "Wordt naar de winkel gestuurd",
+    "unavailable": "Niet beschikbaar",
+    "reasonOutOfStock": "Niet op voorraad in deze winkel",
+    "reasonPreorder": "Nog niet verschenen",
+    "reasonClosed": "Deze winkel neemt geen afhaalorders aan"
+  },
+  "availability": {
+    "title": "Beschikbaarheid in de winkel bekijken",
+    "loading": "We controleren de winkels bij u in de buurt…",
+    "error": "We konden de winkels nu niet controleren. Probeer het opnieuw.",
+    "empty": "Momenteel heeft geen van onze winkels dit artikel.",
+    "inStock": "Op voorraad",
+    "low": "Beperkte voorraad",
+    "out": "Niet op voorraad",
+    "unknown": "Vraag in de winkel",
+    "distance": "{distance} verderop"
+  },
+  "points": {
+    "search": "Zoek een afhaalpunt",
+    "queryLabel": "Postcode",
+    "queryPlaceholder": "bijv. 1012 LG",
+    "submit": "Zoeken",
+    "idle": "Vul een postcode in om de afhaalpunten bij jou in de buurt te zien.",
+    "loading": "We zoeken afhaalpunten…",
+    "empty": "Geen afhaalpunten in de buurt van {query}. Probeer een postcode vlakbij.",
+    "unavailable": "We kunnen nu geen afhaalpunten laten zien. Kies een andere manier.",
+    "group": "Kies een afhaalpunt",
+    "distance": "{distance} verderop",
+    "openUntil": "Nu open, sluit om {time}",
+    "closed": "Nu gesloten",
+    "locker": "Pakketautomaat",
+    "shop": "Afhaalpunt"
+  },
+  "map": {
+    "show": "Kaart tonen",
+    "hide": "Kaart verbergen",
+    "storesLabel": "Kaart van de winkels in de lijst hieronder",
+    "storesList": "Elke winkel staat in de lijst hieronder, met of zonder kaart.",
+    "pointsLabel": "Kaart van de afhaalpunten in de lijst hieronder",
+    "pointsList": "Elk afhaalpunt staat in de lijst hieronder, met of zonder kaart.",
+    "failed": "De kaart kon niet worden geladen. Kies via de lijst hieronder."
+  },
+  "vouchers": {
+    "note": {
+      "not_targeted": "{codes}: niet geldig voor dit artikel",
+      "voucher_codes_excluded": "{codes}: dit artikel is uitgesloten van vouchercodes",
+      "promotions_not_allowed": "{codes}: dit artikel is uitgesloten van kortingen",
+      "gift_card": "{codes}: vouchers gelden niet voor cadeaukaarten",
+      "other": "{codes}: geldt niet voor dit artikel"
+    },
+    "summary": {
+      "covers": "Geldt voor {covered} van {total} artikelen",
+      "remove": "{code} verwijderen",
+      "removeShort": "Verwijderen",
+      "delivery": "{amount} bezorging"
+    },
+    "notice": {
+      "replaced": "{new} heeft {old} vervangen.",
+      "droppedOne": "{codes} is uit je winkelwagen verwijderd.",
+      "droppedMany": "{codes} zijn uit je winkelwagen verwijderd.",
+      "nothing": "{code} geldt voor geen enkel artikel in je winkelwagen.",
+      "limitHint": "Verwijder er een om een andere te gebruiken.",
+      "limitOne": "Deze winkel staat één voucher per bestelling toe.",
+      "limitMany": "Deze winkel staat {limit} vouchers per bestelling toe."
+    },
+    "refused": {
+      "voucher_limit_reached": "Deze winkel staat {limit} vouchers per bestelling toe. Verwijder er een om een andere te gebruiken.",
+      "limit_unknown": "Je winkelwagen bevat al het aantal vouchers dat deze winkel toestaat. Verwijder er een om een andere te gebruiken.",
+      "voucher_covers_nothing": "{code} geldt voor geen enkel artikel in je winkelwagen.",
+      "not_eligible": "Je winkelwagen voldoet niet aan de voorwaarden van {code}.",
+      "invalid": "We kennen die code niet, of hij is niet meer geldig.",
+      "too_many_attempts": "Dat zijn veel codes achter elkaar. Wacht even een minuutje en probeer het dan opnieuw.",
+      "human_check_required": "Vink het vakje hieronder aan om te laten zien dat je geen robot bent, en probeer je code dan opnieuw.",
+      "failed": "De code kon niet worden gecontroleerd. Probeer het opnieuw."
+    },
+    "dropped": {
+      "voucher_covers_nothing": "{codes} geldt voor geen enkel artikel in je winkelwagen meer en is verwijderd.",
+      "not_eligible": "{codes} is verwijderd: je winkelwagen voldoet niet meer aan de voorwaarden."
+    },
+    "picker": {
+      "trigger": "Voucher gebruiken",
+      "triggerCount": "Voucher gebruiken ({count})",
+      "title": "Je vouchers",
+      "description": "Kies een voucher voor deze winkelwagen.",
+      "empty": "Je hebt nog geen vouchers.",
+      "loading": "Je vouchers worden geladen",
+      "error": "Je vouchers konden niet worden geladen.",
+      "retry": "Opnieuw proberen",
+      "saveLabel": "Vouchercode toevoegen",
+      "savePlaceholder": "Voer een code in",
+      "save": "Opslaan",
+      "saved": "{code} is opgeslagen in je account.",
+      "saveFailed": {
+        "signed-out": "Log in om een voucher op te slaan.",
+        "invalid": "We kennen die code niet, of hij is niet meer geldig.",
+        "already-saved": "Die voucher staat al in je account.",
+        "not-allowed": "In deze winkel kunnen vouchers niet worden opgeslagen.",
+        "too-many-attempts": "Dat zijn veel codes achter elkaar. Wacht even een minuutje en probeer het dan opnieuw.",
+        "human-check-required": "Vink het vakje hieronder aan om te laten zien dat je geen robot bent, en probeer je code dan opnieuw.",
+        "failed": "De voucher kon niet worden opgeslagen. Probeer het opnieuw."
+      },
+      "forgetFailed": {
+        "signed-out": "Je bent uitgelogd. Log opnieuw in om {code} te verwijderen.",
+        "not-allowed": "{code} komt van de winkel, dus die blijft in je account staan.",
+        "failed": "{code} verwijderen is niet gelukt. Probeer je het nog eens?"
+      }
+    },
+    "card": {
+      "percentOff": "{percent}% korting",
+      "amountOff": "{amount} korting",
+      "validUntil": "Geldig tot {date}",
+      "applied": "In je winkelwagen",
+      "apply": "Toepassen",
+      "useInstead": "In plaats daarvan gebruiken",
+      "remove": "Verwijderen",
+      "applyName": "{code} toepassen",
+      "useInsteadName": "{code} in plaats daarvan gebruiken",
+      "removeName": "{code} verwijderen",
+      "takesOff": "Haalt {amount} van deze winkelwagen af.",
+      "coversAll": "Geldt voor alle artikelen.",
+      "coversSome": "Geldt voor {covered} van {total} artikelen.",
+      "notCovered": "Geldt niet voor: {items}.",
+      "replaces": "Vervangt {code} in je winkelwagen.",
+      "shippingPending": "De bezorgkorting wordt bij het afrekenen toegepast.",
+      "blockedLimit": "Je winkelwagen bevat al {limit} vouchers. Verwijder er een om deze te gebruiken.",
+      "blockedOther": "Kan niet voor deze winkelwagen worden gebruikt.",
+      "source": {
+        "staff": "Van de winkel",
+        "saved": "Door jou opgeslagen",
+        "welcome": "Welkomstcadeau",
+        "birthday": "Verjaardagscadeau"
+      },
+      "blocked": {
+        "voucher_limit_reached": "Je winkelwagen bevat al het aantal vouchers dat deze winkel toestaat.",
+        "voucher_covers_nothing": "Geldt voor geen enkel artikel in je winkelwagen.",
+        "not_eligible": "Je winkelwagen voldoet niet aan de voorwaarden van deze voucher.",
+        "expired": "Deze voucher is verlopen."
+      },
+      "forget": "Uit mijn account verwijderen",
+      "forgetName": "{code} uit mijn account verwijderen",
+      "forgetTitle": "{code} uit je account verwijderen?",
+      "forgetDescription": "Hij staat dan niet meer bij je vouchers, en je hebt de code nodig om hem weer toe te voegen.",
+      "forgetConfirm": "Voucher verwijderen",
+      "forgetCancel": "Voucher houden"
+    },
+    "shipping": {
+      "items": "Bezorging niet inbegrepen",
+      "itemsAndShipping": "Geldt ook voor de bezorging",
+      "shipping": "Alleen voor de bezorging",
+      "pending": "wordt bij het afrekenen toegepast"
+    },
+    "checkout": {
+      "deliveryDiscount": "Inclusief {amount} korting op de bezorging."
+    }
+  },
+  "express": {
+    "divider": "of",
+    "paypalNotStarted": "PayPal kon niet worden gestart. Probeer het opnieuw.",
+    "repriced": "Je adres heeft het totaal veranderd. Kijk het even na en betaal opnieuw."
+  },
+  "summary": {
+    "ready": {
+      "today": "Vandaag klaar vanaf {time}",
+      "tomorrow": "Morgen klaar vanaf {time}",
+      "weekday": "Klaar op {weekday}",
+      "date": "Klaar op {date}"
+    },
+    "hours": {
+      "closed": "Gesloten",
+      "dayRange": "{from}–{to}",
+      "timeRange": "{open}–{close}",
+      "spanSeparator": ", "
+    },
+    "dateRange": "{from}–{to}"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "heading": "Je adressen",
+  "empty": "Nog geen opgeslagen adressen",
+  "add": "Adres toevoegen",
+  "defaultShipping": "Standaard bezorgadres",
+  "defaultBilling": "Standaard factuuradres",
+  "edit": "Wijzigen",
+  "delete": "Verwijderen",
+  "makeDefault": "Als standaard instellen",
+  "deleteTitle": "Dit adres verwijderen?",
+  "deleteDescription": "Het wordt uit je adresboek verwijderd.",
+  "deleteConfirm": "Adres verwijderen",
+  "deleteCancel": "Adres houden",
+  "dialog": {
+    "add": "Adres toevoegen",
+    "edit": "Dit adres wijzigen",
+    "save": "Adres opslaan",
+    "fields": {
+      "fullName": "Volledige naam",
+      "firstName": "Voornaam",
+      "lastName": "Achternaam",
+      "company": "Bedrijf",
+      "address1": "Adresregel 1",
+      "address2": "Adresregel 2",
+      "city": "Plaats",
+      "province": "Provincie",
+      "postalCode": "Postcode",
+      "phone": "Telefoon",
+      "phoneHint": "Alleen gebruikt als er een probleem is met je bezorging.",
+      "country": "Land",
+      "optional": "(optioneel)",
+      "addLine2": "+ Appartement of verdieping toevoegen",
+      "addLine2OrCompany": "+ Appartement, verdieping of bedrijf toevoegen",
+      "required": "Vul {field} in",
+      "requiredChoice": "Kies {field}",
+      "postcodeFormat": "Vul {field} in zoals gebruikelijk in {country}",
+      "invalid": "{Field} is ongeldig",
+      "tooLong": "Maximaal {max} tekens",
+      "selectPlaceholder": "Kiezen"
+    }
+  },
+  "errors": {
+    "save": "Het adres kon niet worden opgeslagen. Controleer het en probeer het opnieuw.",
+    "delete": "Het adres kon niet worden verwijderd. Probeer het later opnieuw.",
+    "default": "Het standaardadres kon niet worden gewijzigd. Probeer het later opnieuw.",
+    "phone": "Controleer het telefoonnummer: alleen cijfers, eventueel met + en de landcode.",
+    "country": "We kunnen geen adres in dat land bewaren.",
+    "invalid": "Een paar gegevens werden niet geaccepteerd. Controleer ze en probeer het nog eens.",
+    "notFound": "Dat adres staat niet meer in je adresboek.",
+    "signedOut": "Log opnieuw in om je adresboek te wijzigen."
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "form": {
+    "heading": "Create an account",
+    "firstName": "First name",
+    "lastName": "Last name",
+    "email": "Email",
+    "password": "Password",
+    "submit": "Create account",
+    "busy": "Sending your code…",
+    "loginPrompt": "Already have an account? Log in",
+    "required": "This field is required",
+    "invalidEmail": "Enter a valid email address",
+    "shortPassword": "Use 8 or more characters with upper and lower case letters, a number and a symbol (@ $ ! % * ? & ^ # .). No spaces or other characters.",
+    "acceptRequired": "Accept the terms above to create your account.",
+    "consentImplied": "By creating an account you agree to our {documents}."
+  },
+  "marketing": "Email me news and offers. I can unsubscribe at any time.",
+  "code": {
+    "heading": "Enter your code",
+    "hint": "We sent a 6-digit code to {destination}.",
+    "code": "Code",
+    "resend": "Send another code",
+    "back": "Change my details"
+  },
+  "done": {
+    "heading": "Your account is ready",
+    "body": "Log in with your email address and the password you chose.",
+    "login": "Log in"
+  },
+  "errors": {
+    "humanCheck": "Complete the check below, then try again.",
+    "sendCode": "We could not send a code to that address. Check it and try again.",
+    "code": "That code is not right, or it has expired. Try again or send another.",
+    "register": "Your account could not be created. Check your details: the password needs upper and lower case letters, a digit and a special character.",
+    "unavailable": "That did not work just now. Try again later."
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "heading": "Ergebnisse für „{query}“",
+  "headingEmpty": "Suche",
+  "didYouMean": "Meintest du {query}?",
+  "empty": "Nichts gefunden",
+  "emptyHint": "Prüfe die Schreibweise oder versuche eine dieser Suchen.",
+  "emptyNoQuery": "Wonach suchst du?",
+  "emptyHintNoQuery": "Tippe in das Suchfeld oder versuche eine dieser Suchen.",
+  "popular": "Beliebte Suchen",
+  "recommended": "Das könnte dir auch gefallen",
+  "content": {
+    "heading": "Hilfe & Artikel",
+    "seeAll": "Alle {count} ansehen",
+    "kinds": {
+      "help": "Hilfe",
+      "legal": "Richtlinie",
+      "blog": "Blog"
+    }
+  },
+  "filters": {
+    "rating": "Bewertung",
+    "tags": "Schlagwörter",
+    "categories": "Kategorien",
+    "price": "Preis",
+    "stars_one": "{{count}} Stern & mehr",
+    "stars_other": "{{count}} Sterne & mehr"
+  },
+  "listing": {
+    "failedTitle": "Wir konnten diese Produkte nicht laden",
+    "failedHint": "Versuche es gleich noch einmal.",
+    "emptyTitle": "Noch nichts in {{title}}",
+    "emptyHint": "Neue Produkte erscheinen hier.",
+    "recommended": "Für dich empfohlen",
+    "popular": "Beliebt"
+  },
+  "meta": {
+    "title": "Suche"
+  }
+}

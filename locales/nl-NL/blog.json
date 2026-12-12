@@ -1,0 +1,20 @@
+{
+  "index": {
+    "featured": "Uitgelicht",
+    "latest": "Nieuwste berichten",
+    "all": "Alles",
+    "categories": "Categorieën",
+    "pagination": "Paginering van berichten",
+    "previous": "Vorige pagina",
+    "next": "Volgende pagina",
+    "goToPage": "Ga naar pagina {page}",
+    "empty": "Hier staan nog geen berichten",
+    "emptyDescription": "Probeer een andere categorie — de rest van de blog staat er nog."
+  },
+  "post": {
+    "tools": "Over dit bericht",
+    "tableOfContents": "Op deze pagina",
+    "tags": "Tags",
+    "related": "Meer om te lezen"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "newsletter": {
+    "heading": "Newsletter",
+    "confirming": "Confirming your subscription…",
+    "confirmed": "You are subscribed. Thank you for confirming your email address.",
+    "next": "Continue shopping",
+    "invalid": "This confirmation link no longer works. It may have been used already. To subscribe, sign up again from the shop.",
+    "failed": "We could not confirm your subscription just now.",
+    "retry": "Try again"
+  },
+  "unsubscribe": {
+    "heading": "Unsubscribe",
+    "hint": "Press the button to stop our marketing emails to this address. Order and account emails still arrive.",
+    "submit": "Unsubscribe",
+    "done": "You are unsubscribed. We will not send marketing emails to this address any more.",
+    "next": "Back to the shop",
+    "invalid": "This unsubscribe link does not work. You can turn marketing emails off in your account settings.",
+    "failed": "We could not unsubscribe you just now. Please try again."
+  },
+  "calendar": {
+    "notFound": "This calendar link does not work. Open the link from your booking confirmation email again.",
+    "failed": "We could not make the calendar file just now. Please try again later."
+  },
+  "download": {
+    "heading": "Your download",
+    "hint": "Press Download to get your file.",
+    "hintGuest": "Enter the email address you ordered with, and we’ll start your download.",
+    "email": "Email address you ordered with",
+    "emailRequired": "Enter the email address you ordered with.",
+    "emailInvalid": "That email doesn’t look right. Check it for a typo?",
+    "submit": "Download",
+    "started": "Your download has started.",
+    "not_found": "This download link does not work. A purchase made while signed in can only be downloaded by its account.",
+    "notMatched": "We couldn’t find a download for this link and email address. Check the address for a typo and try once more.",
+    "notInAccount": "We couldn’t find this download in your account. If you ordered without signing in, enter the email address you used.",
+    "humanCheck": "Complete the check below, then try again.",
+    "signIn": "Ordered with your account? Sign in and try again",
+    "limit": "This file has been downloaded as many times as the purchase allows.",
+    "expired": "This download link has expired.",
+    "revoked": "This download is no longer available: the order was cancelled or refunded.",
+    "unusable": "This download link can no longer be used.",
+    "not_offered": "This shop does not offer downloads.",
+    "failed": "We could not start your download just now. Please try again."
+  }
+}

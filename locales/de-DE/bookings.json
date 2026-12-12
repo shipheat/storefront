@@ -1,0 +1,239 @@
+{
+  "heading": "Termine",
+  "failed": "Deine Termine konnten gerade nicht geladen werden. Bitte versuche es erneut.",
+  "cancelled": "Dein Termin ist storniert.",
+  "moved": "Dein Termin wurde verschoben.",
+  "changeFailed": "Das hat nicht geklappt. Bitte versuche es erneut oder ruf den Shop an.",
+  "left": "Du stehst nicht mehr auf der Warteliste.",
+  "offerGone": "Dieser Termin ist nicht mehr frei. Wenn dein Platz auf der Warteliste noch offen ist, schreiben wir dir wieder.",
+  "seriesRule": "{count} Termine",
+  "seriesCancelled": "Der Rest der Serie ist storniert.",
+  "list": {
+    "upcoming": "Anstehend",
+    "past": "Vergangen",
+    "waitlist": "Warteliste",
+    "series": "Serie",
+    "noUpcoming": "Du hast keine anstehenden Termine",
+    "noPast": "Du hast keine vergangenen Termine",
+    "noWaitlist": "Du stehst auf keiner Warteliste",
+    "noSeries": "Du hast keine wiederkehrenden Termine"
+  },
+  "card": {
+    "held": "Reserviert",
+    "confirmed": "Bestätigt",
+    "completed": "Abgeschlossen",
+    "cancelled": "Storniert",
+    "noShow": "Nicht erschienen",
+    "rescheduled": "Verschoben",
+    "reschedule": "Verschieben",
+    "cancel": "Stornieren",
+    "cancelFee": "Eine Stornierung kostet jetzt {amount}",
+    "feeCharged": "Berechnete Gebühr: {amount}",
+    "addToCalendar": "Zum Kalender hinzufügen",
+    "notCancellable": "Dieser Termin kann nicht storniert werden",
+    "holdMinutes": "Noch {count} Min. zum Bestätigen",
+    "holdSeconds": "Noch {count} Sekunden zum Bestätigen",
+    "holdExpired": "Deine Reservierung ist abgelaufen",
+    "bookAgain": "Erneut buchen"
+  },
+  "seriesSummary": {
+    "heading": "Wiederkehrender Termin",
+    "active": "Aktiv",
+    "cancelled": "Storniert",
+    "completed": "Abgeschlossen",
+    "cancelSeries": "Serie stornieren"
+  },
+  "waitlistCard": {
+    "waiting": "Wartet",
+    "offered": "Ein Termin ist frei",
+    "claimed": "Gesichert",
+    "expired": "Abgelaufen",
+    "left": "Verlassen",
+    "anyProfessional": "Egal wer",
+    "claim": "Platz sichern",
+    "leave": "Verlassen"
+  },
+  "cancel": {
+    "title": "Diesen Termin stornieren?",
+    "description": "{service} am {date} um {time}.",
+    "fee": "Eine Stornierung kostet jetzt {amount}.",
+    "free": "Eine Stornierung ist jetzt kostenlos.",
+    "reason": "Grund (optional)",
+    "confirm": "Termin stornieren",
+    "keep": "Termin behalten"
+  },
+  "cancelSeries": {
+    "title": "Den Rest dieser Serie stornieren?",
+    "description": "Damit stornierst du die {count} noch anstehenden Termine. Termine, die schon stattgefunden haben, bleiben unberührt.",
+    "confirm": "Serie stornieren",
+    "keep": "Serie behalten"
+  },
+  "reschedule": {
+    "title": "Termin verschieben",
+    "description": "{service} ist für {date} um {time} gebucht. Wähle eine neue Zeit.",
+    "confirm": "Verschieben",
+    "keep": "Beibehalten"
+  },
+  "flow": {
+    "zoneNote": "Alle Zeiten in Ortszeit {zone}",
+    "unavailable": "Diese Leistung kann gerade nicht online gebucht werden. Bitte ruf im Geschäft an.",
+    "searchFailed": "Die Zeiten konnten gerade nicht geladen werden. Bitte versuche es erneut.",
+    "slotGone": "Leider wurde diese Zeit gerade vergeben. Hier ist der Tag noch einmal — bitte wähle eine andere Zeit.",
+    "refused": "Diese Zeit konnte nicht gebucht werden. Bitte wähle eine andere.",
+    "failed": "Deine Buchung konnte gerade nicht hinzugefügt werden. Bitte versuche es erneut.",
+    "added": "Gebucht und in den Warenkorb gelegt",
+    "steps": {
+      "service": "Leistung",
+      "professional": "Mitarbeiter",
+      "time": "Zeit",
+      "confirm": "Bestätigen",
+      "serviceHeading": "Was möchtest du buchen?",
+      "professionalHeading": "Zu wem möchtest du?",
+      "timeHeading": "Wann passt es dir?",
+      "confirmHeading": "Prüfen und bestätigen",
+      "back": "Zurück",
+      "next": "Weiter",
+      "book": "In den Warenkorb",
+      "partySize": "Personen",
+      "fewerPeople": "Eine Person weniger",
+      "morePeople": "Eine Person mehr",
+      "choiceWith": "Bei {name}",
+      "choiceAny": "Bei der Person, die zuerst frei ist",
+      "change": "Ändern",
+      "nextFreeDay": "Nächster freier Tag: {date}"
+    },
+    "parts": {
+      "choose": "Wählen",
+      "add": "Hinzufügen",
+      "processing": "inkl. {duration} Einwirkzeit",
+      "patchTestTag": "Allergietest nötig",
+      "consultation": "Beratung",
+      "legend": "Zu wem möchtest du?",
+      "any": "Egal wer",
+      "anyDescription": "Wer zuerst frei ist — oft der früheste Termin",
+      "calendarEmpty": "Keine freien Termine in diesem Monat — versuche einen anderen",
+      "morning": "Vormittag",
+      "afternoon": "Nachmittag",
+      "evening": "Abend",
+      "noTimes": "An diesem Tag ist nichts mehr frei",
+      "seatsLeft": "Noch {count}",
+      "soldOut": "Vergeben",
+      "waitlistHeading": "Sag uns, wann du für {title} kommen könntest",
+      "from": "Von",
+      "to": "Bis",
+      "join": "Auf die Warteliste",
+      "invalidWindow": "Der letzte Tag darf nicht vor dem ersten liegen",
+      "summaryHeading": "Dein Termin",
+      "totalDuration": "Gesamtdauer",
+      "total": "Gesamt",
+      "email": "E-Mail für das Angebot",
+      "invalidEmail": "Gib eine E-Mail-Adresse ein"
+    },
+    "policy": {
+      "deposit": "Jetzt {now} Anzahlung, {later} vor Ort",
+      "depositPercent": "Jetzt {percent} Anzahlung, der Rest vor Ort",
+      "prepay": "Jetzt {now} bezahlen",
+      "prepayUnknown": "Jetzt vollständig bezahlen",
+      "atVenue": "Vor Ort bezahlen",
+      "atVenueCard": "Vor Ort bezahlen — zum Reservieren wird eine Karte benötigt",
+      "free": "Kostenlose Stornierung bis {duration} vorher",
+      "noFreeWindow": "Dieser Termin kann nicht kostenlos storniert werden",
+      "notCancellable": "Dieser Termin kann nicht storniert werden",
+      "late": "danach {percent}",
+      "noShow": "{percent} bei Nichterscheinen",
+      "patchTestTitle": "Allergietest nötig",
+      "patchTestBody": "Für {title} ist ein Allergietest mindestens {duration} vor deinem Termin nötig.",
+      "patchTestBodyNoLead": "Für {title} ist vor deinem Termin ein Allergietest nötig.",
+      "patchTestConfirm": "Ich hatte einen Allergietest",
+      "patchTestConfirmed": "Allergietest bestätigt"
+    },
+    "repeat": {
+      "label": "Termin wiederholen",
+      "none": "Nur dieses Mal",
+      "weekly4": "Jede Woche, 4 Mal",
+      "fortnightly4": "Alle 2 Wochen, 4 Mal",
+      "fourWeekly6": "Alle 4 Wochen, 6 Mal"
+    },
+    "visit": {
+      "heading": "In deinem Warenkorb",
+      "when": "{date} um {time}",
+      "chain": "Eine weitere Leistung zu diesem Besuch hinzufügen",
+      "chainHeading": "Was möchtest du direkt im Anschluss?",
+      "chainAdd": "Zu diesem Besuch hinzufügen",
+      "chainCancel": "Jetzt nicht",
+      "chainNoRoom": "Direkt im Anschluss ist keine Zeit frei. Bitte buche separat.",
+      "again": "Eine andere Zeit buchen",
+      "seriesHeading": "Wiederkehrender Termin",
+      "seriesActive": "Reserviert",
+      "held": "Reserviert"
+    },
+    "waitlist": {
+      "joined": "Du stehst auf der Warteliste. Wir schreiben dir, sobald eine Zeit frei wird.",
+      "signIn": "Melde dich an, um auf die Warteliste zu kommen — wir schreiben dir, sobald eine Zeit frei wird.",
+      "signInLink": "Anmelden",
+      "duplicate": "Du stehst für diesen Tag bereits auf der Warteliste.",
+      "failed": "Du konntest gerade nicht auf die Warteliste gesetzt werden. Bitte versuche es erneut.",
+      "emailRequired": "Gib deine E-Mail-Adresse ein — wir schreiben dir, sobald eine Zeit frei wird."
+    },
+    "rebook": {
+      "notice": "Die Reservierung für {service} um {time} ist abgelaufen. Wähle eine neue Zeit: Sie ersetzt diese Buchung, der Rest deines Warenkorbs bleibt unverändert.",
+      "kept": "Deine neue Zeit ist reserviert. Die abgelaufene Buchung liegt noch in deinem Warenkorb; entferne sie dort."
+    }
+  },
+  "cart": {
+    "booking": "{date}, {time}",
+    "bookingWith": "{date}, {time} · {professional}",
+    "holdLapsed": "Die für diesen Termin reservierte Zeit ist abgelaufen.",
+    "rebook": "Andere Zeit wählen",
+    "lapsedMessage": "Die reservierte Zeit für einen deiner Termine ist abgelaufen. Wähle eine andere Zeit dafür — alles andere ist noch in deinem Warenkorb.",
+    "hold": {
+      "minutes": "Noch {count} Min. zum Bestätigen",
+      "seconds": "Noch {count} Sekunden zum Bestätigen",
+      "expired": "Deine Reservierung ist abgelaufen"
+    },
+    "paymentMode": {
+      "deposit": "Jetzt {now} Anzahlung, {later} vor Ort",
+      "depositPercent": "Jetzt {percent} Anzahlung, den Rest vor Ort",
+      "prepay": "Jetzt {now} bezahlen",
+      "prepayUnknown": "Termine werden jetzt vollständig bezahlt",
+      "atVenue": "Termine werden vor Ort bezahlt",
+      "atVenueCard": "Termine werden vor Ort bezahlt — zur Reservierung ist eine Karte nötig"
+    }
+  },
+  "confirmation": {
+    "heading": "Deine Termine",
+    "held": "Reserviert",
+    "confirmed": "Bestätigt",
+    "addToCalendar": "Zum Kalender hinzufügen"
+  },
+  "claim": {
+    "title": "Ein Platz ist frei geworden",
+    "intro": "Eine Zeit, auf die du gewartet hast, ist frei. Sichere sie dir und sie landet in deinem Warenkorb, reserviert, während du bezahlst.",
+    "submit": "Platz sichern",
+    "continue": "Weiter einkaufen",
+    "offerGone": {
+      "title": "Dieses Angebot ist vorbei",
+      "body": "Jemand anders hat den Platz genommen, oder das Angebot ist abgelaufen. Stehst du noch auf der Warteliste, schreiben wir dir wieder."
+    },
+    "invalid": {
+      "title": "Dieser Link funktioniert nicht",
+      "body": "Öffne den Link aus deiner E-Mail erneut oder bitte den Shop um einen neuen."
+    },
+    "failed": {
+      "title": "Wir konnten den Platz nicht sichern",
+      "body": "Bei uns ist etwas schiefgelaufen. Bitte versuche es gleich noch einmal."
+    },
+    "signIn": {
+      "title": "Melde dich an, um deinen Platz zu sichern",
+      "body": "Dieses Angebot gehört zu einem Konto. Melde dich an und du kommst direkt hierher zurück.",
+      "action": "Anmelden"
+    }
+  },
+  "menu": {
+    "title": "Termin buchen",
+    "intro": "Wähle eine Behandlung, dann zeigen wir dir, wann wir Zeit für dich haben.",
+    "book": "Buchen",
+    "empty": "Online buchen geht noch nicht. Ruf uns an, dann finden wir zusammen einen Termin.",
+    "durationRange": "{min} – {max}"
+  }
+}

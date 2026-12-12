@@ -1,0 +1,249 @@
+{
+  "exchange": {
+    "heading": "Ruil het om voor iets anders",
+    "chooseLine": "Wat wilt u ruilen?",
+    "chooseReplacement": "Wat wilt u er graag voor terug?",
+    "search": "Zoek vervangingen",
+    "reason": "Reden",
+    "reasonPlaceholder": "Kies een reden",
+    "reasons": {
+      "sizeTooLarge": "Het is te groot",
+      "sizeTooSmall": "Het is te klein",
+      "color": "Verkeerde kleur",
+      "changedMind": "Ik ben van gedachten veranderd",
+      "other": "Iets anders"
+    },
+    "quote": {
+      "even": "U hoeft niets bij te betalen",
+      "upcharge": "{amount} bij te betalen",
+      "downsale": "{amount} krijgt u terug"
+    },
+    "refundMethodLater": "Zodra uw ruil is goedgekeurd, laten we weten hoe u het verschil terugkrijgt.",
+    "submit": "Ruil aanvragen",
+    "busy": "Bezig met aanvragen…",
+    "noReason": "Geef aan waarom u dit wilt ruilen.",
+    "noLines": "Er staat niets op deze bestelling om te ruilen.",
+    "confirm": {
+      "heading": "Controleer de ruil",
+      "submit": "Ruil bevestigen",
+      "busy": "Versturen…",
+      "back": "Mijn keuze wijzigen"
+    }
+  },
+  "claim": {
+    "heading": "Vertel ons wat er mis is gegaan",
+    "type": "Wat is er met uw bestelling gebeurd?",
+    "types": {
+      "notReceived": "Hij is nooit aangekomen",
+      "notReceivedHint": "De bestelling is verstuurd maar er is niets bezorgd.",
+      "defective": "Hij kwam beschadigd of defect aan",
+      "defectiveHint": "Er was iets kapot of het werkte niet.",
+      "wrongItem": "Het verkeerde artikel kwam aan",
+      "wrongItemHint": "Wat er kwam is niet wat er besteld is."
+    },
+    "line": "Welk artikel?",
+    "quantity": "Hoeveel?",
+    "note": "Wat is er gebeurd?",
+    "evidence": "Voeg een foto of pdf toe",
+    "evidenceHint": "Een foto van de schade of het pakket helpt ons dit sneller op te lossen.",
+    "evidencePreview": "Wat u ons stuurt",
+    "submit": "Melding versturen",
+    "busy": "Versturen…",
+    "noNote": "Vertel ons wat er gebeurd is.",
+    "noLine": "Kies over welk artikel dit gaat.",
+    "uploadFailed": "Dit bestand kon niet worden geüpload. Probeer een ander.",
+    "pdf": "PDF",
+    "erased": "Gewist"
+  },
+  "case": {
+    "kind": {
+      "return": "Retour",
+      "exchange": "Ruil",
+      "claim": "Melding",
+      "problem": "Probleem"
+    },
+    "order": "Bestelling {number}",
+    "outcome": "{amount} terugbetaald {channel}",
+    "channel": {
+      "originalPayment": "via uw betaalmethode",
+      "giftCard": "als cadeaubon",
+      "points": "als spaarpunten"
+    },
+    "status": {
+      "requested": "Aangevraagd",
+      "received": "Ontvangen",
+      "grading": "Wordt gecontroleerd",
+      "resolvedFull": "Terugbetaald",
+      "resolvedPartial": "Gedeeltelijk terugbetaald",
+      "rejected": "Afgewezen",
+      "cancelled": "Geannuleerd",
+      "pendingPayment": "Wacht op betaling",
+      "approved": "Goedgekeurd",
+      "fulfilling": "Onderweg",
+      "fulfilled": "Afgerond",
+      "underReview": "Wordt bekeken",
+      "resolvedRefunded": "Terugbetaald",
+      "resolvedReshipped": "Vervanging verstuurd",
+      "inTransit": "Onderweg terug"
+    },
+    "timeline": {
+      "requested": "Ruil aangevraagd",
+      "raised": "Melding gemaakt",
+      "returnRequested": "Retour aangevraagd"
+    },
+    "upchargeDue": "Nog {amount} te betalen voordat we uw vervanging versturen.",
+    "payNow": "Betaal het verschil",
+    "payUnavailable": "We sturen u een beveiligde link om dit te betalen.",
+    "evidenceCount": "{count} bestand(en) toegevoegd",
+    "evidenceSent": "Wat je ons hebt gestuurd",
+    "label": "Download je retourlabel",
+    "cancelExchange": "Deze ruil annuleren",
+    "cancelling": "Bezig met annuleren…",
+    "cancelExchangeRefused": "Deze ruil kan hier niet meer worden geannuleerd: het verschil is betaald of de vervanging is onderweg. Neem contact met ons op, dan lossen we het op.",
+    "cancelFailed": "Dit kon nu niet worden geannuleerd. Probeer het opnieuw."
+  },
+  "return": {
+    "heading": "Wat stuur je terug?",
+    "chooseItems": "Artikelen",
+    "reason": "Reden",
+    "reasonPlaceholder": "Kies een reden",
+    "note": "Vertel ons meer",
+    "method": "Hoe wil je het terugsturen?",
+    "store": "Winkel",
+    "storePlaceholder": "Kies een winkel",
+    "submit": "Retour aanvragen",
+    "busy": "Bezig met aanvragen…",
+    "noItems": "Kies minstens één artikel om terug te sturen.",
+    "noReason": "Kies een reden voor elk artikel.",
+    "noNote": "Vertel ons iets meer over de reden.",
+    "noStore": "Kies de winkel waar je het terugbrengt.",
+    "refundPolicy": "Zodra we je artikelen hebben ontvangen en gecontroleerd, betalen we het bedrag terug via de manier waarop je hebt betaald, tenzij we je dan een andere mogelijkheid bieden.",
+    "ineligibleTitle": "Deze bestelling kan niet worden geretourneerd",
+    "claimInstead": "Meld in plaats daarvan een probleem met de bezorging",
+    "methods": {
+      "dropOff": "Afgeven bij een vervoerder",
+      "dropOffHint": "We mailen je een label of een QR-code.",
+      "homePickup": "Thuis ophalen",
+      "homePickupHint": "Een vervoerder komt naar je toe.",
+      "inStore": "Terugbrengen naar een winkel",
+      "inStoreHint": "Breng het langs, wij regelen de rest."
+    },
+    "reasons": {
+      "changed_mind": "Ik heb me bedacht",
+      "too_small": "Te klein",
+      "too_large": "Te groot",
+      "not_as_described": "Niet zoals beschreven",
+      "arrived_late": "Te laat aangekomen",
+      "other": "Iets anders"
+    },
+    "ineligible": {
+      "not_paid": "Deze bestelling is nog niet betaald.",
+      "not_fulfilled": "Er is nog niets van deze bestelling verzonden.",
+      "cancelled": "Deze bestelling is geannuleerd.",
+      "outside_window": "De retourtermijn voor deze bestelling is verlopen.",
+      "already_open": "Alles van deze bestelling zit al in een retour of een ruil."
+    },
+    "detail": {
+      "items": "Wat er teruggaat",
+      "refundedTo": "Terugbetaald {channel}",
+      "refundPendingTitle": "Terugbetaling in behandeling",
+      "refundPendingBody": "De winkel moet je terugbetaling vrijgeven voordat deze kan worden uitbetaald.",
+      "channel": {
+        "original_payment": "via je betaalmethode",
+        "gift_card_voucher": "als cadeaukaart",
+        "points": "als spaarpunten"
+      },
+      "next": {
+        "drop_off": {
+          "title": "Volgende stap: afgeven",
+          "body": "Pak de artikelen in. We mailen je een label of een QR-code; breng het pakket daarmee naar de vervoerder. De code verschijnt ook hier zodra hij klaar is."
+        },
+        "home_pickup": {
+          "title": "Volgende stap: wij regelen het ophalen",
+          "body": "Pak de artikelen in. We mailen je wanneer de vervoerder komt; de gegevens verschijnen ook hier."
+        },
+        "return_in_store": {
+          "title": "Volgende stap: breng het naar de winkel",
+          "body": "Breng de artikelen naar {store} en laat deze retour zien aan de kassa."
+        }
+      },
+      "cancel": "Deze retour annuleren",
+      "cancelling": "Bezig met annuleren…",
+      "cancelFailed": "Deze retour kon niet worden geannuleerd. Hij is misschien al onderweg."
+    }
+  },
+  "problem": {
+    "heading": "Wat is er gebeurd?",
+    "intro": "Vertel het ons en we brengen je naar de juiste plek.",
+    "alternative": "Of stuur het in plaats daarvan terug",
+    "options": {
+      "changed_mind": {
+        "title": "Ik heb me bedacht",
+        "hint": "Stuur het terug en krijg je geld terug."
+      },
+      "wrong_size": {
+        "title": "Het past niet",
+        "hint": "Ruil het voor een andere maat of kleur."
+      },
+      "not_arrived": {
+        "title": "Het is nooit aangekomen",
+        "hint": "Laat het ons weten, dan zoeken we het uit."
+      },
+      "damaged": {
+        "title": "Het kwam beschadigd of defect aan",
+        "hint": "Stuur ons een foto en we lossen het op."
+      },
+      "wrong_item": {
+        "title": "Ik heb het verkeerde artikel gekregen",
+        "hint": "We sturen het juiste of betalen je terug."
+      }
+    },
+    "unavailable": "Niet mogelijk voor deze bestelling:",
+    "breadcrumb": "Kruimelpad",
+    "crumbOrder": "Je bestelling"
+  },
+  "cases": {
+    "heading": "Retouren & problemen",
+    "empty": "Je hebt geen retouren, ruilingen of claims.",
+    "failed": "Je retouren en problemen konden niet worden geladen. Probeer het opnieuw.",
+    "status": {
+      "open": "Open",
+      "action_needed": "Actie nodig",
+      "in_progress": "In behandeling",
+      "resolved": "Afgehandeld",
+      "rejected": "Afgewezen",
+      "cancelled": "Geannuleerd",
+      "unknown": "Onbekend"
+    },
+    "emptyHint": "Als je iets terugstuurt of een probleem meldt, zie je het hier.",
+    "updated": "bijgewerkt op {date}",
+    "pagination": "Pagina's van retouren en problemen",
+    "previous": "Vorige",
+    "next": "Volgende",
+    "goToPage": "Pagina {{page}}"
+  },
+  "guest": {
+    "returnDone": "Je retour is aangevraagd",
+    "claimDone": "Je claim is verstuurd",
+    "reference": "Referentie: {id}. We hebben je de details gemaild.",
+    "humanCheckRefused": "Bevestig dat je een persoon bent en verstuur dit opnieuw.",
+    "findAgain": "Zoek deze bestelling later opnieuw op met je bestelnummer en e-mailadres om de status te bekijken.",
+    "reading": "Bezig met opzoeken…",
+    "missing": "We konden die retour of claim niet bij deze bestelling vinden.",
+    "failed": "Dit kon nu niet worden geladen. Probeer het opnieuw."
+  },
+  "tax": {
+    "returnHeading": "Btw op deze retour",
+    "exchangeHeading": "Btw op deze omruiling",
+    "sentBack": "Wat je terugstuurt",
+    "replacement": "Je vervangende artikel",
+    "credit": "Btw terug",
+    "creditNote": "Tegen de tarieven die je bij je bestelling betaalde.",
+    "creditTotal": "Terug, inclusief btw",
+    "delivery": "Verzendkosten terug",
+    "deliveryNone": "Niet terug",
+    "creditNotePending": "We maken je creditnota klaar.",
+    "creditNoteIssued": "Je creditnota is uitgegeven.",
+    "creditNoteAttention": "Je creditnota duurt langer dan normaal. De winkel kijkt ernaar."
+  }
+}

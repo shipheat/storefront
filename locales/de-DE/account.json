@@ -1,0 +1,53 @@
+{
+  "buttons": {
+    "save": "Speichern"
+  },
+  "inputs": {
+    "select": {
+      "placeholder": "{{fieldName}} auswählen...",
+      "searchPlaceholder": "{{fieldName}} suchen..."
+    }
+  },
+  "messages": {
+    "updateErrorTitle": "Beim Aktualisieren deines Kontos ist ein Fehler aufgetreten. Bitte versuche es erneut.",
+    "updateSuccess": "Erfolg! Deine Änderungen wurden gespeichert",
+    "updateSuccessTitle": "Dein Konto wurde erfolgreich aktualisiert."
+  },
+  "orderEdit": {
+    "heading": "Bestelländerung",
+    "subtotal": "Zwischensumme",
+    "discount": "Rabatt",
+    "shipping": "Versand",
+    "tax": "Steuer",
+    "total": "Neue Gesamtsumme",
+    "difference": "Offener Unterschied",
+    "provider": "Zahlungsmethode",
+    "chooseProvider": "Zahlungsart wählen",
+    "approve": "Änderung genehmigen",
+    "reject": "Änderung ablehnen",
+    "completePayment": "Zahlung abschließen und genehmigen",
+    "pending": "Deine Änderung wird angewendet…",
+    "refused": "Die Änderung konnte nicht genehmigt werden. Bitte versuche es erneut.",
+    "intro": "Genehmige die Änderung, oder lehne sie ab und behalte die Bestellung wie bisher.",
+    "toRefund": "Zu erstatten",
+    "noDifference": "Kein Unterschied zu zahlen",
+    "methodRequired": "Wähle zuerst, wie du den Unterschied bezahlst."
+  },
+  "agreements": {
+    "heading": "Deine Zustimmungen",
+    "empty": "Du hast noch nichts zugestimmt",
+    "version": "v{version}",
+    "agreedOn": "Zugestimmt am {date}",
+    "declinedOn": "Abgelehnt am {date}",
+    "source": "bei {source}",
+    "declined": "Abgelehnt",
+    "outdated": "Neuere Fassung",
+    "outdatedLink": "Aktuelle Fassung lesen",
+    "terms": "AGB",
+    "privacy": "Datenschutz",
+    "returns": "Rückgabe",
+    "cookies": "Cookies",
+    "newsletter": "Newsletter",
+    "custom": "Sonstige"
+  }
+}
