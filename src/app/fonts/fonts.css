@@ -1,0 +1,31 @@
+/* B769, DS 28: the fallback faces and per-family stacks of `index.ts`. Each
+ * `--font-<family>-<subset>` is set on `<html>` by its `next/font/local` call.
+ * Poppins' fallback is Next's own metric match (capsize data, Arial). */
+
+@font-face {
+  font-family: 'Inter Fallback';
+  src: local('Arial');
+  ascent-override: 90.44%;
+  descent-override: 22.52%;
+  line-gap-override: 0%;
+  size-adjust: 107.12%;
+}
+
+@font-face {
+  font-family: 'Poppins Fallback';
+  src: local('Arial');
+  ascent-override: 93.62%;
+  descent-override: 31.21%;
+  line-gap-override: 8.92%;
+  size-adjust: 112.16%;
+}
+
+:root {
+  --font-inter:
+    var(--font-inter-latin), var(--font-inter-latin-ext),
+    var(--font-inter-vietnamese), var(--font-inter-greek),
+    var(--font-inter-greek-ext), var(--font-inter-cyrillic),
+    var(--font-inter-cyrillic-ext), 'Inter Fallback';
+  --font-poppins:
+    var(--font-poppins-latin), var(--font-poppins-latin-ext), 'Poppins Fallback';
+}

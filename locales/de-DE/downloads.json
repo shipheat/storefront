@@ -1,0 +1,26 @@
+{
+  "heading": "Downloads",
+  "empty": "Noch nichts zum Herunterladen",
+  "notOffered": "Dieser Shop verkauft nichts zum Herunterladen.",
+  "failed": "Deine Downloads konnten gerade nicht geladen werden. Bitte versuche es erneut.",
+  "fromEmail": "Du kannst auch den Link in der E-Mail verwenden, die wir dir beim Kauf jeder Datei geschickt haben.",
+  "row": {
+    "order": "Bestellung {number}",
+    "remaining": "Noch {left} von {max} Downloads",
+    "unlimited": "Unbegrenzte Downloads",
+    "none": "Keine Downloads mehr",
+    "expires": "Verfügbar bis {date}",
+    "download": "Herunterladen",
+    "active": "Bereit",
+    "exhausted": "Aufgebraucht",
+    "expired": "Abgelaufen",
+    "revoked": "Zurückgezogen"
+  },
+  "resolve": {
+    "not_signed_in": "Bitte melde dich erneut an, um diese Datei herunterzuladen.",
+    "not_found": "Wir konnten diesen Download nicht finden.",
+    "unusable": "Dieser Download ist nicht mehr verfügbar.",
+    "not_offered": "Dieser Shop verkauft nichts zum Herunterladen.",
+    "failed": "Der Download konnte nicht starten. Bitte versuche es erneut."
+  }
+}

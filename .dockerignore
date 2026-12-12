@@ -1,0 +1,10 @@
+.env
+.env.*
+.npmrc
+.git
+.next
+node_modules
+coverage
+playwright-report
+test-results
+*.log

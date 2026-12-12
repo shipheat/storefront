@@ -1,0 +1,22 @@
+packages:
+  - '.'
+allowBuilds:
+  '@swc/core': true
+  esbuild: true
+  msgpackr-extract: true
+  next-translate-plugin: true
+  sharp: true
+  unrs-resolver: true
+patchedDependencies:
+  next-translate-plugin@3.2.0: patches/next-translate-plugin@3.2.0.patch
+  next-translate@3.2.0: patches/next-translate@3.2.0.patch
+minimumReleaseAgeExclude:
+  - '@paakd/*'
+catalog:
+  vite: npm:@voidzero-dev/vite-plus-core@1.2.0
+  vitest: 5.0.4
+  vite-plus: 1.2.0
+  '@vitest/coverage-v8': 5.0.4
+  '@vitest/browser-playwright': 5.0.4
+overrides:
+  '@remote-dom/react>@types/react': '19.2.18'

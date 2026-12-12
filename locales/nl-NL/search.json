@@ -1,0 +1,39 @@
+{
+  "heading": "Resultaten voor “{query}”",
+  "headingEmpty": "Zoeken",
+  "didYouMean": "Bedoelde je {query}?",
+  "empty": "Niets gevonden voor deze zoekopdracht",
+  "emptyHint": "Controleer de spelling, of probeer een van deze.",
+  "emptyNoQuery": "Waar ben je naar op zoek?",
+  "emptyHintNoQuery": "Typ in het zoekveld, of probeer een van deze.",
+  "popular": "Populaire zoekopdrachten",
+  "recommended": "Misschien vind je dit ook leuk",
+  "content": {
+    "heading": "Hulp & artikelen",
+    "seeAll": "Alle {count} bekijken",
+    "kinds": {
+      "help": "Hulp",
+      "legal": "Beleid",
+      "blog": "Blog"
+    }
+  },
+  "filters": {
+    "rating": "Beoordeling",
+    "tags": "Labels",
+    "categories": "Categorieën",
+    "price": "Prijs",
+    "stars_one": "{{count}} ster of meer",
+    "stars_other": "{{count}} sterren of meer"
+  },
+  "listing": {
+    "failedTitle": "We konden deze producten niet laden",
+    "failedHint": "Probeer het zo meteen opnieuw.",
+    "emptyTitle": "Nog niets in {{title}}",
+    "emptyHint": "Nieuwe producten verschijnen hier.",
+    "recommended": "Aanbevolen voor jou",
+    "popular": "Populair"
+  },
+  "meta": {
+    "title": "Zoeken"
+  }
+}

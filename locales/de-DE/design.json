@@ -1,0 +1,42 @@
+{
+  "webAddressOverview": {
+    "heading": "Webadresse",
+    "main": "Hauptadresse",
+    "permanent": "Die paakd-Adresse bleibt mit dem Shop verbunden.",
+    "nextChange": "Die Hauptadresse kann ab {date} wieder geändert werden.",
+    "extraChange": "Eine zusätzliche Änderung ist für diesen Shop verfügbar.",
+    "switchTiming": "Die Änderung wird innerhalb einer Minute wirksam. Bis zu fünf Minuten können Besucher zuerst über die vorige Adresse kommen.",
+    "use": "{hostname} verwenden"
+  },
+  "webAddressDomains": {
+    "heading": "Eigene Domains",
+    "domain": "Domain",
+    "attach": "Domain hinzufügen",
+    "empty": "Noch keine eigene Domain.",
+    "pending": "Warten auf den DNS-Eintrag.",
+    "verifying": "Das Zertifikat wird ausgestellt.",
+    "active": "Live.",
+    "failed": "Die Domain verweist nicht mehr auf paakd. Der Shop wurde auf {fallback} zurückgestellt und wechselt automatisch zurück, sobald sie wieder stimmt.",
+    "alias": "Für eine Root-Domain ist ein ALIAS oder ein abgeflachter CNAME möglich, falls der DNS-Anbieter das unterstützt.",
+    "www": "Sonst nutze www und leite die Root-Domain dorthin weiter.",
+    "timing": "Die Domain ist meist innerhalb von 10 Minuten nach dem DNS-Eintrag live.",
+    "recovery": "Wenn DNS nicht mehr auf paakd zeigt, wird nach etwa 10 Minuten zurückgestellt. Sobald es wieder stimmt, kehrt die Domain automatisch zurück.",
+    "check": "Erneut prüfen",
+    "makeMain": "Als Hauptadresse setzen",
+    "remove": "Entfernen",
+    "copy": "{value} kopieren",
+    "nextChange": "Ein Wechsel ist wieder ab {date} möglich."
+  },
+  "webAddressSwitchDialog": {
+    "title": "{hostname} als Hauptadresse verwenden?",
+    "description": "Die anderen Adressen leiten dann hierher weiter.",
+    "signIn": "Eine erneute Anmeldung kann für das Team nötig sein.",
+    "passkeys": "Passkeys müssen auf der neuen Adresse eventuell neu eingerichtet werden.",
+    "redirect": "Diese Anmelde-Adressen bei den Anbietern aktualisieren:",
+    "yearly": "Das zählt als jährliche Änderung.",
+    "timing": "Die Änderung wird innerhalb einer Minute wirksam. Bis zu fünf Minuten können Besucher zuerst über die vorige Adresse kommen.",
+    "copy": "{value} kopieren",
+    "cancel": "Aktuelle Adresse behalten",
+    "confirm": "{hostname} verwenden"
+  }
+}

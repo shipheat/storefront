@@ -1,0 +1,249 @@
+{
+  "exchange": {
+    "heading": "Tausche es gegen etwas anderes",
+    "chooseLine": "Was möchtest du umtauschen?",
+    "chooseReplacement": "Was möchtest du stattdessen?",
+    "search": "Ersatzartikel suchen",
+    "reason": "Grund",
+    "reasonPlaceholder": "Grund auswählen",
+    "reasons": {
+      "sizeTooLarge": "Es ist zu groß",
+      "sizeTooSmall": "Es ist zu klein",
+      "color": "Falsche Farbe",
+      "changedMind": "Ich habe es mir anders überlegt",
+      "other": "Etwas anderes"
+    },
+    "quote": {
+      "even": "Es ist nichts weiter zu zahlen",
+      "upcharge": "{amount} zu zahlen",
+      "downsale": "{amount} erhältst du zurück"
+    },
+    "refundMethodLater": "Sobald dein Umtausch genehmigt ist, sagen wir dir, wie du die Differenz zurückerhältst.",
+    "submit": "Umtausch anfragen",
+    "busy": "Wird angefragt…",
+    "noReason": "Bitte gib an, warum du umtauschen möchtest.",
+    "noLines": "Auf dieser Bestellung gibt es nichts zum Umtauschen.",
+    "confirm": {
+      "heading": "Tausch prüfen",
+      "submit": "Umtausch bestätigen",
+      "busy": "Wird gesendet…",
+      "back": "Auswahl ändern"
+    }
+  },
+  "claim": {
+    "heading": "Sag uns, was schiefgelaufen ist",
+    "type": "Was ist mit deiner Bestellung passiert?",
+    "types": {
+      "notReceived": "Sie kam nie an",
+      "notReceivedHint": "Die Bestellung wurde versandt, aber nichts wurde geliefert.",
+      "defective": "Sie kam beschädigt oder defekt an",
+      "defectiveHint": "Etwas war kaputt oder funktionierte nicht.",
+      "wrongItem": "Der falsche Artikel kam an",
+      "wrongItemHint": "Was ankam, ist nicht das Bestellte."
+    },
+    "line": "Welcher Artikel?",
+    "quantity": "Wie viele?",
+    "note": "Was ist passiert?",
+    "evidence": "Foto oder PDF hinzufügen",
+    "evidenceHint": "Ein Foto des Schadens oder des Pakets hilft uns, das schneller zu klären.",
+    "evidencePreview": "Was du uns sendest",
+    "submit": "Meldung senden",
+    "busy": "Wird gesendet…",
+    "noNote": "Sag uns, was passiert ist.",
+    "noLine": "Wähle, um welchen Artikel es geht.",
+    "uploadFailed": "Diese Datei konnte nicht hochgeladen werden. Versuche eine andere.",
+    "pdf": "PDF",
+    "erased": "Gelöscht"
+  },
+  "case": {
+    "kind": {
+      "return": "Rücksendung",
+      "exchange": "Umtausch",
+      "claim": "Meldung",
+      "problem": "Problem"
+    },
+    "order": "Bestellung {number}",
+    "outcome": "{amount} erstattet {channel}",
+    "channel": {
+      "originalPayment": "auf dein Zahlungsmittel",
+      "giftCard": "als Geschenkkarte",
+      "points": "als Treuepunkte"
+    },
+    "status": {
+      "requested": "Angefragt",
+      "received": "Erhalten",
+      "grading": "Wird geprüft",
+      "resolvedFull": "Erstattet",
+      "resolvedPartial": "Teilweise erstattet",
+      "rejected": "Abgelehnt",
+      "cancelled": "Storniert",
+      "pendingPayment": "Warten auf Zahlung",
+      "approved": "Genehmigt",
+      "fulfilling": "Unterwegs",
+      "fulfilled": "Abgeschlossen",
+      "underReview": "Wird geprüft",
+      "resolvedRefunded": "Erstattet",
+      "resolvedReshipped": "Ersatz versandt",
+      "inTransit": "Auf dem Rückweg"
+    },
+    "timeline": {
+      "requested": "Umtausch angefragt",
+      "raised": "Meldung erstellt",
+      "returnRequested": "Rücksendung angefordert"
+    },
+    "upchargeDue": "Noch {amount} zu zahlen, bevor wir deinen Ersatz senden.",
+    "payNow": "Differenz bezahlen",
+    "payUnavailable": "Wir senden dir einen sicheren Link zur Zahlung.",
+    "evidenceCount": "{count} Datei(en) angehängt",
+    "evidenceSent": "Was du uns geschickt hast",
+    "label": "Rücksendeetikett herunterladen",
+    "cancelExchange": "Diesen Umtausch stornieren",
+    "cancelling": "Wird storniert…",
+    "cancelExchangeRefused": "Dieser Umtausch kann hier nicht mehr storniert werden: Die Differenz wurde bezahlt oder der Ersatz ist unterwegs. Kontaktiere uns, wir kümmern uns darum.",
+    "cancelFailed": "Das konnte gerade nicht storniert werden. Bitte versuche es erneut."
+  },
+  "return": {
+    "heading": "Was möchtest du zurücksenden?",
+    "chooseItems": "Artikel",
+    "reason": "Grund",
+    "reasonPlaceholder": "Grund auswählen",
+    "note": "Erzähl uns mehr",
+    "method": "Wie möchtest du zurücksenden?",
+    "store": "Filiale",
+    "storePlaceholder": "Filiale auswählen",
+    "submit": "Rücksendung anfordern",
+    "busy": "Wird angefordert…",
+    "noItems": "Wähle mindestens einen Artikel aus.",
+    "noReason": "Wähle für jeden Artikel einen Grund.",
+    "noNote": "Erzähl uns bitte etwas mehr.",
+    "noStore": "Wähle die Filiale, in die du zurückbringst.",
+    "refundPolicy": "Sobald wir deine Artikel erhalten und geprüft haben, erstatten wir den Betrag auf die Zahlungsart, mit der du bezahlt hast, sofern wir dir dann keine andere Möglichkeit anbieten.",
+    "ineligibleTitle": "Diese Bestellung kann nicht zurückgesendet werden",
+    "claimInstead": "Stattdessen ein Problem mit der Lieferung melden",
+    "methods": {
+      "dropOff": "Bei einem Paketshop abgeben",
+      "dropOffHint": "Wir senden dir ein Etikett oder einen QR-Code per E-Mail.",
+      "homePickup": "Abholung zu Hause",
+      "homePickupHint": "Ein Zusteller kommt zu dir.",
+      "inStore": "In einer Filiale zurückgeben",
+      "inStoreHint": "Bring es vorbei, wir kümmern uns um den Rest."
+    },
+    "reasons": {
+      "changed_mind": "Ich habe es mir anders überlegt",
+      "too_small": "Zu klein",
+      "too_large": "Zu groß",
+      "not_as_described": "Nicht wie beschrieben",
+      "arrived_late": "Zu spät angekommen",
+      "other": "Etwas anderes"
+    },
+    "ineligible": {
+      "not_paid": "Diese Bestellung ist noch nicht bezahlt.",
+      "not_fulfilled": "Aus dieser Bestellung wurde noch nichts versendet.",
+      "cancelled": "Diese Bestellung wurde storniert.",
+      "outside_window": "Die Rückgabefrist für diese Bestellung ist abgelaufen.",
+      "already_open": "Alles aus dieser Bestellung ist bereits in einer Rücksendung oder einem Umtausch."
+    },
+    "detail": {
+      "items": "Was zurückgeht",
+      "refundedTo": "Erstattet {channel}",
+      "refundPendingTitle": "Rückerstattung ausstehend",
+      "refundPendingBody": "Der Shop muss deine Rückerstattung freigeben, bevor sie ausgezahlt werden kann.",
+      "channel": {
+        "original_payment": "auf deine Zahlungsart",
+        "gift_card_voucher": "als Geschenkkarte",
+        "points": "als Treuepunkte"
+      },
+      "next": {
+        "drop_off": {
+          "title": "Als Nächstes: abgeben",
+          "body": "Verpacke die Artikel. Wir senden dir ein Etikett oder einen QR-Code per E-Mail; bring das Paket damit zum Paketshop. Der Code erscheint auch hier, sobald er bereit ist."
+        },
+        "home_pickup": {
+          "title": "Als Nächstes: wir organisieren die Abholung",
+          "body": "Verpacke die Artikel. Wir teilen dir per E-Mail mit, wann der Zusteller kommt; seine Angaben erscheinen auch hier."
+        },
+        "return_in_store": {
+          "title": "Als Nächstes: in die Filiale bringen",
+          "body": "Bring die Artikel zu {store} und zeig diese Rücksendung an der Kasse."
+        }
+      },
+      "cancel": "Rücksendung stornieren",
+      "cancelling": "Wird storniert…",
+      "cancelFailed": "Diese Rücksendung konnte nicht storniert werden. Sie ist möglicherweise schon unterwegs."
+    }
+  },
+  "problem": {
+    "heading": "Was ist passiert?",
+    "intro": "Sag es uns, und wir bringen dich an die richtige Stelle.",
+    "alternative": "Oder stattdessen zurücksenden",
+    "options": {
+      "changed_mind": {
+        "title": "Ich habe es mir anders überlegt",
+        "hint": "Zurücksenden und erstattet bekommen."
+      },
+      "wrong_size": {
+        "title": "Es passt nicht",
+        "hint": "Gegen eine andere Größe oder Farbe umtauschen."
+      },
+      "not_arrived": {
+        "title": "Es ist nie angekommen",
+        "hint": "Sag es uns, wir gehen der Sache nach."
+      },
+      "damaged": {
+        "title": "Es kam beschädigt oder defekt an",
+        "hint": "Sende uns ein Foto, wir bringen es in Ordnung."
+      },
+      "wrong_item": {
+        "title": "Ich habe den falschen Artikel erhalten",
+        "hint": "Wir senden den richtigen oder erstatten dir den Betrag."
+      }
+    },
+    "unavailable": "Für diese Bestellung nicht möglich:",
+    "breadcrumb": "Brotkrümelnavigation",
+    "crumbOrder": "Deine Bestellung"
+  },
+  "cases": {
+    "heading": "Rücksendungen & Probleme",
+    "empty": "Du hast keine Rücksendungen, Umtausche oder Reklamationen.",
+    "failed": "Deine Rücksendungen und Probleme konnten nicht geladen werden. Bitte versuche es erneut.",
+    "status": {
+      "open": "Offen",
+      "action_needed": "Aktion erforderlich",
+      "in_progress": "In Bearbeitung",
+      "resolved": "Erledigt",
+      "rejected": "Abgelehnt",
+      "cancelled": "Storniert",
+      "unknown": "Unbekannt"
+    },
+    "emptyHint": "Wenn du etwas zurücksendest oder ein Problem meldest, erscheint es hier.",
+    "updated": "aktualisiert am {date}",
+    "pagination": "Seiten der Rücksendungen und Probleme",
+    "previous": "Zurück",
+    "next": "Weiter",
+    "goToPage": "Seite {{page}}"
+  },
+  "guest": {
+    "returnDone": "Deine Rücksendung ist angefordert",
+    "claimDone": "Deine Reklamation ist gesendet",
+    "reference": "Referenz: {id}. Wir haben dir die Details per E-Mail geschickt.",
+    "humanCheckRefused": "Bitte bestätige, dass du eine Person bist, und sende es erneut.",
+    "findAgain": "Um den Stand später zu prüfen, ruf diese Bestellung erneut mit deiner Bestellnummer und E-Mail-Adresse auf.",
+    "reading": "Wird gesucht …",
+    "missing": "Wir konnten diese Rücksendung oder Reklamation bei dieser Bestellung nicht finden.",
+    "failed": "Das konnte gerade nicht geladen werden. Bitte versuche es erneut."
+  },
+  "tax": {
+    "returnHeading": "MwSt. auf diese Rücksendung",
+    "exchangeHeading": "MwSt. auf diesen Umtausch",
+    "sentBack": "Was du zurückschickst",
+    "replacement": "Dein Ersatzartikel",
+    "credit": "MwSt. zurück",
+    "creditNote": "Zu den Sätzen, die du bei deiner Bestellung bezahlt hast.",
+    "creditTotal": "Gutgeschrieben, inklusive MwSt.",
+    "delivery": "Versand erstattet",
+    "deliveryNone": "Nicht erstattet",
+    "creditNotePending": "Deine Gutschrift wird gerade erstellt.",
+    "creditNoteIssued": "Deine Gutschrift wurde ausgestellt.",
+    "creditNoteAttention": "Deine Gutschrift dauert länger als üblich. Der Shop kümmert sich darum."
+  }
+}

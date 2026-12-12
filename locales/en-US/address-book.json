@@ -1,0 +1,52 @@
+{
+  "heading": "Your addresses",
+  "empty": "No saved addresses yet",
+  "add": "Add an address",
+  "defaultShipping": "Default delivery",
+  "defaultBilling": "Default billing",
+  "edit": "Edit",
+  "delete": "Delete",
+  "makeDefault": "Make default",
+  "deleteTitle": "Delete this address?",
+  "deleteDescription": "It will be removed from your address book.",
+  "deleteConfirm": "Delete address",
+  "deleteCancel": "Keep address",
+  "dialog": {
+    "add": "Add an address",
+    "edit": "Edit this address",
+    "save": "Save address",
+    "fields": {
+      "fullName": "Full name",
+      "firstName": "First name",
+      "lastName": "Last name",
+      "company": "Company",
+      "address1": "Address line 1",
+      "address2": "Address line 2",
+      "city": "City",
+      "province": "State",
+      "postalCode": "ZIP code",
+      "phone": "Phone",
+      "phoneHint": "Only used if there is a problem with your delivery.",
+      "country": "Country",
+      "optional": "(optional)",
+      "addLine2": "+ Add apartment or suite",
+      "addLine2OrCompany": "+ Add apartment, suite or company",
+      "required": "Enter your {field}",
+      "requiredChoice": "Choose your {field}",
+      "postcodeFormat": "Enter a {field} in the format used in {country}",
+      "invalid": "Enter a valid {field}",
+      "tooLong": "Use {max} characters or fewer",
+      "selectPlaceholder": "Choose"
+    }
+  },
+  "errors": {
+    "save": "The address could not be saved. Check it and try again.",
+    "delete": "The address could not be deleted. Try again later.",
+    "default": "The default address could not be changed. Try again later.",
+    "phone": "Check the phone number: digits only, with + and the country code if you like.",
+    "country": "We can’t save an address in that country.",
+    "invalid": "Some of these details weren’t accepted. Check them and try once more.",
+    "notFound": "That address is no longer in your address book.",
+    "signedOut": "Sign in again to change your address book."
+  }
+}

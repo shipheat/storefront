@@ -1,0 +1,573 @@
+{
+  "stripe": {
+    "processing": {
+      "title": "Je betaling wordt bevestigd",
+      "body": "We wachten op de bevestiging van je bank. Controleer je betaling over een moment voordat je een nieuwe betaling start.",
+      "checking": "We vragen het elke paar seconden na bij je bank. Dit kan tot een minuut duren, dus start intussen geen nieuwe betaling.",
+      "checkAgain": "Betaling controleren"
+    }
+  },
+  "amazonPay": {
+    "problem": {
+      "title": "Amazon Pay is niet afgerond",
+      "declined": "Amazon Pay heeft deze betaling geweigerd. Je kunt een andere betaalmethode kiezen.",
+      "noAttempt": "We konden je Amazon Pay-afrekening niet vinden. Die is misschien verlopen — begin opnieuw vanuit je winkelwagen.",
+      "changed": "Je ordertotaal is veranderd terwijl je bij Amazon Pay was, dus er is niets afgeschreven. Controleer je bestelling en probeer het opnieuw.",
+      "unfinished": "Je betaling met Amazon Pay is niet afgerond. Je kunt het opnieuw proberen of een andere betaalmethode kiezen.",
+      "generic": "Je betaling met Amazon Pay kon niet worden afgerond. Je winkelwagen staat er nog — je kunt het opnieuw proberen of een andere betaalmethode kiezen.",
+      "toCheckout": "Terug naar afrekenen",
+      "toCart": "Bekijk je winkelwagen"
+    }
+  },
+  "klarna": {
+    "problem": {
+      "title": "Betaling niet afgerond",
+      "generic": "We konden je betaling niet bevestigen. Je winkelwagen staat er nog — controleer deze en probeer het opnieuw.",
+      "toCheckout": "Terug naar afrekenen"
+    }
+  },
+  "transfer": {
+    "heading": "Zo betaal je",
+    "intro": "Maak het onderstaande bedrag over naar onze rekening. We gaan aan de slag zodra het binnen is.",
+    "amount": "Bedrag",
+    "dueBy": "Betalen vóór",
+    "accountHolder": "Rekeninghouder",
+    "iban": "IBAN",
+    "bic": "BIC",
+    "bankName": "Bank",
+    "reference": "Kenmerk",
+    "useReference": "Gebruik het kenmerk precies zoals hierboven, zodat we je betaling aan je bestelling kunnen koppelen.",
+    "payOnline": "Liever online betalen? Betaal nu",
+    "paid": "Deze bestelling is betaald. Bedankt!",
+    "atCheckout": "Je krijgt onze bankgegevens en een betalingskenmerk zodra je de bestelling plaatst. We houden je bestelling vast tot de betaaldatum, en je kunt ook nog online betalen.",
+    "review": "Bestelling controleren",
+    "copy": "{label} kopiëren",
+    "copied": "{label} gekopieerd"
+  },
+  "pay": {
+    "heading": "Betaal bestelling {{number}}",
+    "orNow": "Of betaal nu online",
+    "payByCard": "Betaal met kaart",
+    "payWith": "Betaal met {{name}}",
+    "confirmCard": "Nu betalen",
+    "opening": "Een moment…",
+    "declined": "Je betaling is geweigerd. Probeer het opnieuw of betaal per overboeking.",
+    "failed": "Je betaling kon niet worden gestart. Probeer het opnieuw.",
+    "paidNow": "Deze bestelling is al betaald.",
+    "replacementRequired": "De betaling voor deze bestelling is niet meer bevestigd. Kies opnieuw een betaalmethode. Zodra je betaling is bevestigd, gaan we verder met je bestelling.",
+    "replacementDeclined": "Je betaling is geweigerd. Probeer het opnieuw of kies een andere online betaalmethode.",
+    "replacementPayOnline": "Kies hoe je wilt betalen",
+    "replacementUnavailable": "Je kunt nu geen andere betaalmethode kiezen. Probeer het binnenkort opnieuw of neem contact op met de salon voor hulp.",
+    "unavailable": "Deze pagina is nu niet beschikbaar. Probeer het zo opnieuw."
+  },
+  "exchangePay": {
+    "heading": "Betaal voor je omruiling",
+    "due": "Er staat nog {{amount}} open voordat we je vervanging versturen.",
+    "declined": "Je betaling is geweigerd. Probeer het opnieuw of kies een andere betaalwijze.",
+    "paid": "Bedankt, je betaling is binnen. We maken je vervanging klaar.",
+    "noMethods": "We kunnen deze betaling niet online aannemen. We mailen je hoe je kunt betalen.",
+    "notOwed": "Er is niets te betalen voor deze omruiling.",
+    "back": "Terug naar je omruiling"
+  },
+  "card": {
+    "save": "Bewaar deze kaart voor de volgende keer",
+    "saveDetail": "We bewaren alleen het merk, de laatste vier cijfers en de vervaldatum van de kaart bij onze betaalprovider. Het volledige kaartnummer zien en bewaren we nooit, en je kunt de kaart altijd uit je account verwijderen."
+  },
+  "loadFailed": {
+    "form": "Het betaalformulier kon niet worden geladen. Controleer je verbinding en probeer het opnieuw.",
+    "express": "Snel afrekenen kon niet worden geladen. Controleer je verbinding en probeer het opnieuw.",
+    "retry": "Opnieuw proberen"
+  },
+  "methods": {
+    "heading": "Betaalmethoden",
+    "empty": "Je hebt nog geen kaart bewaard. Vink “Bewaar deze kaart voor de volgende keer” aan wanneer je betaalt.",
+    "failed": "Dat is niet gelukt. Probeer het opnieuw."
+  },
+  "receipt": {
+    "download": "Bon downloaden",
+    "opening": "Openen…",
+    "failed": "Je bon is nu niet beschikbaar. Probeer het later opnieuw.",
+    "open": "Bon downloaden",
+    "openCreditNote": "Creditnota downloaden"
+  },
+  "collect": {
+    "intro": "Betaal bij {{store}} wanneer je ophaalt. We houden een van je kaarten vast voor het geval de bestelling niet wordt opgehaald.",
+    "feeFixed": "Wordt de bestelling niet opgehaald, dan brengt de winkel {{amount}} no-showkosten in rekening op deze kaart.",
+    "feePercentage": "Wordt de bestelling niet opgehaald, dan brengt de winkel {{percent}}% ({{amount}}) no-showkosten in rekening op deze kaart.",
+    "noFee": "Er wordt niets van deze kaart afgeschreven zonder dat de winkel je eerst informeert.",
+    "addCard": "Kaart toevoegen",
+    "saveCard": "Kaart opslaan",
+    "failed": "Deze kaart kon niet worden opgeslagen. Probeer het opnieuw of kies een andere.",
+    "review": "Bestelling controleren",
+    "confirmedHeading": "Betalen bij ophalen",
+    "confirmedBody": "Er is niets afgeschreven. Je betaalt in de winkel wanneer je je bestelling ophaalt. Van de gekozen kaart worden alleen de no-showkosten van de winkel afgeschreven als de bestelling niet wordt opgehaald."
+  },
+  "checkout": {
+    "steps": {
+      "contact": "Contactgegevens",
+      "delivery": "Bezorging",
+      "payment": "Betaling",
+      "review": "Controleren"
+    },
+    "contact": {
+      "heading": "Contactgegevens",
+      "email": "E-mail",
+      "emailPlaceholder": "jij@voorbeeld.nl",
+      "phone": "Telefoon",
+      "phoneHint": "Alleen gebruikt als er een probleem is met je bezorging.",
+      "optional": "(optioneel)",
+      "requiredEmail": "Vul je e-mailadres in",
+      "invalidEmail": "Vul een geldig e-mailadres in",
+      "requiredPhone": "Vul je telefoonnummer in",
+      "invalidPhone": "Vul een geldig telefoonnummer in",
+      "tooShortPhone": "Vul een volledig telefoonnummer in",
+      "tooLongPhone": "Gebruik maximaal {max} tekens",
+      "didYouMean": "Bedoelde je {email}?",
+      "submit": "Doorgaan",
+      "haveAccount": "Heb je al een account?",
+      "login": "Inloggen"
+    },
+    "address": {
+      "fullName": "Volledige naam",
+      "firstName": "Voornaam",
+      "lastName": "Achternaam",
+      "company": "Bedrijf",
+      "address1": "Adresregel 1",
+      "address2": "Adresregel 2",
+      "city": "Plaats",
+      "province": "Provincie",
+      "postalCode": "Postcode",
+      "phone": "Telefoon",
+      "phoneHint": "Alleen gebruikt als er een probleem is met je bezorging.",
+      "country": "Land",
+      "optional": "(optioneel)",
+      "addLine2": "+ Appartement of verdieping toevoegen",
+      "addLine2OrCompany": "+ Appartement, verdieping of bedrijf toevoegen",
+      "submit": "Doorgaan",
+      "required": "Vul {field} in",
+      "requiredChoice": "Kies {field}",
+      "postcodeFormat": "Vul {field} in zoals gebruikelijk in {country}",
+      "invalid": "{Field} is ongeldig",
+      "tooLong": "Maximaal {max} tekens",
+      "selectPlaceholder": "Kiezen"
+    },
+    "shipping": {
+      "group": "Verzendmethode",
+      "free": "Gratis",
+      "empty": "Voor dit adres is geen verzendmethode beschikbaar."
+    },
+    "delivery": {
+      "range": "{from} – {to}",
+      "within": "bestel binnen {hours} u {minutes} min",
+      "by": "bestel vóór {weekday} {time} {zone}"
+    },
+    "payment": {
+      "heading": "Betaling",
+      "providers": "Betaalmethode",
+      "billingSame": "Factuuradres is hetzelfde als het bezorgadres",
+      "billingHeading": "Factuuradres"
+    },
+    "methods": {
+      "onlineChoices": "Kaart en andere betaalmethoden",
+      "online": "Online betalen",
+      "card": "Kaart",
+      "ideal": "iDEAL",
+      "klarna": "Klarna",
+      "link": "Link",
+      "mbWay": "MB WAY",
+      "satispay": "Satispay",
+      "directShop": "Rechtstreeks aan de winkel betalen",
+      "bankTransfer": "Bankoverschrijving",
+      "payAtCollection": "Betalen bij ophalen",
+      "paypal": "PayPal",
+      "amazonPay": "Amazon Pay"
+    },
+    "manual": {
+      "body": "De winkel regelt de betaling met je nadat je de bestelling plaatst."
+    },
+    "express": {
+      "region": "Snel afrekenen",
+      "divider": "of betaal met kaart"
+    },
+    "trustNote": {
+      "note": "Betalingen worden verwerkt door {provider}. Wij zien je kaartgegevens nooit."
+    },
+    "review": {
+      "heading": "Controleer je bestelling",
+      "contact": "Contactgegevens",
+      "delivery": "Bezorging",
+      "collection": "Afhalen",
+      "pickupPoint": "Afhaalpunt",
+      "payment": "Betaling",
+      "edit": "Wijzigen",
+      "placeOrder": "Bestelling plaatsen",
+      "placing": "Je bestelling wordt geplaatst…",
+      "fix": "Oplossen",
+      "acceptRequired": "Accepteer de voorwaarden hierboven om je bestelling te plaatsen."
+    },
+    "consent": {
+      "required": "verplicht",
+      "implied": "Door je bestelling te plaatsen ga je akkoord met onze {documents}."
+    },
+    "summary": {
+      "show": "Besteloverzicht tonen ({total})",
+      "hide": "Besteloverzicht verbergen ({total})",
+      "shippingPending": "Berekend zodra je de bezorging kiest"
+    },
+    "tax": {
+      "heading": "Btw en totaal",
+      "included": "Inclusief {amount} btw",
+      "added": "Btw",
+      "noTax": "Geen btw verschuldigd",
+      "estimated": "Een schatting, tot we je adres hebben",
+      "pending": "We rekenen de btw uit",
+      "pendingInput": "We rekenen de btw uit zodra we je adres hebben",
+      "pendingValue": "Wordt berekend",
+      "unavailable": "We konden de btw nu niet berekenen. Probeer je het nog eens?",
+      "unsupported": "We kunnen de btw voor deze bestelling niet online berekenen. Neem contact met ons op, dan helpen we je verder.",
+      "mixedBasket": "Je winkelmandje bevat een afspraak die je later betaalt, naast dingen die je nu betaalt. Boek de afspraak apart en reken daarna de rest af.",
+      "retry": "Btw opnieuw berekenen",
+      "total": "Totaal",
+      "totalPending": "Nog niet bekend",
+      "giftCard": "Cadeaukaart",
+      "storeCredit": "Winkeltegoed",
+      "deposit": "Al betaalde aanbetaling",
+      "amountDue": "Nu te betalen",
+      "showDetails": "Btw-details tonen",
+      "hideDetails": "Btw-details verbergen",
+      "rate": "{label} {rate}%",
+      "rateOn": "over {amount}",
+      "treatmentZeroRated": "Nultarief",
+      "treatmentExempt": "Vrijgesteld van btw",
+      "treatmentOutsideScope": "Hier valt geen btw over",
+      "treatmentReverseCharge": "Btw verlegd: je geeft de btw zelf aan",
+      "treatmentNotCalculated": "Niet berekend",
+      "kindShipping": "Bezorging",
+      "kindWrap": "Cadeauverpakking",
+      "kindFee": "Kosten",
+      "kindVoucher": "Kortingscode",
+      "kindOther": "Overig",
+      "announceTotal": "Je totaal is nu {total}",
+      "announceDue": "Je betaalt nu {amount}",
+      "announcePending": "We rekenen de btw voor je bestelling uit",
+      "announceUnavailable": "We konden de btw niet berekenen",
+      "payPending": "Je kunt betalen zodra we de btw hebben berekend.",
+      "payUnavailable": "We konden de btw niet berekenen, dus betalen moet even wachten. Probeer het nog eens, of neem contact met ons op, dan helpen we je.",
+      "payUnsupported": "We kunnen de btw voor deze bestelling niet online berekenen, dus je kunt hier niet betalen. Neem contact met ons op, dan helpen we je verder.",
+      "payMixedBasket": "We kunnen dit winkelmandje niet in één keer afrekenen: er zit een afspraak in die je later betaalt, naast dingen die je nu betaalt. Boek de afspraak apart en reken daarna de rest af. Sorry voor de extra stap.",
+      "mixedBasketCart": "Terug naar je winkelmandje",
+      "visitPaidNow": "Je afspraak betaal je nu, samen met de rest van je bestelling. Op de dag zelf hoef je dus niets meer te betalen.",
+      "changed": "Je totaal is nu {{total}}. Kijk het even na en bevestig het om te betalen.",
+      "confirmChanged": "Nieuw totaal bevestigen",
+      "contact": "Neem contact op"
+    },
+    "stepper": {
+      "nav": "Afrekenstappen",
+      "count": "Stap {current} van {total}"
+    },
+    "errors": {
+      "empty_cart": "Je winkelwagen is leeg.",
+      "email_required": "Vul een e-mailadres in zodat we je de bevestiging kunnen sturen.",
+      "address_required": "Vul een bezorgadres in om door te gaan.",
+      "shipping_required": "Kies een verzendmethode om door te gaan.",
+      "currency_required": "We konden de prijs van deze winkelwagen niet berekenen. Vernieuw de pagina en probeer het opnieuw.",
+      "stock_unavailable": "Iets in je winkelwagen is niet meer op voorraad. Pas het aantal aan om door te gaan.",
+      "payment_required": "Rond de betaalstap af om je bestelling te plaatsen.",
+      "payment_amount_mismatch": "Je totaalbedrag is gewijzigd nadat de betaling was geautoriseerd. Bevestig het nieuwe bedrag om door te gaan.",
+      "payment_currency_mismatch": "Je betaling is in een andere valuta dan deze winkelwagen. Start de betaling opnieuw.",
+      "promotion_exhausted": "Een van je acties is niet meer beschikbaar. Verwijder deze om door te gaan.",
+      "legal_acceptance_required": "Accepteer de voorwaarden hierboven om je bestelling te plaatsen.",
+      "no_payment_due": "Voor deze bestelling hoeft niets betaald te worden.",
+      "provider_not_offered": "Deze betaalmethode is niet beschikbaar voor deze bestelling. Kies een andere.",
+      "payment_below_minimum": "Wat er nog te betalen is, is minder dan een kaart kan betalen. Verwijder je cadeaukaart of tegoed en voeg het opnieuw toe, dan laten we een klein deel staan zodat de kaartbetaling groot genoeg is.",
+      "gift_recipient_required": "Laat ons weten voor wie de cadeaukaart is om door te gaan.",
+      "booking_expired": "Je afspraak was maar kort gereserveerd en de tijd is weer vrijgegeven. Kies een nieuwe tijd.",
+      "shipping_option_not_offered": "Deze verzendmethode is niet beschikbaar voor deze bestelling. Kies een andere.",
+      "express_in_progress": "Deze betaling wordt al verwerkt. Wacht even voordat je het opnieuw probeert.",
+      "checkout_disabled": "Afrekenen is op dit moment niet mogelijk. Probeer het later opnieuw.",
+      "login_required": "Log in om deze bestelling te plaatsen.",
+      "amount_update_unsupported": "Je bezorgkeuze heeft het totaal gewijzigd en deze wallet kan dat niet bijwerken. Betaal in plaats daarvan met een kaart.",
+      "requires_action": "Je bank moet deze betaling bevestigen. Volg de instructies om door te gaan.",
+      "declined": "Je betaling is geweigerd. Probeer een andere kaart of betaalmethode.",
+      "amount_mismatch": "Het geautoriseerde bedrag komt niet meer overeen met je totaal. Start de betaling opnieuw.",
+      "unknown": "We konden je bestelling niet afronden. Probeer het opnieuw."
+    },
+    "notice": {
+      "tryAgain": "We konden de winkel niet bereiken. Wat je hebt ingevuld staat er nog – probeer het opnieuw.",
+      "placeUnreachable": "We konden de winkel niet bereiken. Er is niets besteld – probeer het opnieuw.",
+      "reference": "Referentie: {{reference}}",
+      "unreachable": "Het afrekenen kon niet worden bereikt. Probeer het opnieuw.",
+      "chooseDeliveryAgain": "Kies opnieuw een bezorgoptie",
+      "chooseStoreAgain": "Kies opnieuw een winkel",
+      "choosePointAgain": "Kies opnieuw een afhaalpunt",
+      "countryNotServed": "We bezorgen nog niet in {{country}}",
+      "phoneTooLong": "Vul een telefoonnummer van maximaal 32 tekens in",
+      "savedAddressGone": "Dat adres staat niet meer in je adresboek. Kies een ander, of voeg een nieuw toe."
+    },
+    "provider": {
+      "body": "Je betaalt met {{provider}} zodra je de bestelling plaatst."
+    },
+    "reviewOrder": "Bestelling controleren",
+    "card": {
+      "notConfirmed": "De betaling is niet bevestigd",
+      "unavailable": "Kaartbetalingen zijn nu niet beschikbaar. Kies een andere manier om te betalen.",
+      "preparing": "Het kaartformulier wordt voorbereid…",
+      "unprepared": "Het kaartformulier kon niet worden voorbereid. Probeer het opnieuw.",
+      "belowMinimum": "Wat er nog te betalen is, is minder dan {{minimum}}, het kleinste bedrag dat je met een kaart kunt betalen. Verwijder je cadeaukaart of tegoed en voeg het opnieuw toe, dan laten we een klein deel staan zodat de kaartbetaling groot genoeg is.",
+      "retry": "Opnieuw proberen"
+    },
+    "saved": {
+      "legend": "Betalen met",
+      "newCard": "Nieuwe kaart gebruiken",
+      "default": "Standaard",
+      "expired": "Verlopen",
+      "cardName": "{brand} eindigend op {last4}, verloopt {expiry}",
+      "endingIn": "eindigend op {last4}"
+    },
+    "signIn": {
+      "heading": "Log in en reken sneller af",
+      "body": "Je opgeslagen adressen staan dan klaar en je winkelwagen blijft zoals hij is. Of ga hieronder verder als gast.",
+      "action": "Inloggen"
+    },
+    "savedAddresses": {
+      "legend": "Bezorgen op",
+      "billingLegend": "Factuuradres",
+      "newAddress": "Een nieuw adres gebruiken",
+      "default": "Standaard",
+      "edit": "Wijzigen",
+      "delete": "Verwijderen",
+      "editName": "{address} wijzigen",
+      "deleteName": "{address} verwijderen",
+      "unavailable": "Naar dit land bezorgen we niet",
+      "deleteTitle": "Dit adres verwijderen?",
+      "deleteDescription": "Het wordt uit je adresboek verwijderd. Bestellingen die je al hebt geplaatst, houden hun adres.",
+      "deleteConfirm": "Adres verwijderen",
+      "deleteCancel": "Adres bewaren",
+      "save": "Dit adres bewaren in mijn adresboek",
+      "editSave": "Adres opslaan",
+      "editCancel": "Annuleren",
+      "notSaved": "We gebruiken dit adres voor je bestelling, maar konden het nu even niet in je adresboek bewaren.",
+      "editFailed": "Je wijzigingen opslaan is nu niet gelukt. Probeer je het nog eens?",
+      "deleteFailed": "Dat adres verwijderen is nu niet gelukt. Probeer je het nog eens?",
+      "reselected": "We bezorgen nu op {{address}}.",
+      "notSavedBecause": "We gebruiken dit adres voor je bestelling, maar konden het niet in je adresboek bewaren. {{reason}}",
+      "refused": {
+        "phone": "Controleer het telefoonnummer: alleen cijfers, eventueel met + en de landcode.",
+        "country": "We kunnen geen adres in dat land bewaren.",
+        "invalid": "Een paar gegevens werden niet geaccepteerd. Controleer ze en probeer het nog eens.",
+        "notFound": "Dat adres staat niet meer in je adresboek.",
+        "signedOut": "Log opnieuw in om je adresboek te wijzigen."
+      }
+    },
+    "compact": {
+      "editSection": "{section} wijzigen",
+      "chooseSection": "{section} kiezen",
+      "deliveryOptions": "Beschikbare bezorgopties",
+      "paymentOptions": "Beschikbare betaalmethoden",
+      "deliveryPending": "Na je gegevens tonen we de bezorgopties.",
+      "paymentPending": "Na de bezorging tonen we de betaalmethoden.",
+      "pending": "Een momentje…",
+      "noDelivery": "Geen bezorging nodig"
+    },
+    "paymentChanged": "Je bestelgegevens zijn gewijzigd. Controleer je betaalgegevens en plaats je bestelling opnieuw.",
+    "paymentUnavailable": "Er zijn geen betaalopties beschikbaar voor deze bestelling. Neem contact op met de salon.",
+    "choiceSummary": {
+      "billing": "Factuuradres",
+      "fee": "Bezorgkosten",
+      "free": "Gratis",
+      "estimated": "Verwachte bezorging",
+      "openingHours": "Openingstijden",
+      "distance": "Op {distance} afstand",
+      "locker": "Pakketkluis",
+      "parcelShop": "Pakketpunt"
+    },
+    "memberSignIn": {
+      "heading": "Welkom terug",
+      "hint": "Log in om sneller af te rekenen, of ga verder als gast.",
+      "password": "Wachtwoord",
+      "passwordSubmit": "Inloggen",
+      "code": "6-cijferige inlogcode",
+      "codeSubmit": "Inloggen met code",
+      "request": "Stuur me een inlogcode per e-mail",
+      "resend": "Stuur een nieuwe code",
+      "sent": "We hebben een code naar dit e-mailadres gestuurd. De code is 10 minuten geldig.",
+      "passkey": "Inloggen met een passkey",
+      "loading": "Even bezig…",
+      "errors": {
+        "credentials": "Dat e-mailadres en wachtwoord komen niet overeen. Probeer het opnieuw of ga verder als gast.",
+        "invalid-code": "Die code is onjuist of verlopen. Vraag een nieuwe code aan of ga verder als gast.",
+        "incomplete-code": "Vul alle zes cijfers van de code in en probeer het opnieuw.",
+        "cart": "We konden je winkelmandje niet koppelen. Probeer opnieuw in te loggen of ga verder als gast.",
+        "session": "Het inloggen is niet afgerond. Probeer het opnieuw.",
+        "human-check": "Rond de beveiligingscontrole af of ga verder als gast.",
+        "rate-limited": "Wacht even voordat je een nieuwe code aanvraagt. Je kunt nog steeds verder als gast.",
+        "unavailable": "Inloggen lukt even niet. Je kunt verder als gast."
+      }
+    },
+    "noDeliveryCountry": {
+      "title": "We bezorgen nog niet in jouw land",
+      "body": "We hebben bezorging naar jouw land nog niet ingesteld, dus we kunnen deze bestelling nu niet aannemen. Je winkelwagen blijft bewaard. Neem contact met ons op, dan helpen we je verder.",
+      "backToCart": "Terug naar je winkelwagen"
+    },
+    "onePage": {
+      "addressRulesFailed": "We konden de adresregels voor dit land niet controleren.",
+      "retryRules": "Probeer opnieuw",
+      "loadFailed": {
+        "lines": "We konden je bestelling niet laden.",
+        "delivery": "We konden je bezorgopties niet laden.",
+        "payment": "We konden de betaalmethoden niet laden.",
+        "summary": "We konden je totaal niet laden."
+      },
+      "heading": "Bijna van jou",
+      "back": "Terug naar je winkelmandje",
+      "secure": "Veilig afrekenen",
+      "expressTitle": "Snel afrekenen",
+      "expressDivider": "of vul je gegevens in",
+      "deliveryAddress": "Bezorgadres",
+      "collecting": "Je haalt deze bestelling op, dus we hebben geen bezorgadres nodig.",
+      "lines": {
+        "title": "Je bestelling",
+        "count": "{{count}} artikelen",
+        "countOne": "{{count}} artikel",
+        "region": "Artikelen in je bestelling",
+        "scrollHint": "Scroll om alle {{count}} producten te zien",
+        "mobileShow": "{{count}} · {{total}} — Toon je bestelling",
+        "mobileHide": "{{count}} · {{total}} — Verberg je bestelling"
+      },
+      "codes": "Cadeaukaart of kortingscode",
+      "payment": {
+        "legend": "Hoe wil je betalen?",
+        "none": "Je kunt deze bestelling nu niet betalen. Neem contact op met de winkel.",
+        "tiles": {
+          "card": {
+            "label": "Kaart",
+            "detail": "Visa, Mastercard en meer",
+            "panel": "Vul hieronder je kaartgegevens in."
+          },
+          "ideal": {
+            "label": "iDEAL | Wero",
+            "detail": "Betaal via je bank",
+            "panel": "Je gaat naar je bank om de betaling goed te keuren en komt daarna direct terug."
+          },
+          "klarna": {
+            "label": "Later betalen",
+            "detail": "Met Klarna",
+            "panel": "Je betaalt later met Klarna. Vul hieronder je gegevens in."
+          },
+          "paypal": {
+            "label": "PayPal",
+            "detail": "Betaal met je PayPal-account",
+            "panel": "Je logt in bij PayPal om te betalen en komt daarna direct terug."
+          },
+          "pay_in_store": {
+            "label": "Betalen in de salon",
+            "detail": "Bij het ophalen",
+            "panel": "Je betaalt in de salon als je je bestelling ophaalt."
+          },
+          "bank_transfer": {
+            "label": "Bankoverschrijving",
+            "detail": "We sturen je de gegevens",
+            "panel": "Na je bestelling mailen we je de bankgegevens om naar over te maken."
+          },
+          "manual": {
+            "label": "Rechtstreeks aan de winkel",
+            "detail": "De winkel neemt contact op",
+            "panel": "De winkel neemt contact met je op over het betalen."
+          }
+        }
+      },
+      "summary": {
+        "title": "Overzicht",
+        "updating": "Je totaal wordt bijgewerkt…",
+        "total": "Je totaal is {{total}}",
+        "pay": "Betaal {{total}}",
+        "payIdeal": "Betaal {{total}} met iDEAL | Wero",
+        "payKlarna": "Verder met Klarna",
+        "payPaypal": "Verder naar PayPal",
+        "taxChanged": "Je totaal is gewijzigd naar {{total}}.",
+        "taxOk": "OK",
+        "invalid": "Controleer {{count}} gegevens voordat je betaalt.",
+        "paypalNote": "Betaal met de PayPal-knop bij de betaling."
+      }
+    }
+  },
+  "confirmation": {
+    "heading": "Bedankt – bestelling {number} is bevestigd",
+    "emailed": "We hebben je bevestiging naar {email} gemaild.",
+    "delivery": "Bezorging",
+    "items": "Je bestelling",
+    "downloads": "Je downloads",
+    "bookings": "Je afspraken",
+    "continueShopping": "Verder winkelen",
+    "nextHeading": "Misschien vind je dit ook leuk",
+    "arriving": "Bezorging {window} · {option}",
+    "arrivingWindow": "Bezorging {window}",
+    "collection": "Afhalen in de winkel",
+    "pickupLine": {
+      "awaitingStock": "Onderweg naar {store}",
+      "toPrepare": "Wordt klaargemaakt in {store}",
+      "ready": "Klaar om af te halen in {store}",
+      "collected": "Afgehaald",
+      "expired": "Niet op tijd afgehaald"
+    },
+    "pickup": {
+      "openUntil": "Nu open, sluit om {time}",
+      "closed": "Nu gesloten",
+      "hoursNotSet": "Openingstijden niet vermeld",
+      "instructions": "Afhalen in deze winkel",
+      "phone": "Telefoon",
+      "heading": "Je afhaalcode",
+      "explain": "Laat deze code zien of lees hem voor bij de afhaalbalie.",
+      "copy": "Code kopiëren",
+      "copied": "Code gekopieerd",
+      "collectBy": "Afhalen vóór {date}",
+      "notReady": "We sturen je afhaalcode zodra de bestelling klaar is."
+    },
+    "upsell": {
+      "heading": "Bewaar je gegevens voor de volgende keer",
+      "pitch": "Volg deze bestelling en reken sneller af: stel een wachtwoord in voor het account {email}.",
+      "sendCode": "Code versturen",
+      "codeSent": "We hebben een 6-cijferige code naar {email} gestuurd.",
+      "code": "Code",
+      "password": "Kies een wachtwoord",
+      "submit": "Account aanmaken",
+      "resend": "Nieuwe code versturen",
+      "badCode": "Vul de 6-cijferige code uit de e-mail in",
+      "shortPassword": "Gebruik 8 tot 100 tekens met hoofdletters en kleine letters, een cijfer en een symbool (@ $ ! % * ? & ^ # .). Geen spaties of andere tekens.",
+      "doneHeading": "Account aangemaakt",
+      "done": "Log de volgende keer in met {email}.",
+      "retry": "Opnieuw proberen",
+      "signIn": "Inloggen",
+      "sendFailed": "De code kon niet worden verstuurd. Probeer het opnieuw.",
+      "upgradeFailed": "Het account kon niet worden aangemaakt. Probeer het opnieuw."
+    }
+  },
+  "meta": {
+    "checkout": "Afrekenen",
+    "pay": "Bestelling betalen",
+    "confirmation": "Bestelling bevestigd"
+  },
+  "hostedCheckout": {
+    "starting": "We brengen je naar de kassa…",
+    "expiredTitle": "Deze link naar de kassa is verlopen",
+    "expiredBody": "Om je bestelling veilig te houden, werkt een link naar de kassa één keer en tien minuten lang. Ga terug naar de winkel en kies opnieuw Afrekenen — je winkelmand staat er nog.",
+    "goBack": "Ga terug",
+    "unavailable": "We konden de kassa net niet openen. Probeer het zo nog eens.",
+    "tryAgain": "Probeer opnieuw"
+  },
+  "taxDocuments": {
+    "show": "Btw-facturen en creditnota’s",
+    "opening": "Openen…",
+    "failed": "Dat lukte nu even niet. Probeer je het nog eens?",
+    "none": "Er is geen btw-factuur voor deze bestelling.",
+    "invoice": "Btw-factuur {number}",
+    "invoicePlain": "Btw-factuur",
+    "creditNote": "Creditnota {number}",
+    "creditNotePlain": "Creditnota",
+    "noCopy": "uitgegeven. Vraag de winkel gerust om een kopie.",
+    "invoicePending": "We maken je btw-factuur klaar.",
+    "creditNotePending": "We maken je creditnota klaar.",
+    "invoiceAttention": "Je btw-factuur duurt langer dan normaal. De winkel kijkt ernaar.",
+    "creditNoteAttention": "Je creditnota duurt langer dan normaal. De winkel kijkt ernaar."
+  }
+}

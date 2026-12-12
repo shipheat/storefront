@@ -1,0 +1,91 @@
+{
+  "form": {
+    "heading": "Bestellung verfolgen",
+    "hint": "Verwende die Bestellnummer aus deiner Bestätigungs-E-Mail.",
+    "orderNumber": "Bestellnummer",
+    "email": "E-Mail",
+    "submit": "Meine Bestellung finden",
+    "busy": "Wird gesucht…",
+    "notFound": "Wir konnten keine Bestellung mit diesen Angaben finden",
+    "verifying": "Deine Bestellung wird gesucht…",
+    "required": "Dieses Feld ist erforderlich",
+    "invalidEmail": "Gib eine gültige E-Mail-Adresse ein"
+  },
+  "failed": "Wir konnten deine Bestellung gerade nicht abrufen. Bitte versuche es erneut.",
+  "another": "Eine andere Bestellung suchen",
+  "order": {
+    "heading": "Bestellung {number}",
+    "items": "Deine Bestellung",
+    "total": "Gesamt",
+    "shipping": "Lieferadresse",
+    "billing": "Rechnungsadresse",
+    "cancel": "Bestellung stornieren",
+    "cancelKeep": "Bestellung behalten",
+    "cancellationRequested": "Stornierung angefragt",
+    "declinedTitle": "Der Shop konnte diese Bestellung nicht stornieren",
+    "arriving": "Voraussichtlich {window}",
+    "delivered": "Zugestellt am {date}",
+    "requestTitle": "Den Shop um Stornierung bitten?",
+    "requestDescription": "Bis der Shop antwortet, ändert sich nichts. Wir schreiben dir in jedem Fall eine E-Mail.",
+    "requestReason": "Warum möchtest du stornieren? (optional)",
+    "requestSubmit": "Stornierung anfragen",
+    "requestPending": "Deine Anfrage wird gesendet…",
+    "refundPendingTitle": "Rückerstattung ausstehend",
+    "refundPendingBody": "Der Shop muss deine Rückerstattung freigeben, bevor sie ausgezahlt werden kann.",
+    "collectFrom": "Abholen bei",
+    "refusedShipped": "Die Bestellung wurde bereits verschickt und kann nicht mehr storniert werden. Nach der Lieferung kannst du sie zurücksenden.",
+    "refusedDelivered": "Die Bestellung wurde bereits geliefert oder abgeholt und kann nicht mehr storniert werden. Wende dich an den Shop, wenn etwas nicht stimmt.",
+    "refusedClosed": "Diese Bestellung kann nicht mehr storniert werden."
+  },
+  "tracking": {
+    "heading": "Sendungsverfolgung",
+    "notShipped": "Es wurde noch nichts versandt."
+  },
+  "cases": {
+    "heading": "Rücksendungen und Reklamationen"
+  },
+  "delivery": {
+    "heading": "Lieferung",
+    "headingOf": "Lieferung {n} von {total}",
+    "arriving": "Voraussichtlich {window}",
+    "delivered": "Zugestellt am {date}",
+    "updatedByCarrier": "Vom Paketdienst aktualisiert",
+    "updatedByShop": "Vom Shop aktualisiert",
+    "newTab": "(öffnet in einem neuen Tab)",
+    "contents": "In dieser Lieferung",
+    "quantity": "× {quantity}",
+    "history": "Sendungsverlauf",
+    "exchangeReplacement": "Ersatz für deinen Umtausch",
+    "claimReplacement": "Ersatz für deine Reklamation"
+  },
+  "statusBar": {
+    "progress": "Lieferfortschritt",
+    "ordered": "Bestellt",
+    "shipped": "Versandt",
+    "outForDelivery": "In Zustellung",
+    "readyToCollect": "Abholbereit",
+    "delivered": "Zugestellt",
+    "stepOf": "Schritt {n} von {total}: {step}",
+    "failure": "Es gibt ein Problem mit dieser Lieferung. Der Shop wurde informiert.",
+    "returnToSender": "Dieses Paket ist auf dem Rückweg zum Shop.",
+    "cancelled": "Diese Lieferung wurde storniert."
+  },
+  "events": {
+    "showAll": "Alle {count} Updates anzeigen",
+    "showFewer": "Weniger anzeigen",
+    "merchant": "Vom Shop hinzugefügt",
+    "statuses": {
+      "unknown": "Bestellung eingegangen",
+      "pre_transit": "Versandetikett erstellt",
+      "in_transit": "Unterwegs",
+      "out_for_delivery": "In Zustellung",
+      "available_for_pickup": "Abholbereit",
+      "delivered": "Zugestellt",
+      "return_to_sender": "Auf dem Rückweg zum Shop",
+      "failure": "Lieferproblem",
+      "cancelled": "Lieferung storniert"
+    }
+  },
+  "humanCheck": "Schließe die Prüfung unten ab und versuche es erneut.",
+  "problem": "Problem mit dieser Bestellung?"
+}

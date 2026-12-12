@@ -1,0 +1,24 @@
+{
+  "heading": "Punten",
+  "noAccount": "Je hebt nog geen punten. Je spaart ze met elke bestelling.",
+  "failed": "We konden je punten nu niet laden. Probeer het opnieuw.",
+  "ledger": "Geschiedenis",
+  "older": "Ouder",
+  "newer": "Nieuwer",
+  "redeem": {
+    "heading": "Punten omzetten in een cadeaubon",
+    "field": "Punten om in te wisselen",
+    "balance": "{points} punten beschikbaar",
+    "useAll": "Alle {points} inwisselen",
+    "submit": "Inwisselen",
+    "tooMany": "Je kunt tot {points} punten inwisselen",
+    "done": "Je cadeauboncode: {code}. Gebruik hem bij het afrekenen.",
+    "failed": "We konden je punten niet inwisselen. Probeer het opnieuw."
+  },
+  "entries": {
+    "empty": "Nog geen puntenactiviteit",
+    "pending": "In behandeling",
+    "reversed": "Teruggedraaid",
+    "order": "Bestelling {number}"
+  }
+}

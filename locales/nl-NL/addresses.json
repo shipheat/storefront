@@ -1,0 +1,73 @@
+{
+  "addAddressTitle": "Nieuw Adres Toevoegen",
+  "address": {
+    "address1": {
+      "caption": "Straatnaam en huisnummer (geen postbussen)",
+      "error": "Voer een geldig straat en huisnummer in",
+      "label": "Straat en huisnummer",
+      "placeholder": "Voer je straat en huisnummer in"
+    },
+    "address2": {
+      "caption": "Aanvullende adresinformatie (optioneel)",
+      "error": "Voer een geldige tweede adresregel in",
+      "label": "Adresregel 2",
+      "placeholder": "Appartement, suite, unit, etc. (optioneel)"
+    },
+    "city": {
+      "caption": "Stad of plaatsnaam",
+      "error": "Voer een geldige plaatsnaam in",
+      "label": "Plaats",
+      "placeholder": "Voer je plaatsnaam in"
+    },
+    "country": {
+      "label": "Land"
+    },
+    "countyProvince": {
+      "caption": "Selecteer je provincie of regio",
+      "error": "Selecteer een geldige provincie",
+      "label": "Provincie",
+      "placeholder": "Selecteer je provincie"
+    },
+    "email": {
+      "caption": "We gebruiken dit om je orderupdates te sturen",
+      "error": "Voer een geldig e-mailadres in",
+      "label": "E-mailadres",
+      "placeholder": "Voer je e-mailadres in"
+    },
+    "firstName": {
+      "caption": "Je officiële voornaam zoals deze op je ID staat",
+      "error": "Voer een geldige voornaam in",
+      "label": "Voornaam",
+      "placeholder": "Voer je voornaam in"
+    },
+    "lastName": {
+      "caption": "Je officiële achternaam zoals deze op je ID staat",
+      "error": "Voer een geldige achternaam in",
+      "label": "Achternaam",
+      "placeholder": "Voer je achternaam in"
+    },
+    "phone": {
+      "caption": "Je contactnummer (optioneel)",
+      "error": "Voer een geldig telefoonnummer in",
+      "label": "Telefoonnummer",
+      "placeholder": "Voer je telefoonnummer in"
+    },
+    "zipCode": {
+      "caption": "Nederlandse postcode (bijv. 1234 AB)",
+      "error": "Voer een geldige postcode in",
+      "label": "Postcode",
+      "placeholder": "Voer je postcode in"
+    }
+  },
+
+  "editAddressTitle": "Adres Bewerken",
+  "messages": {
+    "editErrorMessage": "Er is een fout opgetreden bij het bijwerken van je adres. Probeer het opnieuw.",
+    "removeError": "Fout bij het verwijderen van het adres."
+  },
+  "successCallout": {
+    "goToAddresses": "Ga naar Mijn Adressen",
+    "subTitle": "Je nieuwe adres is opgeslagen in je account.",
+    "title": "Adres succesvol toegevoegd"
+  }
+}

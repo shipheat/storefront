@@ -1,0 +1,8 @@
+{
+  "title": "Thank you for your order",
+  "message": "Your order is on its way to us. You can follow it in your paakd account.",
+  "guestMessage": "Your order is with us. You can return to its confirmation while this browser still has your checkout details.",
+  "orderLabel": "Order",
+  "viewOrder": "View your order",
+  "viewConfirmation": "View your confirmation"
+}

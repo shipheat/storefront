@@ -1,0 +1,11 @@
+{
+  "title": "Aanmelden is niet gelukt",
+  "client": "Deze link van de winkel werkt nog niet. Vraag de winkel om een nieuwe link.",
+  "request": "Deze aanmeldlink werkte niet. Vraag de winkel om een nieuwe link.",
+  "expired": "Deze aanmeldlink is verlopen. Vraag de winkel om een nieuwe link.",
+  "signedOutTitle": "Je bent afgemeld",
+  "signedOut": "Je bent afgemeld. Je kunt terug naar de winkel wanneer je wilt.",
+  "signOutFailedTitle": "We konden je niet afmelden",
+  "signOutFailed": "We konden je niet helemaal afmelden. Probeer de afmeldlink opnieuw.",
+  "home": "Ga naar de startpagina"
+}

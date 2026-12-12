@@ -1,0 +1,106 @@
+{
+  "heading": "Your account",
+  "navLabel": "Account",
+  "signedInAs": "Signed in as {name}",
+  "signOut": "Sign out",
+  "backTo": "Back to {{name}}",
+  "nav": {
+    "orders": "Orders",
+    "cases": "Returns & problems",
+    "reviews": "Reviews",
+    "addresses": "Addresses",
+    "paymentMethods": "Payment methods",
+    "wishlist": "Wishlist",
+    "downloads": "Downloads",
+    "giftCardBalance": "Gift card balance",
+    "loyalty": "Points",
+    "bookings": "Appointments",
+    "questions": "Questions",
+    "profile": "Your details",
+    "security": "Security",
+    "agreements": "Agreements",
+    "privacy": "Privacy & preferences"
+  },
+  "signOutPage": {
+    "heading": "Sign out",
+    "body": "You will be signed out on this device, and the cart on this device is emptied.",
+    "confirm": "Sign out",
+    "pending": "Signing out…",
+    "failed": "We could not sign you out. Please try again.",
+    "signedOut": "You are signed out.",
+    "home": "Continue shopping"
+  },
+  "notFound": {
+    "heading": "Page not found",
+    "body": "We couldn't find that page in your account. Choose another from the menu."
+  },
+  "sessionRestore": {
+    "pending": "Restoring your session…"
+  },
+  "myQuestions": {
+    "heading": "Your questions",
+    "failed": "We could not load your questions. Please try again.",
+    "empty": "You have not asked anything yet.",
+    "asked": "Asked on {date}",
+    "answer": "Answer",
+    "awaitingAnswer": "No answer yet.",
+    "statusPending": "Waiting to be checked",
+    "statusApproved": "Published",
+    "statusRejected": "Not published",
+    "pagination": "Question pages",
+    "previous": "Previous",
+    "next": "Next",
+    "goToPage": "Page {{page}}"
+  },
+  "privacy": {
+    "heading": "Privacy & preferences",
+    "preferencesHeading": "What we send you",
+    "channels": {
+      "email_marketing": "Email offers and news",
+      "sms_marketing": "Text messages"
+    },
+    "channelHints": {
+      "email_marketing": "New arrivals, offers and the newsletter.",
+      "sms_marketing": "Occasional offers by text, to the number on your account."
+    },
+    "lastChanged": "Last changed {date}, {source}",
+    "sources": {
+      "signup": "when you signed up",
+      "preferences": "here",
+      "unsubscribe_link": "from an unsubscribe link",
+      "newsletter_form": "from the newsletter form"
+    },
+    "saving": "Saving…",
+    "saved": "Saved",
+    "note": "Order and account emails are not on this list: we send those because you bought something or asked us to.",
+    "failed": "Your choice could not be saved. Please try again.",
+    "dataHeading": "Your data",
+    "export": {
+      "title": "A copy of your data",
+      "description": "We put together everything your account holds — your orders, addresses and preferences — as one file to download.",
+      "request": "Request my data",
+      "requestAgain": "Ask again",
+      "preparing": "We are putting your file together. We will email you when it is ready.",
+      "asked": "Requested on {date}",
+      "download": "Download my data",
+      "expires": "The link works until {date}.",
+      "failed": "Something went wrong making your file.",
+      "failedRequest": "Your request could not be sent. Please try again."
+    }
+  },
+  "titles": {
+    "agreements": "Your agreements",
+    "addresses": "Address Management",
+    "orders": "Your orders",
+    "order": "Order",
+    "exchange": "Your exchange",
+    "exchangeRequest": "Exchange an item",
+    "problem": "Problem with this order?",
+    "returnRequest": "Return items",
+    "return": "Your return",
+    "reviews": "Your reviews",
+    "claimRequest": "Report a problem",
+    "claim": "Your claim",
+    "addressesDescription": "Manage your addresses"
+  }
+}

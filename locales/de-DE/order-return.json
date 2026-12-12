@@ -1,0 +1,8 @@
+{
+  "title": "Danke für deine Bestellung",
+  "message": "Deine Bestellung ist bei uns angekommen. Du kannst sie in deinem paakd-Konto verfolgen.",
+  "guestMessage": "Deine Bestellung ist bei uns angekommen. Du kannst die Bestätigung erneut ansehen, solange dieser Browser deine Checkout-Daten hat.",
+  "orderLabel": "Bestellung",
+  "viewOrder": "Bestellung ansehen",
+  "viewConfirmation": "Bestätigung ansehen"
+}

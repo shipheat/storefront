@@ -1,0 +1,73 @@
+{
+  "addAddressTitle": "Add New Address",
+  "address": {
+    "address1": {
+      "caption": "Street number and name (no P.O. boxes)",
+      "error": "Please enter a valid street address",
+      "label": "Street Address",
+      "placeholder": "Enter your street address"
+    },
+    "address2": {
+      "caption": "Additional address information (optional)",
+      "error": "Please enter a valid address line 2",
+      "label": "Address Line 2",
+      "placeholder": "Apartment, suite, unit, etc. (optional)"
+    },
+    "city": {
+      "caption": "City or town name",
+      "error": "Please enter a valid city name",
+      "label": "City",
+      "placeholder": "Enter your city"
+    },
+    "country": {
+      "label": "Country"
+    },
+    "countyProvince": {
+      "caption": "Select your province or territory",
+      "error": "Please select a valid province",
+      "label": "Province",
+      "placeholder": "Select your province"
+    },
+    "email": {
+      "caption": "We'll use this to send order updates",
+      "error": "Please enter a valid email address",
+      "label": "Email Address",
+      "placeholder": "Enter your email address"
+    },
+    "firstName": {
+      "caption": "Your legal first name as it appears on your ID",
+      "error": "Please enter a valid first name",
+      "label": "First Name",
+      "placeholder": "Enter your first name"
+    },
+    "lastName": {
+      "caption": "Your legal last name as it appears on your ID",
+      "error": "Please enter a valid last name",
+      "label": "Last Name",
+      "placeholder": "Enter your last name"
+    },
+    "phone": {
+      "caption": "Your contact phone number (optional)",
+      "error": "Please enter a valid phone number",
+      "label": "Phone Number",
+      "placeholder": "Enter your phone number"
+    },
+    "zipCode": {
+      "caption": "Canadian postal code (e.g., A1A 1A1)",
+      "error": "Please enter a valid postal code",
+      "label": "Postal Code",
+      "placeholder": "Enter your postal code"
+    }
+  },
+
+  "editAddressTitle": "Edit Address",
+  "messages": {
+    "editErrorMessage": "An error occurred while updating your address. Please try again.",
+    "removeError": "Error removing address."
+  },
+  "successCallout": {
+    "goToAddresses": "Go to My Addresses",
+    "subTitle": "Your new address has been saved to your account.",
+    "title": "Address Added Successfully"
+  }
+}

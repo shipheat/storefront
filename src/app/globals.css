@@ -1,0 +1,23 @@
+/* @import "tailwindcss" prefix(ki); */
+
+/* Scan app source, never generated bundler caches or standalone output. */
+@import 'tailwindcss' source('..');
+@import 'tw-animate-css';
+
+/* Design-system tokens (packages/design). */
+@import '@paakd/design/styles/theme.css';
+@import '@paakd/design/styles/typography.css';
+@import '@paakd/design/styles/lightbox.css';
+@plugin '@tailwindcss/forms';
+@plugin '@tailwindcss/aspect-ratio';
+@source '../../../../packages/design/src';
+@source '../../../../packages/core/src';
+@custom-variant dark (&:is(.dark *));
+
+/* @layer components {
+} */
+
+@utility container {
+  margin-inline: auto;
+  padding-inline: 2rem;
+}

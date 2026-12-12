@@ -1,0 +1,20 @@
+{
+  "heading": "Gutscheinguthaben prüfen",
+  "hint": "Gib den Code von deinem Gutschein oder aus der E-Mail ein, mit der er kam.",
+  "form": {
+    "label": "Gutscheincode",
+    "placeholder": "Code eingeben",
+    "submit": "Guthaben prüfen",
+    "busy": "Guthaben wird geprüft…",
+    "notFound": "Wir konnten zu diesem Code keinen einlösbaren Gutschein finden"
+  },
+  "rateLimited": "Gerade zu viele Guthabenabfragen. Bitte versuche es in ein paar Minuten erneut.",
+  "failed": "Wir konnten diesen Gutschein gerade nicht prüfen. Bitte versuche es erneut.",
+  "card": {
+    "available": "Verfügbares Guthaben",
+    "validUntil": "Einlösbar bis {date}",
+    "spent": "Aufgebraucht",
+    "disabled": "Nicht einlösbar"
+  },
+  "humanCheck": "Schließe die Prüfung unten ab und versuche es erneut."
+}

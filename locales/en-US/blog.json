@@ -1,0 +1,20 @@
+{
+  "index": {
+    "featured": "Featured",
+    "latest": "Latest posts",
+    "all": "All",
+    "categories": "Categories",
+    "pagination": "Posts pagination",
+    "previous": "Previous page",
+    "next": "Next page",
+    "goToPage": "Go to page {page}",
+    "empty": "No posts here yet",
+    "emptyDescription": "Try another category — the rest of the blog is still there."
+  },
+  "post": {
+    "tools": "About this post",
+    "tableOfContents": "On this page",
+    "tags": "Tags",
+    "related": "Related reading"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "claim": {
+    "deadHeading": "Deze link is niet meer geldig",
+    "wonHeading": "Je hebt gewonnen",
+    "dead": "Deze link is al gebruikt, of het aanbod is voorbij.",
+    "done": "Het ligt in je winkelwagen. Reken af voordat de reservering verloopt.",
+    "held": "Je paar is voor je gereserveerd onder {{variant}}.",
+    "claimWithin": "Claimen binnen",
+    "expired": "De termijn om te claimen is voorbij.",
+    "cta": "In winkelwagen",
+    "failed": "Dat kon niet worden geclaimd. Probeer het opnieuw."
+  },
+  "unsubscribe": {
+    "heading": "Afmelden van de lijst",
+    "dead": "Deze link mist zijn token, dus we weten niet van welke lijst we je moeten afmelden.",
+    "done": "Je staat niet meer op de lijst. We mailen je hier niet meer over.",
+    "intro": "We sturen je geen e-mails meer over deze lancering.",
+    "cta": "Afmelden",
+    "failed": "We konden je niet van de lijst afmelden."
+  }
+}

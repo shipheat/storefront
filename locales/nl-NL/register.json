@@ -1,0 +1,156 @@
+{
+  "actionTitle": "Account aanmaken",
+  "actionSubTitle": "Voer een e-mailadres in om bij ons te komen.",
+  "serverErrorTitle": "Er is een fout opgetreden",
+  "formOne": {
+    "email": {
+      "label": "E-mail",
+      "placeholder": "Voer uw e-mailadres in"
+    },
+    "continue": "Doorgaan"
+  },
+  "formFooter": {
+    "or": "OF",
+    "googleLogin": "Inloggen met Google",
+    "facebookLogin": "Inloggen met Facebook"
+  },
+  "loginCallout": {
+    "alreadyHaveAccount": "Heb je al een account?",
+    "login": "Inloggen"
+  },
+  "formTwo": {
+    "subTitle": "We hebben een code naar uw e-mailadres gestuurd.",
+    "createAccount": "Account aanmaken",
+    "editEmail": "E-mailadres bewerken",
+    "resendCodeIn": "Code opnieuw verzenden in <timer>{{time}}</timer>",
+    "resendCodeBtn": "Opnieuw verzenden",
+    "otp": {
+      "label": "Voer de 6-cijferige code in"
+    },
+    "firstName": {
+      "label": "Voornaam",
+      "placeholder": "voer uw voornaam in"
+    },
+    "lastName": {
+      "label": "Achternaam",
+      "placeholder": "voer uw achternaam in"
+    },
+    "password": {
+      "label": "Wachtwoord",
+      "placeholder": "voer uw wachtwoord in",
+      "strong": "Sterk",
+      "medium": "Medium",
+      "weak": "Zwak",
+      "arialToggleLabel": "wachtwoord zichtbaarheid schakelen"
+    },
+    "terms": {
+      "ageConsent": {
+        "label": "Ik ben 16 jaar of ouder en ga akkoord met de <terms>Servicevoorwaarden</terms> en het <privacy>Privacybeleid</privacy>."
+      }
+    }
+  },
+  "passwordReset": {
+    "backToLogin": "Terug naar inloggen",
+    "retry": "Vraag een nieuwe resetlink aan",
+    "success": "Uw wachtwoord is opnieuw ingesteld. U kunt nu inloggen.",
+    "request": {
+      "heading": "Uw wachtwoord opnieuw instellen",
+      "hint": "We sturen u een link om een nieuw wachtwoord in te stellen.",
+      "email": "E-mail",
+      "submit": "Resetlink versturen",
+      "busy": "Versturen…",
+      "sent": "Als er een account bij dit adres hoort, is er een resetlink onderweg.",
+      "invalidEmail": "Voer een geldig e-mailadres in",
+      "rateLimited": "Te veel pogingen. Probeer het later opnieuw.",
+      "notConfigured": "Wachtwoordherstel is niet beschikbaar voor deze winkel.",
+      "error": "Wachtwoordherstel is momenteel niet beschikbaar. Probeer het later opnieuw.",
+      "humanCheck": "Rond de controle hieronder af en probeer het opnieuw."
+    },
+    "reset": {
+      "heading": "Een nieuw wachtwoord instellen",
+      "password": "Nieuw wachtwoord",
+      "confirm": "Nieuw wachtwoord opnieuw",
+      "submit": "Wachtwoord instellen",
+      "busy": "Opslaan…",
+      "shortPassword": "Gebruik 8 tot 128 tekens met hoofdletters en kleine letters, een cijfer en een symbool (@ $ ! % * ? & ^ # .). Geen spaties of andere tekens.",
+      "mismatch": "Beide wachtwoorden moeten overeenkomen",
+      "invalid": "Deze resetlink is ongeldig of verlopen.",
+      "weakPassword": "Gebruik 8 tot 128 tekens met hoofdletters en kleine letters, een cijfer en een symbool (@ $ ! % * ? & ^ # .). Geen spaties of andere tekens.",
+      "rateLimited": "Te veel pogingen. Probeer het later opnieuw.",
+      "error": "Wachtwoordherstel is momenteel niet beschikbaar. Probeer het later opnieuw."
+    }
+  },
+  "successFlow": {
+    "title": "Account aangemaakt",
+    "subTitle": "Uw account is aangemaakt. U kunt nu inloggen.",
+    "continue": "Doorgaan"
+  },
+  "login": {
+    "humanCheck": "Rond de controle hieronder af en log opnieuw in.",
+    "passkey": {
+      "title": "Gebruik een passkey",
+      "hint": "Log in met je vingerafdruk, gezicht of schermvergrendeling — geen wachtwoord nodig.",
+      "signIn": "Inloggen met een passkey"
+    },
+    "passkeyUnavailable": "Inloggen met een passkey kan nu niet. Gebruik je wachtwoord.",
+    "passkeyFailed": "Met die passkey kon je niet inloggen. Probeer het opnieuw of gebruik je wachtwoord.",
+    "social": {
+      "continueWith": "Doorgaan met {provider}",
+      "separator": "of",
+      "errors": {
+        "expired": "Het inloggen duurde te lang of is in een andere browser gestart. Probeer het opnieuw.",
+        "connect-first": "Dit e-mailadres hoort al bij een account. Log daarop in en koppel de aanbieder bij Accountbeveiliging.",
+        "unverified": "De aanbieder heeft dit e-mailadres niet bevestigd, dus we kunnen je er niet mee laten inloggen.",
+        "taken": "Dat account bij de aanbieder is hier al aan een ander account gekoppeld.",
+        "unavailable": "Op deze manier inloggen kan nu niet. Gebruik je wachtwoord."
+      }
+    },
+    "heading": "Inloggen",
+    "email": "E-mail",
+    "password": "Wachtwoord",
+    "submit": "Inloggen",
+    "busy": "Bezig met inloggen…",
+    "forgot": "Wachtwoord vergeten?",
+    "register": "Nieuw hier? Maak een account aan",
+    "invalidEmail": "Vul een geldig e-mailadres in",
+    "passwordRequired": "Vul je wachtwoord in",
+    "errorTitle": "Inloggen is niet gelukt",
+    "sheetDescription": "Log in om verder te gaan waar je was.",
+    "emailCode": {
+      "heading": "Inloggen met een e-mailcode",
+      "hint": "Log in met een eenmalige code die je per e-mail ontvangt.",
+      "code": "6-cijferige inlogcode",
+      "codeSubmit": "Inloggen met code",
+      "request": "Stuur me een inlogcode per e-mail",
+      "resend": "Stuur een nieuwe code",
+      "sent": "We hebben een code naar dit e-mailadres gestuurd. De code is 10 minuten geldig.",
+      "loading": "Even bezig…",
+      "errors": {
+        "credentials": "Dat e-mailadres en wachtwoord komen niet overeen. Probeer het opnieuw of ga verder als gast.",
+        "invalid-code": "Die code is onjuist of verlopen. Probeer het opnieuw of vraag een nieuwe code aan.",
+        "incomplete-code": "Vul alle zes cijfers van de code in en probeer het opnieuw.",
+        "cart": "We konden je winkelmandje niet koppelen. Probeer opnieuw in te loggen of ga verder als gast.",
+        "session": "Het inloggen is niet afgerond. Probeer het opnieuw.",
+        "human-check": "Rond de beveiligingscontrole af en probeer het opnieuw.",
+        "rate-limited": "Wacht even voordat je een nieuwe code aanvraagt.",
+        "unavailable": "Inloggen lukt even niet. Probeer het opnieuw."
+      }
+    }
+  },
+  "socialSignUp": {
+    "heading": "Account aanmaken",
+    "intro": "Je logt voor het eerst in met dit adres:",
+    "firstName": "Voornaam",
+    "lastName": "Achternaam",
+    "marketing": "Stuur me nieuws en aanbiedingen per e-mail. Ik kan me altijd afmelden.",
+    "submit": "Account aanmaken",
+    "acceptRequired": "Accepteer de verplichte voorwaarden hierboven om je account aan te maken.",
+    "nameLength": "Elke naam heeft 2 tot 20 tekens nodig.",
+    "backToLogin": "Terug naar inloggen",
+    "errors": {
+      "expired": "Deze aanmelding is verlopen. Log opnieuw in bij de aanbieder.",
+      "unavailable": "We konden je account nu niet aanmaken. Probeer het opnieuw."
+    },
+    "consentImplied": "Door een account aan te maken ga je akkoord met onze {documents}."
+  }
+}

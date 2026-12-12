@@ -1,0 +1,111 @@
+{
+  "totals": {
+    "heading": "Order summary",
+    "subtotal": "Subtotal",
+    "discount": "Discount",
+    "giftCard": "Gift card",
+    "storeCredit": "Store credit",
+    "shipping": "Shipping",
+    "shippingFree": "Free",
+    "shippingUnknown": "Calculated at checkout",
+    "tax": "Tax",
+    "taxIncluded": "Includes tax",
+    "total": "Total",
+    "dueNow": "Due now",
+    "dueLater": "Due at your appointment",
+    "shippingEstimated": "Shipping to {country}",
+    "estimated": "{price} (estimated)",
+    "estimatedTotal": "Estimated total",
+    "voucherCovers": "Covers {covered} of {total} items",
+    "voucherRemove": "Remove {code}",
+    "voucherRemoveShort": "Remove",
+    "voucherDelivery": "{amount} shipping"
+  },
+  "line": {
+    "quantity": "Qty {count}",
+    "remove": "Remove",
+    "saveForLater": "Save for later",
+    "giftTo": "For {name} ({email})",
+    "giftToEmail": "For {email}",
+    "bookingWith": "{date}, {time} · {professional}",
+    "booking": "{date}, {time}",
+    "removeServiceTitle": "Remove this appointment?",
+    "removeServiceDescription": "The time is being held for you. Remove it and the slot goes back on sale — it may not be there if you change your mind.",
+    "removeServiceConfirm": "Remove appointment",
+    "removeServiceCancel": "Keep appointment",
+    "claimHold": "Held for you",
+    "editGiftRecipient": "Change who it is for",
+    "addGiftRecipient": "Say who it is for",
+    "giftRecipientTitle": "Gift card recipient",
+    "giftSendOn": "Sent on {date}",
+    "editVariant": "Change option",
+    "editVariantName": "Change the option of {title}",
+    "gift": "Gift",
+    "giftMessage": "“{message}”",
+    "holdLapsed": "The time held for you ran out. The rest of your bag is kept.",
+    "rebook": "Pick another time",
+    "notForCheckout": "Not available for checkout",
+    "notForCheckoutSoldOut": "This has sold out. Remove it to check out the rest of your cart.",
+    "notForCheckoutShort": "Only {count} left. Change the quantity to {count} or remove it to check out.",
+    "onlyLeft": "Only {count} left"
+  },
+  "page": {
+    "heading": "Your cart ({count})",
+    "checkout": "Checkout",
+    "continueShopping": "Continue shopping",
+    "empty": "Your cart is empty",
+    "emptyHint": "Once you add something it will show up here.",
+    "upsell": "Goes well with",
+    "editVariantLoadFailed": "We couldn’t load the options for this item. Please try again.",
+    "editVariantSaveFailed": "We couldn’t change this item. Please try again.",
+    "checkoutBlocked": "Something in your cart can’t be checked out. Remove it or change its quantity to continue.",
+    "checkoutUnavailable": "Checkout is paused for now. Your items will stay in your cart.",
+    "checkoutLinkUnavailable": "We couldn’t start checkout. Your items are still in your cart. Please try again.",
+    "sessionExpired": "Your session timed out, so we checked your items and prices again.",
+    "stockChanged": "We checked your items again: something in your cart is no longer available."
+  },
+  "lineFailed": "That didn’t work. Please try again.",
+  "saved": {
+    "heading": "Saved for later ({count})",
+    "item": {
+      "moveToCart": "Move to cart",
+      "removeText": "Remove",
+      "remove": "Remove {product}",
+      "unavailable": "No longer available",
+      "unknownProduct": "this item"
+    }
+  },
+  "editVariant": {
+    "title": "Change option",
+    "loading": "Loading options…",
+    "onlyOne": "This product comes in one option.",
+    "update": "Update cart",
+    "cancel": "Cancel",
+    "close": "Close",
+    "colour": "Color"
+  },
+  "freeShipping": {
+    "remaining": "Add {amount} for free shipping",
+    "reached": "You’ve got free shipping",
+    "progress": "Progress to free shipping"
+  },
+  "estimator": {
+    "title": "Estimate shipping",
+    "country": "Country",
+    "postalCode": "ZIP code",
+    "optional": "(optional)",
+    "submit": "Estimate",
+    "loading": "Estimating…",
+    "error": "We couldn’t estimate shipping. Please try again.",
+    "invalidPostalCode": "Check the ZIP code",
+    "unserved": "We don’t ship to {country} yet",
+    "free": "Free"
+  },
+  "mini": {
+    "checkout": "Checkout",
+    "viewCart": "View cart",
+    "empty": "Your cart is empty",
+    "emptyHint": "Once you add something it will show up here.",
+    "popular": "Popular right now"
+  }
+}

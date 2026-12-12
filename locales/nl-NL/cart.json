@@ -1,0 +1,111 @@
+{
+  "totals": {
+    "heading": "Besteloverzicht",
+    "subtotal": "Subtotaal",
+    "discount": "Korting",
+    "giftCard": "Cadeaukaart",
+    "storeCredit": "Winkeltegoed",
+    "shipping": "Bezorging",
+    "shippingFree": "Gratis",
+    "shippingUnknown": "Wordt berekend bij het afrekenen",
+    "tax": "Btw",
+    "taxIncluded": "Inclusief btw",
+    "total": "Totaal",
+    "dueNow": "Nu te betalen",
+    "dueLater": "Te betalen bij je afspraak",
+    "shippingEstimated": "Bezorging naar {country}",
+    "estimated": "{price} (geschat)",
+    "estimatedTotal": "Geschat totaal",
+    "voucherCovers": "Geldt voor {covered} van {total} artikelen",
+    "voucherRemove": "{code} verwijderen",
+    "voucherRemoveShort": "Verwijderen",
+    "voucherDelivery": "{amount} bezorging"
+  },
+  "line": {
+    "quantity": "Aantal {count}",
+    "remove": "Verwijderen",
+    "saveForLater": "Bewaren voor later",
+    "giftTo": "Voor {name} ({email})",
+    "giftToEmail": "Voor {email}",
+    "bookingWith": "{date}, {time} · {professional}",
+    "booking": "{date}, {time}",
+    "removeServiceTitle": "Deze afspraak verwijderen?",
+    "removeServiceDescription": "Deze tijd is voor je gereserveerd. Verwijder je hem, dan komt hij weer vrij – misschien is hij er niet meer als je van gedachten verandert.",
+    "removeServiceConfirm": "Afspraak verwijderen",
+    "removeServiceCancel": "Afspraak houden",
+    "claimHold": "Voor je gereserveerd",
+    "editGiftRecipient": "Ontvanger wijzigen",
+    "addGiftRecipient": "Ontvanger opgeven",
+    "giftRecipientTitle": "Ontvanger van de cadeaukaart",
+    "giftSendOn": "Verstuurd op {date}",
+    "editVariant": "Optie wijzigen",
+    "editVariantName": "Optie van {title} wijzigen",
+    "gift": "Cadeau",
+    "giftMessage": "“{message}”",
+    "holdLapsed": "De voor je gereserveerde tijd is verlopen. De rest van je winkelwagen blijft bewaard.",
+    "rebook": "Kies een andere tijd",
+    "notForCheckout": "Niet beschikbaar om af te rekenen",
+    "notForCheckoutSoldOut": "Dit is uitverkocht. Haal het weg om de rest van je winkelwagen af te rekenen.",
+    "notForCheckoutShort": "Nog maar {count} over. Zet het aantal op {count} of haal het weg om af te rekenen.",
+    "onlyLeft": "Nog maar {count} over"
+  },
+  "page": {
+    "heading": "Je winkelwagen ({count})",
+    "checkout": "Afrekenen",
+    "continueShopping": "Verder winkelen",
+    "empty": "Je winkelwagen is leeg",
+    "emptyHint": "Zodra je iets toevoegt, verschijnt het hier.",
+    "upsell": "Past goed bij",
+    "editVariantLoadFailed": "We konden de opties voor dit artikel niet laden. Probeer het opnieuw.",
+    "editVariantSaveFailed": "We konden dit artikel niet wijzigen. Probeer het opnieuw.",
+    "checkoutBlocked": "Iets in je winkelwagen kan niet worden afgerekend. Haal het weg of pas het aantal aan om verder te gaan.",
+    "checkoutUnavailable": "Afrekenen is tijdelijk niet mogelijk. Je artikelen blijven in je winkelwagen.",
+    "checkoutLinkUnavailable": "Afrekenen lukte niet. Je artikelen staan nog in je winkelwagen. Probeer het opnieuw.",
+    "sessionExpired": "Je sessie is verlopen, dus we hebben je artikelen en prijzen opnieuw gecontroleerd.",
+    "stockChanged": "We hebben je artikelen opnieuw gecontroleerd: iets in je winkelwagen is niet meer beschikbaar."
+  },
+  "lineFailed": "Dat is niet gelukt. Probeer het opnieuw.",
+  "saved": {
+    "heading": "Bewaard voor later ({count})",
+    "item": {
+      "moveToCart": "Naar winkelwagen",
+      "removeText": "Verwijderen",
+      "remove": "{product} verwijderen",
+      "unavailable": "Niet meer beschikbaar",
+      "unknownProduct": "dit artikel"
+    }
+  },
+  "editVariant": {
+    "title": "Optie wijzigen",
+    "loading": "Opties worden geladen…",
+    "onlyOne": "Dit product is er in één uitvoering.",
+    "update": "Winkelwagen bijwerken",
+    "cancel": "Annuleren",
+    "close": "Sluiten",
+    "colour": "Kleur"
+  },
+  "freeShipping": {
+    "remaining": "Nog {amount} tot gratis bezorging",
+    "reached": "Je bezorging is gratis",
+    "progress": "Voortgang naar gratis bezorging"
+  },
+  "estimator": {
+    "title": "Bezorgkosten berekenen",
+    "country": "Land",
+    "postalCode": "Postcode",
+    "optional": "(optioneel)",
+    "submit": "Berekenen",
+    "loading": "Bezig met berekenen…",
+    "error": "We konden de bezorgkosten niet berekenen. Probeer het opnieuw.",
+    "invalidPostalCode": "Controleer de postcode",
+    "unserved": "We bezorgen nog niet in {country}",
+    "free": "Gratis"
+  },
+  "mini": {
+    "checkout": "Afrekenen",
+    "viewCart": "Winkelwagen bekijken",
+    "empty": "Je winkelwagen is leeg",
+    "emptyHint": "Zodra je iets toevoegt, verschijnt het hier.",
+    "popular": "Nu populair"
+  }
+}

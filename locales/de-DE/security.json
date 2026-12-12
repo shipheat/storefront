@@ -1,0 +1,176 @@
+{
+  "heading": "Sicherheit",
+  "password": {
+    "heading": "Passwort",
+    "current": "Aktuelles Passwort",
+    "new": "Neues Passwort",
+    "confirm": "Neues Passwort wiederholen",
+    "submit": "Passwort ändern",
+    "busy": "Wird geändert…",
+    "changed": "Dein Passwort wurde geändert",
+    "required": "Dieses Feld ist erforderlich",
+    "short": "Nutze mindestens 8 Zeichen mit Groß- und Kleinbuchstaben, einer Zahl und einem Symbol (@ $ ! % * ? & ^ # .). Keine Leerzeichen oder anderen Zeichen.",
+    "mismatch": "Beide Passwörter müssen übereinstimmen"
+  },
+  "sessions": {
+    "heading": "Wo du angemeldet bist",
+    "hint": "Überall abmelden beendet jede Sitzung, auch diese — nützlich, wenn du einen fremden Computer benutzt hast. Danach meldest du dich erneut an.",
+    "revoke": "Überall abmelden",
+    "revokeTitle": "Auf allen Geräten abmelden?",
+    "revokeDescription": "Du musst dich erneut anmelden, hier, auf deinem Handy, deinem Tablet und überall, wo du dieses Konto nutzt.",
+    "keep": "Angemeldet bleiben",
+    "list": {
+      "heading": "Deine Geräte",
+      "thisDevice": "Dieses Gerät",
+      "lastUsed": "Zuletzt verwendet",
+      "signedIn": "Angemeldet",
+      "revoke": "{device} abmelden",
+      "revokeTitle": "{device} abmelden?",
+      "revokeDescription": "Wer dieses Gerät nutzt, muss sich erneut anmelden. Wenn du es nicht kennst, ändere auch dein Passwort.",
+      "confirm": "Abmelden",
+      "onlyThis": "Du bist nirgendwo sonst angemeldet.",
+      "unavailable": "Deine Geräte können gerade nicht angezeigt werden."
+    }
+  },
+  "delete": {
+    "heading": "Dein Konto löschen",
+    "hint": "Deine Bestellungen, Adressen und gespeicherten Daten gehen damit verloren, und wir können sie nicht wiederherstellen.",
+    "open": "Mein Konto löschen",
+    "title": "Dein Konto löschen?",
+    "description": "Deine Bestellungen, Adressen und gespeicherten Daten gehen damit verloren, und wir können sie nicht wiederherstellen.",
+    "prompt": "Gib zur Bestätigung deine E-Mail-Adresse ein: {word}",
+    "confirm": "Mein Konto löschen",
+    "cancel": "Mein Konto behalten",
+    "busy": "Wird gelöscht…"
+  },
+  "notices": {
+    "signedOutEverywhere": "Du wurdest überall abgemeldet. Melde dich erneut an, um fortzufahren."
+  },
+  "errors": {
+    "signed-out": "Deine Sitzung ist abgelaufen. Melde dich erneut an.",
+    "invalid": "Einige Angaben wurden nicht akzeptiert. Prüfe sie und versuche es erneut.",
+    "wrong-password": "Dein aktuelles Passwort ist nicht richtig.",
+    "weak-password": "Verwende Groß- und Kleinbuchstaben, eine Ziffer und ein Sonderzeichen (@$!%*?&^#.).",
+    "email-change": "Deine E-Mail-Adresse kann hier nicht geändert werden.",
+    "mismatch": "Das ist nicht die E-Mail-Adresse dieses Kontos.",
+    "open-orders": "Dein Konto hat noch laufende Bestellungen. Versuche es erneut, sobald sie abgeschlossen sind.",
+    "open-cases": "Über eine Rücksendung, einen Umtausch oder eine Reklamation zu Bestellung {{orders}} ist noch nicht entschieden. Du kannst dein Konto löschen, sobald alles abgeschlossen ist.",
+    "unavailable": "Das hat gerade nicht geklappt. Versuche es später erneut.",
+    "same-email": "Das ist bereits deine E-Mail-Adresse.",
+    "invalid-link": "Dieser Link ist ungültig, abgelaufen oder wurde bereits verwendet."
+  },
+  "email": {
+    "heading": "E-Mail-Adresse",
+    "current": "Deine E-Mail-Adresse ist {email}.",
+    "newEmail": "Neue E-Mail-Adresse",
+    "password": "Aktuelles Passwort",
+    "code": "Code aus der E-Mail an deine aktuelle Adresse",
+    "requestCode": "Code an {email} senden",
+    "submit": "E-Mail-Adresse ändern",
+    "busy": "Wird gesendet…",
+    "hint": "Wir senden einen Link an die neue Adresse. Bis du ihn öffnest, ändert sich nichts, und wir informieren auch deine aktuelle Adresse.",
+    "pending": "Wir haben am {date} einen Link an {email} gesendet. Öffne ihn, um abzuschließen — bis dahin bleibt deine E-Mail-Adresse unverändert.",
+    "invalidEmail": "Gib eine E-Mail-Adresse wie name@beispiel.de ein",
+    "invalidCode": "Sende zuerst einen Code und gib dann alle 6 Ziffern ein."
+  },
+  "emailLink": {
+    "confirm": {
+      "heading": "Neue E-Mail-Adresse bestätigen",
+      "hint": "Drücke die Schaltfläche, um dies zu deiner Anmeldeadresse zu machen.",
+      "submit": "Neue Adresse bestätigen",
+      "done": "Deine E-Mail-Adresse wurde geändert. Melde dich ab jetzt mit der neuen Adresse an.",
+      "next": "Anmelden"
+    },
+    "cancel": {
+      "heading": "E-Mail-Änderung abbrechen",
+      "hint": "Jemand hat verlangt, die E-Mail-Adresse deines Kontos zu ändern. Wenn du es nicht warst, brich es hier ab und ändere dein Passwort.",
+      "submit": "Änderung abbrechen",
+      "done": "Die Änderung wurde abgebrochen. Deine E-Mail-Adresse ist unverändert.",
+      "next": "Zu meinem Konto"
+    }
+  },
+  "passkeys": {
+    "heading": "Passkeys",
+    "empty": "Du hast noch keine Passkeys.",
+    "add": "Passkey hinzufügen",
+    "added": "Hinzugefügt am {date}",
+    "lastUsed": "Zuletzt verwendet am {date}",
+    "neverUsed": "Nie verwendet",
+    "renameAction": "Umbenennen",
+    "rename": "{name} umbenennen",
+    "name": "Name des Passkeys",
+    "save": "Speichern",
+    "cancel": "Abbrechen",
+    "remove": "{name} entfernen",
+    "removeTitle": "{name} entfernen?",
+    "removeDescription": "Du kannst dich dann nicht mehr damit anmelden.",
+    "removeConfirm": "Entfernen",
+    "keep": "Behalten",
+    "unavailable": "Deine Passkeys können gerade nicht angezeigt werden.",
+    "errors": {
+      "signed-out": "Deine Sitzung ist abgelaufen. Melde dich erneut an.",
+      "expired": "Das hat zu lange gedauert. Versuche es erneut.",
+      "refused": "Dieser Passkey wurde nicht akzeptiert. Versuche es erneut.",
+      "last-method": "Dies ist deine einzige Anmeldemöglichkeit. Füge zuerst eine weitere hinzu oder lege ein Passwort fest.",
+      "unavailable": "Das hat gerade nicht funktioniert. Versuche es später erneut."
+    }
+  },
+  "supportView": {
+    "refused": "Dies ist eine Support-Ansicht. Wie sich die Kundin oder der Kunde anmeldet — Passwort, E-Mail-Adresse, Passkeys, Sitzungen — und das Löschen des Kontos bleiben deren Sache."
+  },
+  "signInMethods": {
+    "heading": "Verbundene Konten",
+    "unlinkAction": "Trennen",
+    "unlink": "{name} trennen",
+    "unlinkTitle": "{name} trennen?",
+    "unlinkDescription": "Du kannst dich dann nicht mehr damit anmelden. Du kannst es später erneut verbinden.",
+    "keep": "Behalten",
+    "link": "{name} verbinden",
+    "errors": {
+      "last-method": "Dies ist deine einzige Anmeldemöglichkeit. Lege zuerst ein Passwort oder einen Passkey an.",
+      "expired": "Das hat zu lange gedauert. Versuche es erneut.",
+      "signed-out": "Deine Sitzung ist abgelaufen. Melde dich erneut an.",
+      "connect-first": "Melde dich zuerst bei diesem Konto an und verbinde dann den Anbieter.",
+      "unverified": "Der Anbieter hat diese E-Mail-Adresse nicht bestätigt.",
+      "taken": "Dieses Anbieterkonto ist hier bereits mit einem anderen Konto verbunden.",
+      "unavailable": "Das hat gerade nicht funktioniert. Versuche es erneut."
+    }
+  },
+  "supportViews": {
+    "heading": "Wann Mitarbeitende dein Konto angesehen haben",
+    "empty": "Niemand aus dem Shop hat dein Konto angesehen.",
+    "unavailable": "Die Ansichten deines Kontos konnten nicht geladen werden.",
+    "viewed": "Vom Support des Shops angesehen",
+    "status": {
+      "pending": "Angefragt, noch nicht geöffnet",
+      "active": "Gerade geöffnet",
+      "ended": "Beendet",
+      "expired": "Abgelaufen"
+    }
+  },
+  "emailCode": {
+    "heading": "Mit einem E-Mail-Code anmelden",
+    "hint": "Melde dich mit einem einmaligen Code an, den du per E-Mail erhältst. Bestätige zuerst deine E-Mail-Adresse, um dies zu aktivieren.",
+    "enabled": "Die Anmeldung mit E-Mail-Code ist aktiviert.",
+    "disabled": "Die Anmeldung mit E-Mail-Code ist deaktiviert.",
+    "unavailable": "Wir konnten deine Einstellungen für E-Mail-Codes nicht laden.",
+    "request": "Code zum Aktivieren senden",
+    "sent": "Wir haben einen Code an die E-Mail-Adresse deines Kontos gesendet. Er ist 10 Minuten gültig.",
+    "code": "6-stelliger Code",
+    "verify": "Bestätigen und aktivieren",
+    "resend": "Neuen Code senden",
+    "cancel": "Abbrechen",
+    "disable": "Anmeldung mit E-Mail-Code deaktivieren",
+    "retry": "Erneut versuchen",
+    "loading": "Deine Einstellungen werden aktualisiert…",
+    "errors": {
+      "invalid-code": "Der Code ist falsch oder abgelaufen. Versuche es erneut oder fordere einen neuen Code an.",
+      "last-method": "Dies ist deine einzige Anmeldemethode. Füge zuerst eine weitere hinzu.",
+      "signed-out": "Deine Sitzung ist abgelaufen. Melde dich erneut an.",
+      "read-only": "Nur du kannst deine Anmeldemethoden ändern. Beende zuerst die Support-Ansicht.",
+      "rate-limited": "Du hast mehrere Codes angefordert. Warte bitte, bevor du es erneut versuchst.",
+      "human-check": "Schließe bitte die Sicherheitsprüfung ab und versuche es erneut.",
+      "unavailable": "Das hat gerade nicht geklappt. Versuche es erneut."
+    }
+  }
+}

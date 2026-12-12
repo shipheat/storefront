@@ -1,0 +1,573 @@
+{
+  "stripe": {
+    "processing": {
+      "title": "Your payment is being confirmed",
+      "body": "We are waiting for your bank to confirm this payment. Please check again in a moment before starting another payment.",
+      "checking": "We’re checking with your bank every few seconds. This can take up to a minute, so please don’t start another payment.",
+      "checkAgain": "Check payment"
+    }
+  },
+  "amazonPay": {
+    "problem": {
+      "title": "Amazon Pay did not complete",
+      "declined": "Amazon Pay declined this payment. You can choose another way to pay.",
+      "noAttempt": "We could not find your Amazon Pay checkout. It may have expired — start again from your cart.",
+      "changed": "Your order total changed while you were with Amazon Pay, so nothing was charged. Check your order and try again.",
+      "unfinished": "Your Amazon Pay payment was not finished. You can try again or choose another way to pay.",
+      "generic": "Your Amazon Pay payment could not be completed. Your cart is still here — you can try again or choose another way to pay.",
+      "toCheckout": "Back to checkout",
+      "toCart": "View your cart"
+    }
+  },
+  "klarna": {
+    "problem": {
+      "title": "Payment did not complete",
+      "generic": "We could not confirm your payment. Your cart is still here — check it and try again.",
+      "toCheckout": "Back to checkout"
+    }
+  },
+  "transfer": {
+    "heading": "How to pay",
+    "intro": "Transfer the amount below to our account. We start on your order as soon as it arrives.",
+    "amount": "Amount",
+    "dueBy": "Pay by",
+    "accountHolder": "Account holder",
+    "iban": "IBAN",
+    "bic": "BIC",
+    "bankName": "Bank",
+    "reference": "Reference",
+    "useReference": "Use the reference exactly as shown, so we can match your payment to your order.",
+    "payOnline": "Rather pay online? Pay now",
+    "paid": "This order is paid. Thank you!",
+    "atCheckout": "You will get our bank details and a payment reference as soon as you place the order. We hold your order until the payment date, and you can still pay online instead.",
+    "review": "Review order",
+    "copy": "Copy {label}",
+    "copied": "{label} copied"
+  },
+  "pay": {
+    "heading": "Pay for order {{number}}",
+    "orNow": "Or pay online now",
+    "payByCard": "Pay by card",
+    "payWith": "Pay with {{name}}",
+    "confirmCard": "Pay now",
+    "opening": "One moment…",
+    "declined": "Your payment was declined. You can try again or pay by bank transfer.",
+    "failed": "Your payment could not be started. Please try again.",
+    "paidNow": "This order has already been paid.",
+    "replacementRequired": "The payment for this order is no longer secured. Please choose a way to pay again. We will resume your order once payment is confirmed.",
+    "replacementDeclined": "Your payment was declined. Try again or choose another online way to pay.",
+    "replacementPayOnline": "Choose how to pay",
+    "replacementUnavailable": "You can't choose another payment method right now. Please check again shortly or contact the shop for help.",
+    "unavailable": "This page is not available right now. Please try again in a moment."
+  },
+  "exchangePay": {
+    "heading": "Pay for your exchange",
+    "due": "{{amount}} is left to pay before we send your replacement.",
+    "declined": "Your payment was declined. Please try again or choose another way to pay.",
+    "paid": "Thank you, your payment has arrived. We are getting your replacement ready.",
+    "noMethods": "We cannot take this payment online. We will email you how to pay.",
+    "notOwed": "There is nothing to pay on this exchange.",
+    "back": "Back to your exchange"
+  },
+  "card": {
+    "save": "Save this card for next time",
+    "saveDetail": "We keep the card's brand, last four digits and expiry date with our payment provider. We never see or keep the full card number, and you can remove the card from your account at any time."
+  },
+  "loadFailed": {
+    "form": "The payment form couldn’t load. Check your connection and try again.",
+    "express": "Express checkout couldn’t load. Check your connection and try again.",
+    "retry": "Try again"
+  },
+  "methods": {
+    "heading": "Payment methods",
+    "empty": "You have not saved a card yet. Tick “Save this card for next time” when you pay.",
+    "failed": "That did not work. Please try again."
+  },
+  "receipt": {
+    "download": "Download receipt",
+    "opening": "Opening…",
+    "failed": "Your receipt is not available right now. Please try again later.",
+    "open": "Download receipt",
+    "openCreditNote": "Download credit note"
+  },
+  "collect": {
+    "intro": "Pay at {{store}} when you collect. We hold one of your cards in case the order is not collected.",
+    "feeFixed": "If nobody collects the order, the store charges a no-show fee of {{amount}} to this card.",
+    "feePercentage": "If nobody collects the order, the store charges a no-show fee of {{percent}}% ({{amount}}) to this card.",
+    "noFee": "Nothing is charged to this card unless the store tells you first.",
+    "addCard": "Add a card",
+    "saveCard": "Save card",
+    "failed": "That card could not be saved. Please try again or choose another.",
+    "review": "Review order",
+    "confirmedHeading": "Pay when you collect",
+    "confirmedBody": "Nothing has been charged. You pay at the store when you collect your order. The card you chose is only charged the store's no-show fee if the order is not collected."
+  },
+  "checkout": {
+    "steps": {
+      "contact": "Contact",
+      "delivery": "Delivery",
+      "payment": "Payment",
+      "review": "Review"
+    },
+    "contact": {
+      "heading": "Contact",
+      "email": "Email",
+      "emailPlaceholder": "you@example.com",
+      "phone": "Phone",
+      "phoneHint": "Only used if there is a problem with your delivery.",
+      "optional": "(optional)",
+      "requiredEmail": "Enter your email address",
+      "invalidEmail": "Enter a valid email address",
+      "requiredPhone": "Enter your phone number",
+      "invalidPhone": "Enter a valid phone number",
+      "tooShortPhone": "Enter a complete phone number",
+      "tooLongPhone": "Use {max} characters or fewer",
+      "didYouMean": "Did you mean {email}?",
+      "submit": "Continue",
+      "haveAccount": "Already have an account?",
+      "login": "Log in"
+    },
+    "address": {
+      "fullName": "Full name",
+      "firstName": "First name",
+      "lastName": "Last name",
+      "company": "Company",
+      "address1": "Address line 1",
+      "address2": "Address line 2",
+      "city": "Town",
+      "province": "State",
+      "postalCode": "Postcode",
+      "phone": "Phone",
+      "phoneHint": "Only used if there is a problem with your delivery.",
+      "country": "Country",
+      "optional": "(optional)",
+      "addLine2": "+ Add flat or suite",
+      "addLine2OrCompany": "+ Add flat, suite or company",
+      "submit": "Continue",
+      "required": "Enter your {field}",
+      "requiredChoice": "Choose your {field}",
+      "postcodeFormat": "Enter a {field} in the format used in {country}",
+      "invalid": "Enter a valid {field}",
+      "tooLong": "Use {max} characters or fewer",
+      "selectPlaceholder": "Choose"
+    },
+    "shipping": {
+      "group": "Delivery method",
+      "free": "Free",
+      "empty": "No delivery methods are available for this address."
+    },
+    "delivery": {
+      "range": "{from} – {to}",
+      "within": "order within {hours} h {minutes} min",
+      "by": "order by {weekday} {time} {zone}"
+    },
+    "payment": {
+      "heading": "Payment",
+      "providers": "Payment method",
+      "billingSame": "Billing address is the same as delivery",
+      "billingHeading": "Billing address"
+    },
+    "methods": {
+      "onlineChoices": "Card and other ways to pay",
+      "online": "Online payment",
+      "card": "Card",
+      "ideal": "iDEAL",
+      "klarna": "Klarna",
+      "link": "Link",
+      "mbWay": "MB WAY",
+      "satispay": "Satispay",
+      "directShop": "Pay the shop directly",
+      "bankTransfer": "Bank transfer",
+      "payAtCollection": "Pay when you collect",
+      "paypal": "PayPal",
+      "amazonPay": "Amazon Pay"
+    },
+    "manual": {
+      "body": "The shop will arrange payment with you after you place the order."
+    },
+    "express": {
+      "region": "Express checkout",
+      "divider": "or pay with card"
+    },
+    "trustNote": {
+      "note": "Payments are handled by {provider}. We never see your card details."
+    },
+    "review": {
+      "heading": "Review your order",
+      "contact": "Contact",
+      "delivery": "Delivery",
+      "collection": "Collection",
+      "pickupPoint": "Pickup point",
+      "payment": "Payment",
+      "edit": "Edit",
+      "placeOrder": "Place order",
+      "placing": "Placing your order…",
+      "fix": "Fix this",
+      "acceptRequired": "Accept the terms above to place your order."
+    },
+    "consent": {
+      "required": "required",
+      "implied": "By placing your order you agree to our {documents}."
+    },
+    "summary": {
+      "show": "Show order summary ({total})",
+      "hide": "Hide order summary ({total})",
+      "shippingPending": "Calculated when you choose delivery"
+    },
+    "tax": {
+      "heading": "VAT and total",
+      "included": "Includes {amount} VAT",
+      "added": "VAT",
+      "noTax": "No VAT to pay",
+      "estimated": "An estimate until we have your address",
+      "pending": "Working out the VAT",
+      "pendingInput": "We’ll add the VAT once we have your address",
+      "pendingValue": "Calculating",
+      "unavailable": "We couldn’t work out the VAT just now. Try once more?",
+      "unsupported": "We can’t work out the VAT for this order online. Please get in touch and we’ll help you place it.",
+      "mixedBasket": "Your cart has a visit you’ll pay for later next to things you pay for now. Please book the visit on its own, then check out the rest.",
+      "retry": "Work out the VAT",
+      "total": "Total",
+      "totalPending": "Not known yet",
+      "giftCard": "Gift card",
+      "storeCredit": "Store credit",
+      "deposit": "Deposit already paid",
+      "amountDue": "To pay now",
+      "showDetails": "Show VAT details",
+      "hideDetails": "Hide VAT details",
+      "rate": "{label} {rate}%",
+      "rateOn": "on {amount}",
+      "treatmentZeroRated": "Zero-rated",
+      "treatmentExempt": "Exempt from VAT",
+      "treatmentOutsideScope": "No VAT applies",
+      "treatmentReverseCharge": "Reverse charge: you account for the VAT",
+      "treatmentNotCalculated": "Not calculated",
+      "kindShipping": "Delivery",
+      "kindWrap": "Gift wrap",
+      "kindFee": "Fee",
+      "kindVoucher": "Voucher",
+      "kindOther": "Other",
+      "announceTotal": "Your total is now {total}",
+      "announceDue": "You’ll pay {amount} now",
+      "announcePending": "Working out the VAT for your order",
+      "announceUnavailable": "We couldn’t work out the VAT",
+      "payPending": "You can pay once we’ve worked out the VAT.",
+      "payUnavailable": "We couldn’t work out the VAT, so paying has to wait. Try once more, or get in touch and we’ll help.",
+      "payUnsupported": "We can’t work out the VAT for this order online, so it can’t be paid here. Get in touch and we’ll help you place it.",
+      "payMixedBasket": "We can’t take this cart in one payment: it has a visit you’ll pay for later next to things you pay for now. Please book the visit on its own, then check out the rest — sorry for the extra step.",
+      "mixedBasketCart": "Back to your cart",
+      "visitPaidNow": "Your visit is paid for now, with the rest of your order, so there’s nothing left to pay on the day.",
+      "changed": "Your total is now {{total}}. Take a look, then confirm it to pay.",
+      "confirmChanged": "Confirm the new total",
+      "contact": "Get in touch"
+    },
+    "stepper": {
+      "nav": "Checkout steps",
+      "count": "Step {current} of {total}"
+    },
+    "errors": {
+      "empty_cart": "Your cart is empty.",
+      "email_required": "Add an email address so we can send your confirmation.",
+      "address_required": "Add a delivery address to continue.",
+      "shipping_required": "Choose a delivery method to continue.",
+      "currency_required": "We could not price this cart. Refresh and try again.",
+      "stock_unavailable": "Something in your cart is no longer in stock. Adjust the quantity to continue.",
+      "payment_required": "Complete the payment step to place your order.",
+      "payment_amount_mismatch": "Your total changed after payment was authorised. Confirm the new amount to continue.",
+      "payment_currency_mismatch": "Your payment is in a different currency to this cart. Start the payment again.",
+      "promotion_exhausted": "One of your promotions is no longer available. Remove it to continue.",
+      "legal_acceptance_required": "Accept the terms above to place your order.",
+      "no_payment_due": "There is nothing to pay for this order.",
+      "provider_not_offered": "That payment method is not available for this order. Choose another.",
+      "payment_below_minimum": "What’s left to pay is less than a card can take. Remove your gift card or credit and add it again, and we’ll keep a little of it back so the card payment is big enough.",
+      "gift_recipient_required": "Tell us who the gift card is for to continue.",
+      "booking_expired": "Your appointment was only held for a short while and the time has been released. Choose a new time.",
+      "shipping_option_not_offered": "That delivery method is not available for this order. Choose another.",
+      "express_in_progress": "This payment is already being processed. Give it a moment before trying again.",
+      "checkout_disabled": "Checkout is closed at the moment. Please try again later.",
+      "login_required": "Log in to place this order.",
+      "amount_update_unsupported": "Your delivery choice changed the total and this wallet cannot update it. Pay by card instead.",
+      "requires_action": "Your bank needs to confirm this payment. Follow the prompt to continue.",
+      "declined": "Your payment was declined. Try another card or payment method.",
+      "amount_mismatch": "The amount authorised no longer matches your total. Start the payment again.",
+      "unknown": "We could not complete your order. Please try again."
+    },
+    "notice": {
+      "tryAgain": "We couldn’t reach the shop. What you entered is still here — please try again.",
+      "placeUnreachable": "We couldn’t reach the shop. Nothing was placed — please try again.",
+      "reference": "Reference: {{reference}}",
+      "unreachable": "The checkout could not be reached. Try again.",
+      "chooseDeliveryAgain": "Choose a delivery option again",
+      "chooseStoreAgain": "Choose a store again",
+      "choosePointAgain": "Choose a pickup point again",
+      "countryNotServed": "We don’t deliver to {{country}} yet",
+      "phoneTooLong": "Enter a phone number of 32 characters or fewer",
+      "savedAddressGone": "That address isn’t in your address book any more. Choose another, or add a new one."
+    },
+    "provider": {
+      "body": "You’ll pay with {{provider}} once you place the order."
+    },
+    "reviewOrder": "Review order",
+    "card": {
+      "notConfirmed": "The payment was not confirmed",
+      "unavailable": "Card payments are not available right now. Choose another way to pay.",
+      "preparing": "Preparing the card form…",
+      "unprepared": "The card form could not be prepared. Please try again.",
+      "belowMinimum": "What’s left to pay is less than {{minimum}}, the smallest amount a card can pay. Remove your gift card or credit and add it again, and we’ll keep a little of it back so the card payment is big enough.",
+      "retry": "Try again"
+    },
+    "saved": {
+      "legend": "Pay with",
+      "newCard": "Use a new card",
+      "default": "Default",
+      "expired": "Expired",
+      "cardName": "{brand} ending {last4}, expires {expiry}",
+      "endingIn": "ending {last4}"
+    },
+    "signIn": {
+      "heading": "Sign in for a faster checkout",
+      "body": "Your saved addresses will be ready, and your cart stays just as it is. Or carry on as a guest below.",
+      "action": "Sign in"
+    },
+    "savedAddresses": {
+      "legend": "Deliver to",
+      "billingLegend": "Billing address",
+      "newAddress": "Use a new address",
+      "default": "Default",
+      "edit": "Edit",
+      "delete": "Delete",
+      "editName": "Edit {address}",
+      "deleteName": "Delete {address}",
+      "unavailable": "We don’t deliver to this country",
+      "deleteTitle": "Delete this address?",
+      "deleteDescription": "It’ll be removed from your address book. Orders you’ve already placed keep their address.",
+      "deleteConfirm": "Delete address",
+      "deleteCancel": "Keep address",
+      "save": "Save this address to my address book",
+      "editSave": "Save address",
+      "editCancel": "Cancel",
+      "notSaved": "We’ve used this address for your order, but we couldn’t save it to your address book just now.",
+      "editFailed": "We couldn’t save your changes just now. Try once more?",
+      "deleteFailed": "We couldn’t delete that address just now. Try once more?",
+      "reselected": "We’ll deliver to {{address}} instead.",
+      "notSavedBecause": "We’ve used this address for your order, but couldn’t save it to your address book. {{reason}}",
+      "refused": {
+        "phone": "Check the phone number: digits only, with + and the country code if you like.",
+        "country": "We can’t save an address in that country.",
+        "invalid": "Some of these details weren’t accepted. Check them and try once more.",
+        "notFound": "That address is no longer in your address book.",
+        "signedOut": "Sign in again to change your address book."
+      }
+    },
+    "compact": {
+      "editSection": "Edit {section}",
+      "chooseSection": "Choose {section}",
+      "deliveryOptions": "Available delivery options",
+      "paymentOptions": "Available payment options",
+      "deliveryPending": "We’ll show delivery options after your details.",
+      "paymentPending": "We’ll show payment options after delivery.",
+      "pending": "Just a moment…",
+      "noDelivery": "No delivery needed"
+    },
+    "paymentChanged": "Your order details changed. Please check your payment details and place your order again.",
+    "paymentUnavailable": "There are no payment options available for this order. Please contact the salon.",
+    "choiceSummary": {
+      "billing": "Billing address",
+      "fee": "Delivery fee",
+      "free": "Free",
+      "estimated": "Estimated delivery",
+      "openingHours": "Opening hours",
+      "distance": "{distance} away",
+      "locker": "Locker",
+      "parcelShop": "Parcel shop"
+    },
+    "memberSignIn": {
+      "heading": "Welcome back",
+      "hint": "Sign in to check out faster, or continue as a guest.",
+      "password": "Password",
+      "passwordSubmit": "Sign in",
+      "code": "6-digit sign-in code",
+      "codeSubmit": "Sign in with code",
+      "request": "Email me a sign-in code",
+      "resend": "Send another code",
+      "sent": "We sent a code to this email. It is valid for 10 minutes.",
+      "passkey": "Sign in with a passkey",
+      "loading": "Working…",
+      "errors": {
+        "credentials": "That email and password do not match. Try again, or continue as a guest.",
+        "invalid-code": "That code is incorrect or has expired. Ask for a new code or continue as a guest.",
+        "incomplete-code": "Enter all six digits of the code, then try again.",
+        "cart": "We could not reconnect your basket. Try signing in again, or continue as a guest.",
+        "session": "We could not finish signing you in. Please try again.",
+        "human-check": "Please complete the security check, or continue as a guest.",
+        "rate-limited": "Please wait before asking for another code. You can still continue as a guest.",
+        "unavailable": "Sign-in is not available just now. You can continue as a guest."
+      }
+    },
+    "noDeliveryCountry": {
+      "title": "We can’t deliver to your country yet",
+      "body": "We haven’t set up delivery to your country yet, so we can’t take this order just now. Your cart is saved. Get in touch with us and we’ll help.",
+      "backToCart": "Back to your cart"
+    },
+    "onePage": {
+      "addressRulesFailed": "We couldn’t check the address rules for this country.",
+      "retryRules": "Try again",
+      "loadFailed": {
+        "lines": "We couldn’t load your order.",
+        "delivery": "We couldn’t load your delivery options.",
+        "payment": "We couldn’t load the ways to pay.",
+        "summary": "We couldn’t load your total."
+      },
+      "heading": "Almost yours",
+      "back": "Back to your basket",
+      "secure": "Secure checkout",
+      "expressTitle": "Express checkout",
+      "expressDivider": "or fill in your details",
+      "deliveryAddress": "Delivery address",
+      "collecting": "You’re collecting this order, so we don’t need a delivery address.",
+      "lines": {
+        "title": "Your order",
+        "count": "{{count}} items",
+        "countOne": "{{count}} item",
+        "region": "Items in your order",
+        "scrollHint": "Scroll to see all {{count}} products",
+        "mobileShow": "{{count}} · {{total}} — Show order",
+        "mobileHide": "{{count}} · {{total}} — Hide order"
+      },
+      "codes": "Gift card or discount code",
+      "payment": {
+        "legend": "How would you like to pay?",
+        "none": "There’s no way to pay for this order right now. Please contact the shop.",
+        "tiles": {
+          "card": {
+            "label": "Card",
+            "detail": "Visa, Mastercard and more",
+            "panel": "Enter your card details below."
+          },
+          "ideal": {
+            "label": "iDEAL | Wero",
+            "detail": "Pay from your bank",
+            "panel": "You’ll go to your bank to approve the payment, then come straight back."
+          },
+          "klarna": {
+            "label": "Pay later",
+            "detail": "With Klarna",
+            "panel": "You pay later with Klarna. Enter your details below."
+          },
+          "paypal": {
+            "label": "PayPal",
+            "detail": "Pay with your PayPal account",
+            "panel": "You’ll log in to PayPal to pay, then come straight back."
+          },
+          "pay_in_store": {
+            "label": "Pay in the salon",
+            "detail": "When you collect",
+            "panel": "You pay at the salon when you collect your order."
+          },
+          "bank_transfer": {
+            "label": "Bank transfer",
+            "detail": "We’ll send the details",
+            "panel": "After you place your order, we’ll email you the bank details to pay to."
+          },
+          "manual": {
+            "label": "Pay the shop directly",
+            "detail": "The shop will contact you",
+            "panel": "The shop will get in touch about how to pay."
+          }
+        }
+      },
+      "summary": {
+        "title": "Summary",
+        "updating": "Updating your total…",
+        "total": "Your total is {{total}}",
+        "pay": "Pay {{total}}",
+        "payIdeal": "Pay {{total}} with iDEAL | Wero",
+        "payKlarna": "Continue with Klarna",
+        "payPaypal": "Continue to PayPal",
+        "taxChanged": "Your total changed to {{total}}.",
+        "taxOk": "OK",
+        "invalid": "Please check {{count}} details before you pay.",
+        "paypalNote": "Pay with the PayPal button in the payment section."
+      }
+    }
+  },
+  "confirmation": {
+    "heading": "Thank you — order {number} is confirmed",
+    "emailed": "We have emailed your confirmation to {email}.",
+    "delivery": "Delivery",
+    "items": "Your order",
+    "downloads": "Your downloads",
+    "bookings": "Your appointments",
+    "continueShopping": "Continue shopping",
+    "nextHeading": "You might also like",
+    "arriving": "Arriving {window} · {option}",
+    "arrivingWindow": "Arriving {window}",
+    "collection": "Collecting in store",
+    "pickupLine": {
+      "awaitingStock": "On its way to {store}",
+      "toPrepare": "Being prepared at {store}",
+      "ready": "Ready to collect at {store}",
+      "collected": "Collected",
+      "expired": "Not collected in time"
+    },
+    "pickup": {
+      "openUntil": "Open now, closes {time}",
+      "closed": "Closed now",
+      "hoursNotSet": "Opening hours not listed",
+      "instructions": "Collecting from this store",
+      "phone": "Phone",
+      "heading": "Your collection code",
+      "explain": "Show this code, or read it out, at the collection desk.",
+      "copy": "Copy code",
+      "copied": "Code copied",
+      "collectBy": "Collect by {date}",
+      "notReady": "We’ll send your collection code as soon as the order is ready."
+    },
+    "upsell": {
+      "heading": "Save your details for next time",
+      "pitch": "Track this order and check out faster: add a password to the account for {email}.",
+      "sendCode": "Send code",
+      "codeSent": "We sent a 6-digit code to {email}.",
+      "code": "Code",
+      "password": "Choose a password",
+      "submit": "Create account",
+      "resend": "Send a new code",
+      "badCode": "Enter the 6-digit code from the email",
+      "shortPassword": "Use 8 to 100 characters with upper and lower case letters, a number and a symbol (@ $ ! % * ? & ^ # .). No spaces or other characters.",
+      "doneHeading": "Account created",
+      "done": "Next time, sign in with {email}.",
+      "retry": "Try again",
+      "signIn": "Sign in",
+      "sendFailed": "The code could not be sent. Please try again.",
+      "upgradeFailed": "The account could not be created. Please try again."
+    }
+  },
+  "meta": {
+    "checkout": "Checkout",
+    "pay": "Pay for your order",
+    "confirmation": "Order confirmed"
+  },
+  "hostedCheckout": {
+    "starting": "Taking you to checkout…",
+    "expiredTitle": "This checkout link has expired",
+    "expiredBody": "To keep your order safe, a checkout link works once and for ten minutes. Go back to the shop and choose Checkout again — your basket is still there.",
+    "goBack": "Go back",
+    "unavailable": "We couldn't open checkout just now. Please try again in a moment.",
+    "tryAgain": "Try again"
+  },
+  "taxDocuments": {
+    "show": "VAT invoices and credit notes",
+    "opening": "Opening…",
+    "failed": "We couldn’t open those just now. Try once more?",
+    "none": "There’s no VAT invoice for this order.",
+    "invoice": "VAT invoice {number}",
+    "invoicePlain": "VAT invoice",
+    "creditNote": "Credit note {number}",
+    "creditNotePlain": "Credit note",
+    "noCopy": "issued. Ask the shop and they’ll send you a copy.",
+    "invoicePending": "Your VAT invoice is being prepared.",
+    "creditNotePending": "Your credit note is being prepared.",
+    "invoiceAttention": "Your VAT invoice is taking longer than usual. The shop is looking into it.",
+    "creditNoteAttention": "Your credit note is taking longer than usual. The shop is looking into it."
+  }
+}

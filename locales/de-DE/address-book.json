@@ -1,0 +1,52 @@
+{
+  "heading": "Deine Adressen",
+  "empty": "Noch keine gespeicherten Adressen",
+  "add": "Adresse hinzufügen",
+  "defaultShipping": "Standard-Lieferadresse",
+  "defaultBilling": "Standard-Rechnungsadresse",
+  "edit": "Bearbeiten",
+  "delete": "Löschen",
+  "makeDefault": "Als Standard festlegen",
+  "deleteTitle": "Diese Adresse löschen?",
+  "deleteDescription": "Sie wird aus deinem Adressbuch entfernt.",
+  "deleteConfirm": "Adresse löschen",
+  "deleteCancel": "Adresse behalten",
+  "dialog": {
+    "add": "Adresse hinzufügen",
+    "edit": "Diese Adresse bearbeiten",
+    "save": "Adresse speichern",
+    "fields": {
+      "fullName": "Vollständiger Name",
+      "firstName": "Vorname",
+      "lastName": "Nachname",
+      "company": "Firma",
+      "address1": "Adresszeile 1",
+      "address2": "Adresszeile 2",
+      "city": "Ort",
+      "province": "Bundesland",
+      "postalCode": "Postleitzahl",
+      "phone": "Telefon",
+      "phoneHint": "Wird nur verwendet, wenn es ein Problem mit deiner Lieferung gibt.",
+      "country": "Land",
+      "optional": "(optional)",
+      "addLine2": "+ Wohnung oder Etage hinzufügen",
+      "addLine2OrCompany": "+ Wohnung, Etage oder Firma hinzufügen",
+      "required": "Bitte {Field} eingeben",
+      "requiredChoice": "Bitte {Field} auswählen",
+      "postcodeFormat": "Bitte {Field} im Format für {country} eingeben",
+      "invalid": "{Field} ist ungültig",
+      "tooLong": "Höchstens {max} Zeichen",
+      "selectPlaceholder": "Auswählen"
+    }
+  },
+  "errors": {
+    "save": "Die Adresse konnte nicht gespeichert werden. Prüfe sie und versuche es erneut.",
+    "delete": "Die Adresse konnte nicht gelöscht werden. Versuche es später erneut.",
+    "default": "Die Standardadresse konnte nicht geändert werden. Versuche es später erneut.",
+    "phone": "Prüfe die Telefonnummer: nur Ziffern, gern mit + und Ländervorwahl.",
+    "country": "Eine Adresse in diesem Land können wir nicht speichern.",
+    "invalid": "Einige Angaben wurden nicht angenommen. Prüfe sie und versuche es noch einmal.",
+    "notFound": "Diese Adresse ist nicht mehr in deinem Adressbuch.",
+    "signedOut": "Melde dich erneut an, um dein Adressbuch zu ändern."
+  }
+}

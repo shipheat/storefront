@@ -1,0 +1,11 @@
+{
+  "title": "Wir konnten dich nicht anmelden",
+  "client": "Dieser Shop-Link ist noch nicht bereit. Bitte den Shop um einen neuen Link.",
+  "request": "Dieser Anmeldelink hat nicht funktioniert. Bitte den Shop um einen neuen Link.",
+  "expired": "Dieser Anmeldelink ist abgelaufen. Bitte den Shop um einen neuen Link.",
+  "signedOutTitle": "Du bist abgemeldet",
+  "signedOut": "Du bist abgemeldet. Du kannst jederzeit zum Shop zurückkehren.",
+  "signOutFailedTitle": "Wir konnten dich nicht abmelden",
+  "signOutFailed": "Wir konnten dich nicht vollständig abmelden. Bitte öffne den Abmeldelink noch einmal.",
+  "home": "Zur Startseite"
+}

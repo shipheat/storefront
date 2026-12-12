@@ -1,0 +1,45 @@
+{
+  "newsletter": {
+    "heading": "Newsletter",
+    "confirming": "Dein Abonnement wird bestätigt …",
+    "confirmed": "Du bist angemeldet. Vielen Dank, dass du deine E-Mail-Adresse bestätigt hast.",
+    "next": "Weiter einkaufen",
+    "invalid": "Dieser Bestätigungslink funktioniert nicht mehr. Möglicherweise wurde er bereits verwendet. Melde dich im Shop erneut an.",
+    "failed": "Dein Abonnement konnte gerade nicht bestätigt werden.",
+    "retry": "Erneut versuchen"
+  },
+  "unsubscribe": {
+    "heading": "Abmelden",
+    "hint": "Drücke die Schaltfläche, um unsere Marketing-E-Mails an diese Adresse zu beenden. E-Mails zu Bestellungen und deinem Konto erhältst du weiterhin.",
+    "submit": "Abmelden",
+    "done": "Du bist abgemeldet. Wir senden keine Marketing-E-Mails mehr an diese Adresse.",
+    "next": "Zurück zum Shop",
+    "invalid": "Dieser Abmeldelink funktioniert nicht. Du kannst Marketing-E-Mails in deinen Kontoeinstellungen ausschalten.",
+    "failed": "Du konntest gerade nicht abgemeldet werden. Bitte versuche es erneut."
+  },
+  "calendar": {
+    "notFound": "Dieser Kalenderlink funktioniert nicht. Öffne den Link erneut aus deiner Buchungsbestätigung.",
+    "failed": "Die Kalenderdatei konnte gerade nicht erstellt werden. Bitte versuche es später erneut."
+  },
+  "download": {
+    "heading": "Dein Download",
+    "hint": "Drücke auf Herunterladen, um deine Datei zu erhalten.",
+    "hintGuest": "Gib die E-Mail-Adresse deiner Bestellung ein, dann starten wir deinen Download.",
+    "email": "E-Mail-Adresse deiner Bestellung",
+    "emailRequired": "Gib die E-Mail-Adresse ein, mit der du bestellt hast.",
+    "emailInvalid": "Diese E-Mail-Adresse sieht nicht ganz richtig aus. Bitte prüfe sie auf Tippfehler.",
+    "submit": "Herunterladen",
+    "started": "Dein Download hat begonnen.",
+    "not_found": "Dieser Downloadlink funktioniert nicht. Ein Kauf, der angemeldet getätigt wurde, kann nur über dieses Konto heruntergeladen werden.",
+    "notMatched": "Zu diesem Link und dieser E-Mail-Adresse haben wir keinen Download gefunden. Bitte prüfe die Adresse auf Tippfehler und versuche es erneut.",
+    "notInAccount": "Diesen Download haben wir in deinem Konto nicht gefunden. Hast du ohne Anmeldung bestellt? Dann gib die E-Mail-Adresse ein, mit der du bestellt hast.",
+    "humanCheck": "Schließe die Prüfung unten ab und versuche es erneut.",
+    "signIn": "Mit deinem Konto bestellt? Anmelden und erneut versuchen",
+    "limit": "Diese Datei wurde so oft heruntergeladen, wie der Kauf erlaubt.",
+    "expired": "Dieser Downloadlink ist abgelaufen.",
+    "revoked": "Dieser Download ist nicht mehr verfügbar: Die Bestellung wurde storniert oder erstattet.",
+    "unusable": "Dieser Downloadlink kann nicht mehr verwendet werden.",
+    "not_offered": "Dieser Shop bietet keine Downloads an.",
+    "failed": "Dein Download konnte gerade nicht gestartet werden. Bitte versuche es erneut."
+  }
+}

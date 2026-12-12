@@ -1,0 +1,29 @@
+{
+  "heading": "Je gegevens",
+  "firstName": "Voornaam",
+  "lastName": "Achternaam",
+  "email": "E-mail",
+  "phone": "Telefoon",
+  "marketing": "Mail me over nieuwe producten",
+  "submit": "Wijzigingen opslaan",
+  "saving": "Bezig met opslaan…",
+  "saved": "Je gegevens zijn opgeslagen",
+  "required": "Dit veld is verplicht",
+  "invalidEmail": "Vul een geldig e-mailadres in",
+  "gender": "Geslacht",
+  "genderOptions": {
+    "male": "Man",
+    "female": "Vrouw",
+    "other": "Anders"
+  },
+  "errors": {
+    "signed-out": "Je sessie is verlopen. Log opnieuw in.",
+    "invalid": "Sommige gegevens zijn niet geaccepteerd. Controleer ze en probeer het opnieuw.",
+    "wrong-password": "Je huidige wachtwoord klopt niet.",
+    "weak-password": "Gebruik hoofdletters en kleine letters, een cijfer en een speciaal teken (@$!%*?&^#.).",
+    "email-change": "Je e-mailadres kan hier niet worden gewijzigd.",
+    "mismatch": "Dat is niet het e-mailadres van dit account.",
+    "open-orders": "Je account heeft nog lopende bestellingen. Probeer het opnieuw zodra ze zijn afgerond.",
+    "unavailable": "Dat lukte nu niet. Probeer het later opnieuw."
+  }
+}

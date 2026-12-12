@@ -1,0 +1,37 @@
+{
+  "form": {
+    "heading": "Account aanmaken",
+    "firstName": "Voornaam",
+    "lastName": "Achternaam",
+    "email": "E-mail",
+    "password": "Wachtwoord",
+    "submit": "Account aanmaken",
+    "busy": "Je code wordt verstuurd…",
+    "loginPrompt": "Heb je al een account? Log in",
+    "required": "Dit veld is verplicht",
+    "invalidEmail": "Vul een geldig e-mailadres in",
+    "shortPassword": "Gebruik minstens 8 tekens met hoofdletters en kleine letters, een cijfer en een symbool (@ $ ! % * ? & ^ # .). Geen spaties of andere tekens.",
+    "acceptRequired": "Accepteer de voorwaarden hierboven om je account aan te maken.",
+    "consentImplied": "Door een account aan te maken ga je akkoord met onze {documents}."
+  },
+  "marketing": "Stuur me nieuws en aanbiedingen per e-mail. Ik kan me altijd afmelden.",
+  "code": {
+    "heading": "Vul je code in",
+    "hint": "We hebben een code van 6 cijfers gestuurd naar {destination}.",
+    "code": "Code",
+    "resend": "Stuur een nieuwe code",
+    "back": "Mijn gegevens wijzigen"
+  },
+  "done": {
+    "heading": "Je account is klaar",
+    "body": "Log in met je e-mailadres en het wachtwoord dat je hebt gekozen.",
+    "login": "Inloggen"
+  },
+  "errors": {
+    "humanCheck": "Rond de controle hieronder af en probeer het opnieuw.",
+    "sendCode": "We konden geen code naar dat adres sturen. Controleer het en probeer het opnieuw.",
+    "code": "Die code klopt niet of is verlopen. Probeer het opnieuw of stuur een nieuwe.",
+    "register": "Je account kon niet worden aangemaakt. Controleer je gegevens: het wachtwoord heeft hoofdletters en kleine letters, een cijfer en een speciaal teken nodig.",
+    "unavailable": "Dat lukte nu niet. Probeer het later opnieuw."
+  }
+}

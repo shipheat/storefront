@@ -1,0 +1,29 @@
+{
+  "heading": "Your details",
+  "firstName": "First name",
+  "lastName": "Last name",
+  "email": "Email",
+  "phone": "Phone",
+  "marketing": "Email me about new products",
+  "submit": "Save changes",
+  "saving": "Saving…",
+  "saved": "Your details are saved",
+  "required": "This field is required",
+  "invalidEmail": "Enter a valid email address",
+  "gender": "Gender",
+  "genderOptions": {
+    "male": "Male",
+    "female": "Female",
+    "other": "Other"
+  },
+  "errors": {
+    "signed-out": "Your session has ended. Log in again.",
+    "invalid": "Some details were not accepted. Check them and try again.",
+    "wrong-password": "Your current password is not right.",
+    "weak-password": "Use upper and lower case letters, a digit and a special character (@$!%*?&^#.).",
+    "email-change": "Your email address cannot be changed here.",
+    "mismatch": "That is not the email address of this account.",
+    "open-orders": "Your account has orders still in progress. Try again once they are complete.",
+    "unavailable": "That did not work just now. Try again later."
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "actionTitle": "Konto erstellen",
+  "actionSubTitle": "Gib eine E-Mail-Adresse ein, um dich uns anzuschließen.",
+  "serverErrorTitle": "Ein Fehler ist aufgetreten",
+  "formOne": {
+    "email": {
+      "label": "Email",
+      "placeholder": "Gib deine E-Mail-Adresse ein"
+    },
+    "continue": "Fortsetzen"
+  },
+  "formFooter": {
+    "or": "ODER",
+    "googleLogin": "Mit Google anmelden",
+    "facebookLogin": "Mit Facebook anmelden"
+  },
+  "loginCallout": {
+    "alreadyHaveAccount": "Hast du bereits ein Konto?",
+    "login": "Einloggen"
+  },
+  "formTwo": {
+    "subTitle": "Wir haben einen Code an deine E-Mail-Adresse gesendet.",
+    "createAccount": "Konto erstellen",
+    "editEmail": "E-Mail-Adresse bearbeiten",
+    "resendCodeIn": "Code erneut senden in <timer>{{time}}</timer> Sek",
+    "resendCodeBtn": "Code erneut senden",
+    "otp": {
+      "label": "Gib den 6-stelligen Code ein"
+    },
+    "firstName": {
+      "label": "Vorname",
+      "placeholder": "Gib deinen Vornamen ein"
+    },
+    "lastName": {
+      "label": "Nachname",
+      "placeholder": "Gib deinen Nachnamen ein"
+    },
+    "password": {
+      "label": "Passwort",
+      "placeholder": "Gib dein Passwort ein",
+      "strong": "Stark",
+      "medium": "Mittel",
+      "weak": "Schwach",
+      "arialToggleLabel": "Passwortsichtbarkeit umschalten"
+    },
+    "terms": {
+      "ageConsent": {
+        "label": "Ich bin 16 Jahre alt oder älter und stimme den <terms>Nutzungsbedingungen</terms> und der <privacy>Datenschutzerklärung</privacy> zu."
+      }
+    }
+  },
+  "passwordReset": {
+    "backToLogin": "Zurück zur Anmeldung",
+    "retry": "Neuen Link zum Zurücksetzen anfordern",
+    "success": "Dein Passwort wurde zurückgesetzt. Du kannst dich jetzt anmelden.",
+    "request": {
+      "heading": "Passwort zurücksetzen",
+      "hint": "Wir senden dir einen Link, mit dem du ein neues Passwort festlegen kannst.",
+      "email": "E-Mail",
+      "submit": "Link zum Zurücksetzen senden",
+      "busy": "Wird gesendet…",
+      "sent": "Wenn für diese Adresse ein Konto besteht, ist ein Link zum Zurücksetzen unterwegs.",
+      "invalidEmail": "Gib eine gültige E-Mail-Adresse ein",
+      "rateLimited": "Zu viele Versuche. Versuche es später erneut.",
+      "notConfigured": "Die Passwortwiederherstellung ist für diesen Shop nicht verfügbar.",
+      "error": "Die Passwortwiederherstellung ist derzeit nicht verfügbar. Versuche es später erneut.",
+      "humanCheck": "Schließe die Prüfung unten ab und versuche es erneut."
+    },
+    "reset": {
+      "heading": "Neues Passwort festlegen",
+      "password": "Neues Passwort",
+      "confirm": "Neues Passwort wiederholen",
+      "submit": "Passwort festlegen",
+      "busy": "Wird gespeichert…",
+      "shortPassword": "Nutze 8 bis 128 Zeichen mit Groß- und Kleinbuchstaben, einer Zahl und einem Symbol (@ $ ! % * ? & ^ # .). Keine Leerzeichen oder anderen Zeichen.",
+      "mismatch": "Beide Passwörter müssen übereinstimmen",
+      "invalid": "Dieser Link zum Zurücksetzen ist ungültig oder abgelaufen.",
+      "weakPassword": "Nutze 8 bis 128 Zeichen mit Groß- und Kleinbuchstaben, einer Zahl und einem Symbol (@ $ ! % * ? & ^ # .). Keine Leerzeichen oder anderen Zeichen.",
+      "rateLimited": "Zu viele Versuche. Versuche es später erneut.",
+      "error": "Die Passwortwiederherstellung ist derzeit nicht verfügbar. Versuche es später erneut."
+    }
+  },
+  "successFlow": {
+    "title": "Konto erstellt",
+    "subTitle": "Du kannst dich jetzt anmelden und loslegen.",
+    "continue": "Fortsetzen"
+  },
+  "login": {
+    "humanCheck": "Schließe die Prüfung unten ab und melde dich erneut an.",
+    "passkey": {
+      "title": "Passkey verwenden",
+      "hint": "Melde dich mit Fingerabdruck, Gesicht oder Bildschirmsperre an — ohne Passwort.",
+      "signIn": "Mit Passkey anmelden"
+    },
+    "passkeyUnavailable": "Die Anmeldung mit Passkey ist gerade nicht verfügbar. Verwende dein Passwort.",
+    "passkeyFailed": "Mit diesem Passkey konntest du dich nicht anmelden. Versuche es erneut oder verwende dein Passwort.",
+    "social": {
+      "continueWith": "Weiter mit {provider}",
+      "separator": "oder",
+      "errors": {
+        "expired": "Die Anmeldung hat zu lange gedauert oder wurde in einem anderen Browser begonnen. Versuche es erneut.",
+        "connect-first": "Diese E-Mail-Adresse gehört bereits zu einem Konto. Melde dich dort an und verbinde den Anbieter unter Kontosicherheit.",
+        "unverified": "Der Anbieter hat diese E-Mail-Adresse nicht bestätigt, daher können wir dich damit nicht anmelden.",
+        "taken": "Dieses Anbieterkonto ist hier bereits mit einem anderen Konto verbunden.",
+        "unavailable": "Diese Anmeldung ist gerade nicht verfügbar. Verwende dein Passwort."
+      }
+    },
+    "heading": "Anmelden",
+    "email": "E-Mail",
+    "password": "Passwort",
+    "submit": "Anmelden",
+    "busy": "Anmeldung läuft …",
+    "forgot": "Passwort vergessen?",
+    "register": "Neu hier? Konto erstellen",
+    "invalidEmail": "Gib eine gültige E-Mail-Adresse ein",
+    "passwordRequired": "Gib dein Passwort ein",
+    "errorTitle": "Die Anmeldung hat nicht geklappt",
+    "sheetDescription": "Melde dich an, um dort weiterzumachen, wo du warst.",
+    "emailCode": {
+      "heading": "Mit einem E-Mail-Code anmelden",
+      "hint": "Melde dich mit einem einmaligen Code an, den du per E-Mail erhältst.",
+      "code": "6-stelliger Anmeldecode",
+      "codeSubmit": "Mit Code anmelden",
+      "request": "Anmeldecode per E-Mail senden",
+      "resend": "Neuen Code senden",
+      "sent": "Wir haben einen Code an diese E-Mail-Adresse gesendet. Er ist 10 Minuten gültig.",
+      "loading": "Einen Moment…",
+      "errors": {
+        "credentials": "E-Mail-Adresse und Passwort stimmen nicht überein. Versuche es erneut oder fahre als Gast fort.",
+        "invalid-code": "Der Code ist falsch oder abgelaufen. Versuche es erneut oder fordere einen neuen Code an.",
+        "incomplete-code": "Gib alle sechs Ziffern des Codes ein und versuche es erneut.",
+        "cart": "Wir konnten deinen Warenkorb nicht verknüpfen. Melde dich erneut an oder fahre als Gast fort.",
+        "session": "Die Anmeldung konnte nicht abgeschlossen werden. Bitte versuche es erneut.",
+        "human-check": "Schließe die Sicherheitsprüfung ab und versuche es erneut.",
+        "rate-limited": "Warte bitte, bevor du einen neuen Code anforderst.",
+        "unavailable": "Die Anmeldung ist gerade nicht verfügbar. Bitte versuche es erneut."
+      }
+    }
+  },
+  "socialSignUp": {
+    "heading": "Konto erstellen",
+    "intro": "Du meldest dich zum ersten Mal mit dieser Adresse an:",
+    "firstName": "Vorname",
+    "lastName": "Nachname",
+    "marketing": "Ich möchte Neuigkeiten und Angebote per E-Mail erhalten. Ich kann mich jederzeit abmelden.",
+    "submit": "Konto erstellen",
+    "acceptRequired": "Akzeptiere die erforderlichen Bedingungen oben, um dein Konto zu erstellen.",
+    "nameLength": "Jeder Name braucht 2 bis 20 Zeichen.",
+    "backToLogin": "Zurück zur Anmeldung",
+    "errors": {
+      "expired": "Diese Registrierung ist abgelaufen. Melde dich erneut beim Anbieter an.",
+      "unavailable": "Dein Konto konnte gerade nicht erstellt werden. Versuche es erneut."
+    },
+    "consentImplied": "Mit deinem Konto akzeptierst du unsere {documents}."
+  }
+}

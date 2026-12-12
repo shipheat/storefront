@@ -1,0 +1,249 @@
+{
+  "exchange": {
+    "heading": "Swap it for something else",
+    "chooseLine": "What are you exchanging?",
+    "chooseReplacement": "What would you like instead?",
+    "search": "Search replacements",
+    "reason": "Reason",
+    "reasonPlaceholder": "Choose a reason",
+    "reasons": {
+      "sizeTooLarge": "It's too big",
+      "sizeTooSmall": "It's too small",
+      "color": "Wrong colour",
+      "changedMind": "I changed my mind",
+      "other": "Something else"
+    },
+    "quote": {
+      "even": "Nothing more to pay",
+      "upcharge": "{amount} to pay",
+      "downsale": "{amount} comes back to you"
+    },
+    "refundMethodLater": "We'll confirm how the difference comes back to you when your exchange is approved.",
+    "submit": "Request exchange",
+    "busy": "Requesting…",
+    "noReason": "Choose why you want to exchange this.",
+    "noLines": "There is nothing on this order to exchange.",
+    "confirm": {
+      "heading": "Check the swap",
+      "submit": "Confirm exchange",
+      "busy": "Sending…",
+      "back": "Change my choice"
+    }
+  },
+  "claim": {
+    "heading": "Tell us what went wrong",
+    "type": "What happened to your order?",
+    "types": {
+      "notReceived": "It never arrived",
+      "notReceivedHint": "The order was sent but nothing was delivered.",
+      "defective": "It arrived damaged or faulty",
+      "defectiveHint": "Something was broken or did not work.",
+      "wrongItem": "The wrong thing arrived",
+      "wrongItemHint": "What came is not what was ordered."
+    },
+    "line": "Which item?",
+    "quantity": "How many?",
+    "note": "What happened?",
+    "evidence": "Add a photo or a PDF",
+    "evidenceHint": "A photo of the damage or the parcel helps us sort this faster.",
+    "evidencePreview": "What you are sending us",
+    "submit": "Send claim",
+    "busy": "Sending…",
+    "noNote": "Tell us what happened.",
+    "noLine": "Choose which item this is about.",
+    "uploadFailed": "That file could not be uploaded. Try another.",
+    "pdf": "PDF",
+    "erased": "Erased"
+  },
+  "case": {
+    "kind": {
+      "return": "Return",
+      "exchange": "Exchange",
+      "claim": "Claim",
+      "problem": "Problem"
+    },
+    "order": "Order {number}",
+    "outcome": "{amount} refunded {channel}",
+    "channel": {
+      "originalPayment": "to the way you paid",
+      "giftCard": "as a gift card",
+      "points": "as loyalty points"
+    },
+    "status": {
+      "requested": "Requested",
+      "received": "Received",
+      "grading": "Being checked",
+      "resolvedFull": "Refunded",
+      "resolvedPartial": "Partly refunded",
+      "rejected": "Rejected",
+      "cancelled": "Cancelled",
+      "pendingPayment": "Waiting for payment",
+      "approved": "Approved",
+      "fulfilling": "On its way",
+      "fulfilled": "Complete",
+      "underReview": "Being looked at",
+      "resolvedRefunded": "Refunded",
+      "resolvedReshipped": "Replacement sent",
+      "inTransit": "On its way back"
+    },
+    "timeline": {
+      "requested": "Exchange requested",
+      "raised": "Claim raised",
+      "returnRequested": "Return requested"
+    },
+    "upchargeDue": "{amount} left to pay before we send your replacement.",
+    "payNow": "Pay the difference",
+    "payUnavailable": "We will email you a secure link to pay this.",
+    "evidenceCount": "{count} file(s) attached",
+    "evidenceSent": "What you sent us",
+    "label": "Get your return label",
+    "cancelExchange": "Cancel this exchange",
+    "cancelling": "Cancelling…",
+    "cancelExchangeRefused": "This exchange can no longer be cancelled here: the difference has been paid, or the replacement is on its way. Contact us and we will sort it out.",
+    "cancelFailed": "This could not be cancelled just now. Please try again."
+  },
+  "return": {
+    "heading": "What are you sending back?",
+    "chooseItems": "Items",
+    "reason": "Reason",
+    "reasonPlaceholder": "Choose a reason",
+    "note": "Tell us more",
+    "method": "How would you like to return it?",
+    "store": "Store",
+    "storePlaceholder": "Choose a store",
+    "submit": "Request return",
+    "busy": "Requesting…",
+    "noItems": "Choose at least one item to return.",
+    "noReason": "Choose a reason for every item.",
+    "noNote": "Tell us a little more about why.",
+    "noStore": "Choose the store you are returning to.",
+    "refundPolicy": "Once we have received and checked your items, we refund them to the way you paid, unless we offer you another option then.",
+    "ineligibleTitle": "This order cannot be returned",
+    "claimInstead": "Report a problem with the delivery instead",
+    "methods": {
+      "dropOff": "Drop off with a carrier",
+      "dropOffHint": "We email you a label or a QR code.",
+      "homePickup": "Collected from home",
+      "homePickupHint": "A carrier comes to you.",
+      "inStore": "Return to a store",
+      "inStoreHint": "Bring it in and we will handle the rest."
+    },
+    "reasons": {
+      "changed_mind": "I changed my mind",
+      "too_small": "Too small",
+      "too_large": "Too large",
+      "not_as_described": "Not as described",
+      "arrived_late": "Arrived too late",
+      "other": "Something else"
+    },
+    "ineligible": {
+      "not_paid": "This order has not been paid for yet.",
+      "not_fulfilled": "Nothing from this order has been sent yet.",
+      "cancelled": "This order was cancelled.",
+      "outside_window": "The return period for this order has ended.",
+      "already_open": "Everything on this order is already in a return or an exchange."
+    },
+    "detail": {
+      "items": "What is going back",
+      "refundedTo": "Refunded {channel}",
+      "refundPendingTitle": "Refund pending",
+      "refundPendingBody": "The shop must release your refund before it can be sent.",
+      "channel": {
+        "original_payment": "to the way you paid",
+        "gift_card_voucher": "as a gift card",
+        "points": "as loyalty points"
+      },
+      "next": {
+        "drop_off": {
+          "title": "Next: drop it off",
+          "body": "Pack the items. We email you a label or a QR code; take the parcel to the carrier with it. The code appears here too once it is ready."
+        },
+        "home_pickup": {
+          "title": "Next: we arrange a collection",
+          "body": "Pack the items. We email you when the carrier will come; their details appear here too."
+        },
+        "return_in_store": {
+          "title": "Next: bring it to the store",
+          "body": "Bring the items to {store} and show this return at the till."
+        }
+      },
+      "cancel": "Cancel this return",
+      "cancelling": "Cancelling…",
+      "cancelFailed": "This return could not be cancelled. It may already be on its way."
+    }
+  },
+  "problem": {
+    "heading": "What happened?",
+    "intro": "Tell us and we take you to the right place.",
+    "alternative": "Or send it back instead",
+    "options": {
+      "changed_mind": {
+        "title": "I changed my mind",
+        "hint": "Send it back for a refund."
+      },
+      "wrong_size": {
+        "title": "It does not fit",
+        "hint": "Swap it for another size or colour."
+      },
+      "not_arrived": {
+        "title": "It never arrived",
+        "hint": "Tell us and we look into it."
+      },
+      "damaged": {
+        "title": "It arrived damaged or faulty",
+        "hint": "Send us a photo and we put it right."
+      },
+      "wrong_item": {
+        "title": "I got the wrong item",
+        "hint": "We send the right one or refund you."
+      }
+    },
+    "unavailable": "Not possible for this order:",
+    "breadcrumb": "Breadcrumb",
+    "crumbOrder": "Your order"
+  },
+  "cases": {
+    "heading": "Returns & problems",
+    "empty": "You have no returns, exchanges or claims.",
+    "failed": "Your returns and problems could not be loaded. Please try again.",
+    "status": {
+      "open": "Open",
+      "action_needed": "Action needed",
+      "in_progress": "In progress",
+      "resolved": "Resolved",
+      "rejected": "Rejected",
+      "cancelled": "Cancelled",
+      "unknown": "Unknown"
+    },
+    "emptyHint": "When you send something back or report a problem, it shows here.",
+    "updated": "updated {date}",
+    "pagination": "Return and problem pages",
+    "previous": "Previous",
+    "next": "Next",
+    "goToPage": "Page {{page}}"
+  },
+  "guest": {
+    "returnDone": "Your return is requested",
+    "claimDone": "Your claim is sent",
+    "reference": "Reference: {id}. We have emailed you the details.",
+    "humanCheckRefused": "Please confirm you are a person, then send this again.",
+    "findAgain": "To check on it later, look up this order again with your order number and email.",
+    "reading": "Looking it up…",
+    "missing": "We could not find that return or claim on this order.",
+    "failed": "We could not load it right now. Please try again."
+  },
+  "tax": {
+    "returnHeading": "VAT on this return",
+    "exchangeHeading": "VAT on this exchange",
+    "sentBack": "What you send back",
+    "replacement": "Your replacement",
+    "credit": "VAT credited back",
+    "creditNote": "At the rates you paid when you ordered.",
+    "creditTotal": "Credited, including VAT",
+    "delivery": "Delivery refunded",
+    "deliveryNone": "Not refunded",
+    "creditNotePending": "Your credit note is being prepared.",
+    "creditNoteIssued": "Your credit note has been issued.",
+    "creditNoteAttention": "Your credit note is taking longer than usual. The shop is looking into it."
+  }
+}

@@ -1,0 +1,722 @@
+{
+  "en-GB": "Engels (en-GB)",
+  "nl-NL": "Nederlands (nl-NL)",
+  "en-US": "Engels (en-US)",
+  "de-DE": "Duits (en-DE)",
+  "headerLoginIcon": "Aanmelden",
+  "headerAccountIcon": "Mijn account",
+  "headerWhishlistIcon": "Verlanglijst",
+  "headerCartIcon": "Winkelwagen",
+  "loading": "Laden...",
+  "productCard": {
+    "productReviews": "(<link>{{count}} beoordeling</link>)",
+    "addToCart": "In winkelwagen",
+    "peopleHaveThisInTheirCart_one": "{{count}} persoon heeft dit in zijn winkelwagen",
+    "peopleHaveThisInTheirCart_other": "{{count}} mensen hebben dit in hun winkelwagen"
+  },
+  "footer": {
+    "copyRight": "© {{storeName}} {{copyRightDate}}. Alle rechten voorbehouden.",
+    "serviceProvided": "Diensten geleverd",
+    "customerServiceContact": "Klantenservice contact",
+    "shopByCategories": "Winkel per categorie",
+    "connectWithUs": "Verbind met ons",
+    "paymentTypes": "Betaalmethoden",
+    "navLinks": "Navigatielinks",
+    "newsletterTitle": "Blijf op de hoogte",
+    "newsletterText": "Nieuws, aanbiedingen en verhalen, rechtstreeks in je inbox.",
+    "cookieSettings": "Cookie-instellingen"
+  },
+  "recommended": {
+    "needsOwnPage": "Voeg {title} toe vanaf de eigen pagina — er is eerst een tijd of ontvanger nodig.",
+    "forYou": "Voor jou uitgekozen",
+    "popular": "Populair"
+  },
+  "digital": {
+    "note": {
+      "title": "Geleverd als download",
+      "body": "Je bestand staat klaar om te downloaden zodra je betaling rond is. We mailen je de link."
+    },
+    "confirmation": {
+      "emailedWithLink": "We hebben je bevestiging en je downloadlink naar {email} gemaild.",
+      "emailedLinkFollows": "We hebben je bevestiging naar {email} gemaild. Je downloadlink volgt per e-mail zodra je betaling is bevestigd.",
+      "downloads": "Je downloads"
+    }
+  },
+  "reviews": {
+    "voteFailed": "We konden je stem nu niet tellen. Probeer het opnieuw.",
+    "posted": "Bedankt — je review is geplaatst.",
+    "postedPending": "Bedankt — je review wacht op moderatie en verschijnt zodra de winkel hem goedkeurt.",
+    "updated": "Je review is bijgewerkt.",
+    "updatedPending": "Je wijzigingen zijn opgeslagen en wachten op moderatie.",
+    "deleted": "Je review is verwijderd.",
+    "confirmDelete": "Je review verwijderen? Dit kan niet ongedaan worden gemaakt.",
+    "errors": {
+      "already_reviewed": "Je hebt dit product al beoordeeld.",
+      "purchase_required": "Deze winkel neemt alleen reviews aan van klanten die het product hebben gekocht.",
+      "not_found": "Die review bestaat niet meer.",
+      "invalid": "Controleer je beoordeling en schrijf minstens één zin.",
+      "failed": "We konden je review nu niet opslaan. Probeer het opnieuw."
+    },
+    "photoErrors": {
+      "empty": "Kies eerst een foto.",
+      "too_many": "Een review kan maximaal 5 foto's hebben.",
+      "wrong_type": "Foto's moeten JPEG-, PNG-, WebP- of GIF-afbeeldingen zijn.",
+      "too_large": "Elke foto mag maximaal 10 MB zijn.",
+      "failed": "Je foto's konden niet worden geüpload. Probeer het opnieuw of plaats de review zonder foto's."
+    },
+    "account": {
+      "heading": "Je reviews",
+      "count": "{{count}} reviews",
+      "empty": "Je hebt nog niets beoordeeld.",
+      "failed": "We konden je reviews nu niet laden. Probeer het opnieuw.",
+      "viewProduct": "Bekijk op de productpagina",
+      "pending": "Wacht op moderatie",
+      "approved": "Gepubliceerd",
+      "rejected": "Niet gepubliceerd",
+      "pagination": "Reviewpagina's",
+      "previous": "Vorige",
+      "next": "Volgende",
+      "goToPage": "Pagina {{page}}"
+    }
+  },
+  "humanCheck": {
+    "legend": "Bevestig dat je een mens bent",
+    "hint": "Een korte controle houdt bots buiten. Meestal gaat die vanzelf.",
+    "verifying": "Controleren…",
+    "passed": "Bedankt, je bent geverifieerd.",
+    "failed": "We konden niet bevestigen dat je een mens bent.",
+    "retry": "Opnieuw proberen"
+  },
+  "supportView": {
+    "claim": {
+      "heading": "Supportweergave openen",
+      "hint": "Je ziet de winkel vijftien minuten zoals deze klant hem ziet. Alles wat geld verplaatst of het account wijzigt, blijft aan de klant.",
+      "submit": "Supportweergave openen",
+      "invalid-link": "Die link is al gebruikt of verlopen. Start een nieuwe supportweergave vanuit de beheeromgeving.",
+      "unavailable": "De supportweergave kon nu niet worden geopend. Probeer het opnieuw."
+    },
+    "banner": {
+      "region": "Supportweergave",
+      "staff": "Ons supportteam",
+      "viewing": "{staff} bekijkt het account van {customer}.",
+      "remaining": "nog {time}",
+      "expired": "De tijd is om — deze weergave is beëindigd.",
+      "end": "Supportweergave beëindigen"
+    }
+  },
+  "compare": {
+    "checkbox": "Vergelijk",
+    "bar": {
+      "compare": "Vergelijk ({count})",
+      "clear": "Wissen",
+      "remove": "{title} verwijderen",
+      "emptySlot": "Lege vergelijkingsplek",
+      "full": "Je kunt maximaal {max} producten vergelijken. Verwijder er een om een ander toe te voegen."
+    },
+    "page": {
+      "heading": "Producten vergelijken",
+      "specification": "Specificatie",
+      "empty": "Nog niets om te vergelijken. Vink “Vergelijk” aan bij maximaal vier producten.",
+      "browse": "Producten bekijken",
+      "one": "Voeg nog een product toe om mee te vergelijken.",
+      "add": "In winkelwagen",
+      "adding": "Toevoegen…",
+      "choose": "Kies opties",
+      "remove": "Verwijderen",
+      "added": "{title} is aan je winkelwagen toegevoegd.",
+      "failed": "Dat is niet gelukt. Probeer het opnieuw."
+    }
+  },
+  "productDepth": {
+    "family": "Meer uit de {name}-familie",
+    "stories": "Verhalen",
+    "readMore": "Lees meer",
+    "tags": "Tags"
+  },
+  "productQuestions": {
+    "heading": "Vragen en antwoorden",
+    "ask": "Stel een vraag",
+    "empty": "Er is nog niets gevraagd over dit product.",
+    "loadMore": "Meer vragen tonen",
+    "official": "Officieel antwoord",
+    "verifiedBuyer": "Geverifieerde koper",
+    "pending": "Wacht op publicatie — we controleren elke vraag eerst.",
+    "unanswered": "Nog geen antwoord.",
+    "askedBy": "{name} vroeg op {date}",
+    "askedOn": "Gevraagd op {date}",
+    "answered": "Beantwoord op {date}",
+    "countOne": "{count} vraag",
+    "countOther": "{count} vragen",
+    "asked": "Bedankt — je vraag verschijnt zodra we die hebben gecontroleerd.",
+    "askFailed": "We konden je vraag niet versturen. Probeer het opnieuw.",
+    "rateLimited": "Er zijn net te veel vragen gesteld. Probeer het later opnieuw.",
+    "humanCheck": "Bevestig dat je een mens bent en verstuur je vraag opnieuw.",
+    "invalid": "Controleer je vraag en je e-mailadres en probeer het opnieuw.",
+    "voteFailed": "We konden je stem niet vastleggen. Probeer het opnieuw.",
+    "loadFailed": "We konden geen vragen meer laden. Probeer het opnieuw.",
+    "form": {
+      "body": "Je vraag",
+      "bodyPlaceholder": "Wat wil je weten over dit product?",
+      "bodyRequired": "Schrijf je vraag (minstens 10 tekens)",
+      "email": "E-mailadres",
+      "emailPlaceholder": "jij@voorbeeld.nl",
+      "emailRequired": "We hebben een adres nodig om het antwoord naartoe te sturen",
+      "emailInvalid": "Controleer het e-mailadres",
+      "notice": "Vragen en antwoorden worden op deze pagina gepubliceerd. We controleren elke vraag voordat die verschijnt.",
+      "submit": "Vraag versturen",
+      "cancel": "Annuleren",
+      "remaining": "Nog {count} tekens"
+    }
+  },
+  "guidedFinder": {
+    "step": "Vraag {step} van {total}",
+    "back": "Terug",
+    "next": "Volgende",
+    "finish": "Bekijk {count} producten",
+    "skip": "Vraag overslaan",
+    "optionCount": "{count} passend",
+    "matchCount": "Tot nu toe passen {count} producten",
+    "results": "Jouw resultaten",
+    "restart": "Opnieuw beginnen",
+    "failed": "De volgende vraag kon niet worden geladen.",
+    "retry": "Opnieuw proberen"
+  },
+  "productPage": {
+    "rafflesUnavailable": "Inschrijven voor de loting kan op dit moment niet.",
+    "preordersUnavailable": "Vooruitbestellen kan op dit moment niet.",
+    "overview": "Overzicht",
+    "specs": "Specificaties",
+    "components": "Onderdelen",
+    "geometry": "Geometrie",
+    "accessories": "Maak je set compleet",
+    "delivery": "Bezorging en retourneren",
+    "faq": "Veelgestelde vragen",
+    "similar": "Misschien ook iets voor jou",
+    "recentlyViewed": "Onlangs bekeken",
+    "anchors": {
+      "overview": "Overzicht",
+      "specs": "Specificaties",
+      "reviews": "Reviews",
+      "accessories": "Past goed bij",
+      "delivery": "Bezorging"
+    },
+    "scene": {
+      "added": "Toegevoegd aan je winkelwagen",
+      "failed": "We konden dit niet aan je winkelwagen toevoegen",
+      "cartHeading": "Je winkelwagen ({count})",
+      "entered": "Je doet mee aan de loting",
+      "notified": "We mailen je zodra het weer op voorraad is"
+    },
+    "reviewSort": {
+      "recent": "Nieuwste",
+      "helpful": "Meest behulpzaam",
+      "rating_desc": "Hoogste beoordeling",
+      "rating_asc": "Laagste beoordeling"
+    },
+    "sizeAdvice": {
+      "yourSize": "Jouw maat: {label}",
+      "trySize": "Probeer {label}",
+      "select": "Kies maat {label}",
+      "basedOn": "Op basis van {count} eerdere bestellingen ({level})",
+      "runsSmall": "Valt klein uit",
+      "runsLarge": "Valt groot uit",
+      "trueToSize": "Valt normaal uit",
+      "sample": "uit {count} bestellingen"
+    },
+    "sizeGuide": {
+      "title": "Hulp bij maten",
+      "description": "De maten waarin {title} verkrijgbaar is, en hoe het valt.",
+      "sizes": "Maten",
+      "fit": "Pasvorm"
+    },
+    "buyBox": {
+      "colour": "Kleur",
+      "reviews": {
+        "one": "{count} review",
+        "other": "{count} reviews"
+      },
+      "addToCart": "In winkelwagen",
+      "selectSize": "Kies een maat",
+      "comingSoon": "Binnenkort verkrijgbaar",
+      "soldOut": "Uitverkocht",
+      "notify": "Houd me op de hoogte",
+      "notifyEmail": "E-mail",
+      "notifyPlaceholder": "jij@voorbeeld.nl",
+      "notifySubmit": "Laat het me weten als het terug is",
+      "notifyInvalid": "Vul een geldig e-mailadres in",
+      "compare": "Vergelijken",
+      "configure": "Samenstellen",
+      "hypeCap": {
+        "one": "Max. {count} per klant",
+        "other": "Max. {count} per klant"
+      },
+      "hypeHold": "Voor je gereserveerd",
+      "price": {
+        "from": "Vanaf",
+        "youSave": "Je bespaart",
+        "inclTax": "Incl. btw",
+        "exclTax": "Excl. btw",
+        "unavailable": "Prijs niet beschikbaar"
+      },
+      "availability": {
+        "in_stock": "Op voorraad",
+        "low_stock": "Beperkte voorraad",
+        "low_stock_count": "Nog maar {count} over",
+        "coming_soon": "Binnenkort verkrijgbaar",
+        "sold_out": "Uitverkocht",
+        "preorder": "Pre-order",
+        "notify": "Houd me op de hoogte"
+      },
+      "sizeSelector": {
+        "legend": "Maat",
+        "help": "Welke maat heb ik?"
+      },
+      "quantity": {
+        "quantity": "Aantal",
+        "decrease": "Aantal verlagen",
+        "increase": "Aantal verhogen"
+      },
+      "rating": {
+        "outOf": "{value} van de {max}"
+      },
+      "delivery": {
+        "shipping": "Bezorging",
+        "returns": "Retourneren",
+        "warranty": "Garantie",
+        "financing": "Financiering",
+        "returnsLink": "Lees het retourbeleid"
+      },
+      "preorder": {
+        "chargedNow": "Nu betalen, verzending rond {date}",
+        "undatedNow": "Nu betalen, verzending zodra er voorraad is"
+      },
+      "earn": {
+        "earn": {
+          "one": "Verdien {count} punt",
+          "other": "Verdien {count} punten"
+        }
+      },
+      "notifyMe": {
+        "launchTitle": "Ontvang een lanceringsmelding",
+        "restockTitle": "Laat me weten wanneer het terug is",
+        "email": "E-mail",
+        "placeholder": "jij@voorbeeld.nl",
+        "submit": "Houd me op de hoogte",
+        "consent": "Ja, stuur me hierover een melding. Ik kan me altijd weer afmelden.",
+        "invalid": "Vul een geldig e-mailadres in",
+        "joined": "Je staat op de lijst — we mailen je één keer.",
+        "already": "Dat adres staat al op de lijst.",
+        "error": "Dat lukte niet. Probeer het opnieuw."
+      },
+      "raffle": {
+        "title": "Loting",
+        "upcoming": "Inschrijving opent binnenkort",
+        "open": "Inschrijving sluit over",
+        "entered": "Je doet mee — we mailen je na de trekking.",
+        "won": "Je hebt gewonnen — claim binnen",
+        "lost": "Deze keer niet. Bedankt voor je deelname.",
+        "closed": "Deze loting is gesloten.",
+        "email": "E-mail",
+        "placeholder": "jij@voorbeeld.nl",
+        "submit": "Doe mee aan de loting",
+        "invalid": "Vul een geldig e-mailadres in",
+        "claim": "Claim je paar"
+      },
+      "countdownStarts": {
+        "minutes": "Begint over {count} minuten",
+        "seconds": "Begint over {count} seconden",
+        "elapsed": "Begint nu"
+      },
+      "countdownHold": {
+        "minutes": "Nog {count} min. om te bevestigen",
+        "seconds": "Nog {count} seconden om te bevestigen",
+        "elapsed": "Je reservering is verlopen"
+      },
+      "giftCard": {
+        "amount": "Bedrag",
+        "custom": "Ander bedrag",
+        "customAmount": "Bedrag",
+        "email": "E-mailadres ontvanger",
+        "emailPlaceholder": "ontvanger@voorbeeld.nl",
+        "name": "Naam ontvanger",
+        "message": "Bericht",
+        "messagePlaceholder": "Schrijf iets (optioneel)",
+        "deliverAt": "Versturen op",
+        "deliverAtHelp": "Laat leeg om hem te versturen zodra de bestelling betaald is.",
+        "submit": "In winkelwagen",
+        "invalidEmail": "Vul een geldig e-mailadres in",
+        "outOfRange": "Kies een bedrag tussen {min} en {max}",
+        "optional": "(optioneel)"
+      }
+    },
+    "deliveryPromise": {
+      "free": "Gratis bezorging",
+      "paid": "Bezorging {price}",
+      "line": "{cost} · bezorgd {window} in {country}",
+      "unserved": "We bezorgen nog niet in {country}",
+      "dependsOnAddress": "Of we in {country} bezorgen, hangt af van je adres",
+      "freeOver": "Gratis bezorging bij bestellingen boven {amount}",
+      "conditional": "{cost} bij bestellingen boven {amount}",
+      "conditionalItems": "{cost} vanaf {count} artikelen",
+      "conditionalBoth": "{cost} bij bestellingen boven {amount} met {count} artikelen of meer",
+      "changeCountry": "{country} — ander land kiezen",
+      "loading": "Bezorging controleren…",
+      "error": "We konden de bezorging nu niet controleren.",
+      "range": "{from} – {to}",
+      "within": "bestel binnen {hours} u {minutes} min",
+      "by": "bestel vóór {weekday} {time} {zone}"
+    },
+    "gallery": {
+      "thumbnails": "Productafbeeldingen",
+      "position": "Afbeelding {index} van {total}",
+      "open": "Afbeelding {index} van {total} schermvullend openen",
+      "thumbnail": "Toon afbeelding {index} van {total}",
+      "thumbnailRole": "Toon afbeelding {index} van {total}, {role}",
+      "positionRole": "Afbeelding {index} van {total}, {role}",
+      "video": "Toon video {index} van {total}: {title}",
+      "positionVideo": "Video {index} van {total}: {title}",
+      "play": "{title} afspelen",
+      "viewerFailed": "De fotoweergave kon niet worden geopend. Controleer je verbinding en probeer het opnieuw.",
+      "viewerRetry": "Opnieuw proberen",
+      "viewerClose": "Sluiten",
+      "roles": {
+        "in_scale": "Op schaal",
+        "on_model": "Op een model",
+        "detail": "Detail",
+        "lifestyle": "In gebruik"
+      }
+    },
+    "anchorNav": {
+      "nav": "Op deze pagina"
+    },
+    "stickyCartBar": {
+      "region": "Snel toevoegen",
+      "addToCart": "In winkelwagen"
+    },
+    "geometryTable": {
+      "caption": "Framegeometrie",
+      "measure": "Maat",
+      "unit": "Eenheden"
+    },
+    "boughtTogether": {
+      "heading": "Vaak samen gekocht",
+      "addSelected": "Selectie toevoegen"
+    },
+    "reviews": {
+      "heading": "Reviews",
+      "write": "Schrijf een review",
+      "loadMore": "Meer reviews tonen",
+      "empty": "Nog geen reviews — schrijf als eerste een review.",
+      "withPhotos": "Met foto's",
+      "verified": "Geverifieerde aankopen",
+      "stars": {
+        "one": "{count} ster",
+        "other": "{count} sterren"
+      },
+      "clearAll": "Alles wissen",
+      "matching": {
+        "one": "{count} review",
+        "other": "{count} reviews"
+      },
+      "noMatch": "Geen reviews gevonden met deze filters.",
+      "clearFilters": "Filters wissen",
+      "photos": "Foto's van klanten",
+      "seeAllPhotos": "Bekijk alle {count} reviews met foto's",
+      "openStripPhoto": "Open klantfoto {index} van {total}, van {author}",
+      "sortBy": "Sorteren op",
+      "removeFilter": "{label} verwijderen",
+      "summary": {
+        "reviews": {
+          "one": "{count} review",
+          "other": "{count} reviews"
+        },
+        "bar": {
+          "one": "{count} ster",
+          "other": "{count} sterren"
+        },
+        "filterBar": {
+          "one": "Toon de {count} review met {stars} sterren",
+          "other": "Toon de {count} reviews met {stars} sterren"
+        },
+        "outOf": "{value} van de {max}"
+      },
+      "card": {
+        "verified": "Geverifieerde aankoop",
+        "pros": "Pluspunten",
+        "cons": "Minpunten",
+        "fitTooSmall": "Valt klein uit",
+        "fitTrueToSize": "Valt op maat",
+        "fitTooLarge": "Valt groot uit",
+        "reply": "Reactie van {author}",
+        "replyAnonymous": "Reactie van de winkel",
+        "photos": "Foto's van {author}",
+        "openPhoto": "Open foto {index} van {total} van {author}",
+        "outOf": "{value} van de {max}",
+        "erased": "Gewist",
+        "anonymous": "Anoniem"
+      },
+      "myReview": {
+        "mine": "Jouw review",
+        "pending": "Wacht op goedkeuring",
+        "rejected": "Niet gepubliceerd",
+        "edit": "Bewerken",
+        "delete": "Verwijderen"
+      },
+      "helpful": {
+        "vote": "Nuttig",
+        "count": {
+          "one": "{count} persoon vond dit nuttig",
+          "other": "{count} mensen vonden dit nuttig"
+        }
+      },
+      "photoViewer": {
+        "caption": "{author} · {rating} van de 5",
+        "position": "Foto {index} van {total}",
+        "failed": "De fotoweergave kon niet worden geopend. Controleer je verbinding en probeer het opnieuw.",
+        "retry": "Opnieuw proberen",
+        "close": "Sluiten"
+      },
+      "writeForm": {
+        "rating": "Jouw beoordeling",
+        "star": "{count} ster",
+        "stars": "{count} sterren",
+        "title": "Kop",
+        "titlePlaceholder": "Vat het samen in een paar woorden",
+        "body": "Jouw review",
+        "bodyPlaceholder": "Waarvoor heb je het gekocht, en hoe houdt het zich?",
+        "fit": "Hoe valt de maat?",
+        "fitTooSmall": "Valt klein uit",
+        "fitTrueToSize": "Valt op maat",
+        "fitTooLarge": "Valt groot uit",
+        "submit": "Review plaatsen",
+        "save": "Wijzigingen opslaan",
+        "cancel": "Annuleren",
+        "verified": "Geverifieerde aankoop — we zien deze bestelling in je account.",
+        "ratingRequired": "Kies een beoordeling",
+        "bodyRequired": "Schrijf minstens een zin",
+        "photos": "Foto's",
+        "optional": "(optioneel)",
+        "photosHint": "Maximaal {count} foto's — JPEG, PNG, WebP of GIF, elk 10 MB.",
+        "photosTooMany": "Je kunt maximaal {count} foto's toevoegen.",
+        "photosWrongType": "{name} is geen JPEG-, PNG-, WebP- of GIF-afbeelding.",
+        "photosTooLarge": "{name} is groter dan 10 MB.",
+        "removePhoto": "{name} verwijderen",
+        "currentPhotos": "Je huidige foto's",
+        "removeCurrentPhoto": "Foto {index} verwijderen"
+      }
+    },
+    "deliveryReturns": {
+      "free": "Gratis bezorging",
+      "freeOver": "Gratis bezorging bij bestellingen boven {amount}"
+    },
+    "save": {
+      "save": "{product} bewaren",
+      "remove": "{product} van je verlanglijst verwijderen",
+      "saveText": "Bewaren",
+      "savedText": "Bewaard",
+      "failed": "Bewaren lukte niet — probeer het opnieuw"
+    }
+  },
+  "listingTile": {
+    "compare": "Vergelijken",
+    "configure": "Samenstellen",
+    "price": {
+      "from": "Vanaf",
+      "youSave": "Je bespaart",
+      "unavailable": "Prijs niet beschikbaar"
+    }
+  },
+  "listing": {
+    "results": "Producten",
+    "editorial": "Verder lezen",
+    "guides": "Gidsen",
+    "header": {
+      "filters": "Filters ({count})",
+      "filtersEmpty": "Filters",
+      "grid": "Rasterweergave",
+      "list": "Lijstweergave",
+      "view": "Weergave",
+      "items": {
+        "one": "{count} artikel",
+        "other": "{count} artikelen"
+      },
+      "sortBy": "Sorteren op"
+    },
+    "filters": {
+      "heading": "Filters",
+      "help": "Wat is mijn maat?",
+      "price": {
+        "min": "Minimumprijs",
+        "max": "Maximumprijs"
+      },
+      "rating": {
+        "option": {
+          "one": "{stars} ster en hoger",
+          "other": "{stars} sterren en hoger"
+        },
+        "andUp": "en hoger",
+        "count": {
+          "one": "{count} product",
+          "other": "{count} producten"
+        }
+      },
+      "seeMore": "Meer tonen ({count})",
+      "seeLess": "Minder tonen"
+    },
+    "chips": {
+      "reset": "Wissen",
+      "remove": "{label} verwijderen"
+    },
+    "sheet": {
+      "heading": "Filters",
+      "reset": "Wissen",
+      "show": {
+        "one": "{count} resultaat tonen",
+        "other": "{count} resultaten tonen"
+      }
+    },
+    "seeMore": {
+      "progress": "{shown} van {total} producten",
+      "more": "Meer producten bekijken"
+    },
+    "sort": {
+      "featured": "Uitgelicht",
+      "price_asc": "Prijs: laag naar hoog",
+      "price_desc": "Prijs: hoog naar laag",
+      "newest": "Nieuwste",
+      "top_rated": "Best beoordeeld",
+      "best_selling": "Best verkocht"
+    }
+  },
+  "regionSwitch": {
+    "trigger": "Regio en valuta wijzigen",
+    "title": "Regio en valuta",
+    "description": "Prijzen, bezorging en betaling volgen de regio waarin je winkelt.",
+    "confirmIntro": "Overstappen naar {region} verandert je winkelmand:",
+    "unsellable": "{title} wordt daar niet verkocht en wordt verwijderd",
+    "untitled": "Een artikel",
+    "dropsDelivery": "Je kiest de bezorging opnieuw",
+    "dropsCredit": "Een cadeaukaart of tegoed in de oude valuta wordt verwijderd",
+    "confirm": "Regio wijzigen",
+    "cancel": "Hier blijven",
+    "failed": "De regio kon niet worden gewijzigd. Probeer het opnieuw."
+  },
+  "addressHelp": {
+    "label": "Zoek je adres",
+    "placeholder": "Begin met je straat of postcode",
+    "loading": "Zoeken…",
+    "noResults": "Geen resultaten. Vul het adres hieronder zelf in.",
+    "title": "Controleer je adres",
+    "description": "We vonden een iets andere versie van dit adres.",
+    "yours": "Jij typte",
+    "theirs": "Ons voorstel",
+    "accept": "Voorstel gebruiken",
+    "keepMine": "Mijn invoer houden",
+    "unknown": "We konden dit adres niet controleren. Je kunt verder met wat je typte.",
+    "fields": {
+      "address1": "Adres",
+      "city": "Plaats",
+      "province": "Provincie",
+      "postalCode": "Postcode",
+      "countryCode": "Land"
+    }
+  },
+  "access": {
+    "refused": {
+      "signed-out": "Log in om dit te doen.",
+      "support-view": "Dit kan alleen de klant zelf doen, niet de supportweergave.",
+      "unavailable": "We konden je account nu niet controleren. Laad de pagina opnieuw om het nog eens te proberen.",
+      "not-allowed": "Met je account kan dit niet."
+    }
+  },
+  "notFound": {
+    "title": "Deze pagina bestaat niet",
+    "body": "De link is misschien oud, of de pagina is verplaatst.",
+    "home": "Terug naar de winkel"
+  },
+  "navigation": {
+    "viewAll": "Alle {{name}} bekijken",
+    "searchPlaceholder": "Zoeken in de winkel",
+    "book": "Afspraak maken",
+    "utility": {
+      "help": "Help",
+      "trackOrder": "Bestelling volgen",
+      "giftCardBalance": "Saldo cadeaukaart",
+      "contact": "Contact"
+    }
+  },
+  "preview": {
+    "draft": "Conceptweergave: je ziet niet-gepubliceerde inhoud.",
+    "checkoutExtension": {
+      "message": "Je bekijkt een voorbeeld van {title}, versie {version}. Alleen jij kunt dit zien."
+    },
+    "exit": "Voorbeeld sluiten"
+  },
+  "error": {
+    "title": "Er is iets misgegaan",
+    "body": "Probeer het opnieuw.",
+    "retry": "Opnieuw proberen",
+    "home": "Startpagina",
+    "reference": "Referentie: {{reference}}"
+  },
+  "home": {
+    "heroCta": "Nu winkelen",
+    "heroRegion": "Hoogtepunten",
+    "heroPause": "Dia’s pauzeren",
+    "heroPlay": "Dia’s afspelen",
+    "heroPreviousSlide": "Vorige dia",
+    "heroNextSlide": "Volgende dia",
+    "heroGoToSlide": "Ga naar dia {number}",
+    "heroSlidePosition": "Dia {current} van {total}",
+    "heroSlide": "Dia {current} van {total}",
+    "heroProgress": "Voortgang van dia’s",
+    "categoriesTitle": "Winkelen per categorie",
+    "productsTitle": "Onze producten",
+    "bookCta": "Afspraak maken",
+    "bookingTitle": "Tijd voor jezelf",
+    "bookingText": "Kies een behandeling en een tijd die jou uitkomt. Zo geregeld.",
+    "bookingAll": "Alle behandelingen",
+    "bookingBook": "Boeken",
+    "bookingDurationRange": "{min} – {max}",
+    "dealCta": "Bekijk het"
+  },
+  "newsletterForm": {
+    "email": "E-mail",
+    "placeholder": "jij@voorbeeld.nl",
+    "submit": "Aanmelden",
+    "invalid": "Dit e-mailadres klopt niet helemaal. Kijk je het even na?",
+    "success": "Bedankt — kijk in je inbox om je aanmelding te bevestigen.",
+    "error": "Dat is niet gelukt. Probeer je het nog eens?",
+    "consentRequired": "Vink het vakje aan om verder te gaan"
+  },
+  "checkoutChrome": {
+    "skipToContent": "Naar de inhoud",
+    "backToCart": "Terug naar je winkelwagen, {count} artikelen",
+    "backToShop": "Terug naar {{shop}}",
+    "legal": "Juridisch"
+  },
+  "cookieBanner": {
+    "region": "Cookiemelding",
+    "ok": "OK",
+    "acceptAll": "Alles accepteren",
+    "rejectAll": "Alles weigeren",
+    "choose": "Cookies kiezen",
+    "save": "Mijn keuze opslaan",
+    "choicesTitle": "Kies welke cookies we mogen gebruiken",
+    "necessary": "Noodzakelijk",
+    "necessaryHelp": "Houden je winkelmand, de checkout en je inlog werkend. Altijd aan.",
+    "analytics": "Analyse",
+    "analyticsHelp": "Laten ons zien hoe de winkel wordt gebruikt, zodat we hem kunnen verbeteren en je laten zien wat past.",
+    "marketing": "Marketing",
+    "marketingHelp": "Laten advertentiepartners weten van je bezoek en aankopen, om advertenties te meten en af te stemmen."
+  },
+  "checkoutExtensions": {
+    "panBlocked": "Kaartgegevens horen alleen in het betaalformulier."
+  },
+  "termsNotice": {
+    "region": "Bijgewerkte voorwaarden",
+    "message": "We hebben onze {documents} bijgewerkt. Als je verdergaat, ga je akkoord met de nieuwste versie.",
+    "dismiss": "Deze melding sluiten",
+    "newTab": "(opent in een nieuw tabblad)"
+  }
+}

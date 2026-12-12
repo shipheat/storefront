@@ -1,0 +1,239 @@
+{
+  "heading": "Afspraken",
+  "failed": "We konden je afspraken nu niet laden. Probeer het opnieuw.",
+  "cancelled": "Je afspraak is geannuleerd.",
+  "moved": "Je afspraak is verzet.",
+  "changeFailed": "Dat lukte niet. Probeer het opnieuw of bel de winkel.",
+  "left": "Je staat niet meer op de wachtlijst.",
+  "offerGone": "Dat tijdstip is niet meer vrij. Als je plek op de wachtlijst nog open is, mailen we je opnieuw.",
+  "seriesRule": "{count} afspraken",
+  "seriesCancelled": "De rest van de reeks is geannuleerd.",
+  "list": {
+    "upcoming": "Komend",
+    "past": "Geweest",
+    "waitlist": "Wachtlijst",
+    "series": "Reeks",
+    "noUpcoming": "Je hebt geen komende afspraken",
+    "noPast": "Je hebt geen eerdere afspraken",
+    "noWaitlist": "Je staat op geen wachtlijst",
+    "noSeries": "Je hebt geen terugkerende afspraken"
+  },
+  "card": {
+    "held": "Vastgehouden",
+    "confirmed": "Bevestigd",
+    "completed": "Afgerond",
+    "cancelled": "Geannuleerd",
+    "noShow": "Niet verschenen",
+    "rescheduled": "Verzet",
+    "reschedule": "Verzetten",
+    "cancel": "Annuleren",
+    "cancelFee": "Nu annuleren kost {amount}",
+    "feeCharged": "Berekende kosten: {amount}",
+    "addToCalendar": "Aan agenda toevoegen",
+    "notCancellable": "Deze afspraak kan niet worden geannuleerd",
+    "holdMinutes": "Nog {count} min om te bevestigen",
+    "holdSeconds": "Nog {count} seconden om te bevestigen",
+    "holdExpired": "Je reservering is verlopen",
+    "bookAgain": "Opnieuw boeken"
+  },
+  "seriesSummary": {
+    "heading": "Herhalende afspraak",
+    "active": "Actief",
+    "cancelled": "Geannuleerd",
+    "completed": "Afgerond",
+    "cancelSeries": "Reeks annuleren"
+  },
+  "waitlistCard": {
+    "waiting": "Wachtend",
+    "offered": "Er is een tijd vrij",
+    "claimed": "Geclaimd",
+    "expired": "Verlopen",
+    "left": "Verlaten",
+    "anyProfessional": "Maakt niet uit",
+    "claim": "Claim mijn plek",
+    "leave": "Verlaten"
+  },
+  "cancel": {
+    "title": "Deze afspraak annuleren?",
+    "description": "{service} op {date} om {time}.",
+    "fee": "Nu annuleren kost {amount}.",
+    "free": "Nu annuleren is kosteloos.",
+    "reason": "Reden (optioneel)",
+    "confirm": "Afspraak annuleren",
+    "keep": "Afspraak houden"
+  },
+  "cancelSeries": {
+    "title": "De rest van deze reeks annuleren?",
+    "description": "Hiermee annuleer je de {count} afspraken die nog komen. Afspraken die al zijn geweest, blijven staan.",
+    "confirm": "Reeks annuleren",
+    "keep": "Reeks houden"
+  },
+  "reschedule": {
+    "title": "Je afspraak verzetten",
+    "description": "{service} staat gepland op {date} om {time}. Kies een nieuw tijdstip.",
+    "confirm": "Verzetten",
+    "keep": "Zo laten"
+  },
+  "flow": {
+    "zoneNote": "Alle tijden in de lokale tijd van {zone}",
+    "unavailable": "Deze behandeling kan nu niet online worden geboekt. Bel de winkel.",
+    "searchFailed": "We konden de tijden nu niet laden. Probeer het opnieuw.",
+    "slotGone": "Sorry, die tijd is net vergeven. Hier is de dag opnieuw — kies een andere tijd.",
+    "refused": "We konden die tijd niet boeken. Kies een andere.",
+    "failed": "We konden je boeking nu niet toevoegen. Probeer het opnieuw.",
+    "added": "Geboekt en in je winkelwagen gezet",
+    "steps": {
+      "service": "Behandeling",
+      "professional": "Medewerker",
+      "time": "Tijd",
+      "confirm": "Bevestigen",
+      "serviceHeading": "Wat wil je laten doen?",
+      "professionalHeading": "Bij wie wil je komen?",
+      "timeHeading": "Wanneer komt het je uit?",
+      "confirmHeading": "Controleren en bevestigen",
+      "back": "Terug",
+      "next": "Verder",
+      "book": "In winkelwagen",
+      "partySize": "Personen",
+      "fewerPeople": "Een persoon minder",
+      "morePeople": "Een persoon meer",
+      "choiceWith": "Bij {name}",
+      "choiceAny": "Bij wie het eerst vrij is",
+      "change": "Wijzigen",
+      "nextFreeDay": "Eerstvolgende vrije dag: {date}"
+    },
+    "parts": {
+      "choose": "Kiezen",
+      "add": "Toevoegen",
+      "processing": "incl. {duration} inwerktijd",
+      "patchTestTag": "Allergietest nodig",
+      "consultation": "Consult",
+      "legend": "Bij wie wil je komen?",
+      "any": "Maakt niet uit",
+      "anyDescription": "Wie het eerst vrij is — vaak de vroegste afspraak",
+      "calendarEmpty": "Geen plek deze maand — probeer een andere",
+      "morning": "Ochtend",
+      "afternoon": "Middag",
+      "evening": "Avond",
+      "noTimes": "Geen tijden meer op deze dag",
+      "seatsLeft": "Nog {count}",
+      "soldOut": "Vol",
+      "waitlistHeading": "Laat ons weten wanneer je kunt komen voor {title}",
+      "from": "Van",
+      "to": "Tot en met",
+      "join": "Op de wachtlijst",
+      "invalidWindow": "De laatste dag kan niet voor de eerste liggen",
+      "summaryHeading": "Je afspraak",
+      "totalDuration": "Totale duur",
+      "total": "Totaal",
+      "email": "E-mail voor het aanbod",
+      "invalidEmail": "Vul een e-mailadres in"
+    },
+    "policy": {
+      "deposit": "Nu {now} aanbetaling, {later} ter plekke",
+      "depositPercent": "Nu {percent} aanbetaling, de rest ter plekke",
+      "prepay": "Nu {now} betalen",
+      "prepayUnknown": "Nu volledig betalen",
+      "atVenue": "Ter plekke betalen",
+      "atVenueCard": "Ter plekke betalen — we hebben een kaart nodig om de afspraak vast te houden",
+      "free": "Gratis annuleren tot {duration} van tevoren",
+      "noFreeWindow": "Deze afspraak kan niet gratis worden geannuleerd",
+      "notCancellable": "Deze afspraak kan niet worden geannuleerd",
+      "late": "daarna {percent}",
+      "noShow": "{percent} als je niet komt",
+      "patchTestTitle": "Allergietest nodig",
+      "patchTestBody": "Voor {title} is een allergietest nodig, minstens {duration} voor je afspraak.",
+      "patchTestBodyNoLead": "Voor {title} is een allergietest nodig voor je afspraak.",
+      "patchTestConfirm": "Ik heb een allergietest gehad",
+      "patchTestConfirmed": "Allergietest bevestigd"
+    },
+    "repeat": {
+      "label": "Deze afspraak herhalen",
+      "none": "Alleen deze keer",
+      "weekly4": "Elke week, 4 keer",
+      "fortnightly4": "Om de 2 weken, 4 keer",
+      "fourWeekly6": "Om de 4 weken, 6 keer"
+    },
+    "visit": {
+      "heading": "In je winkelwagen",
+      "when": "{date} om {time}",
+      "chain": "Nog een behandeling aan dit bezoek toevoegen",
+      "chainHeading": "Wat wil je er direct achteraan?",
+      "chainAdd": "Aan dit bezoek toevoegen",
+      "chainCancel": "Nu niet",
+      "chainNoRoom": "Direct hierna is er geen tijd vrij. Boek deze apart.",
+      "again": "Een andere tijd boeken",
+      "seriesHeading": "Herhalende afspraak",
+      "seriesActive": "Vastgehouden",
+      "held": "Vastgehouden"
+    },
+    "waitlist": {
+      "joined": "Je staat op de wachtlijst. We mailen je als er een tijd vrijkomt.",
+      "signIn": "Log in om op de wachtlijst te komen, dan mailen we je als er een tijd vrijkomt.",
+      "signInLink": "Inloggen",
+      "duplicate": "Je staat al op de wachtlijst voor deze dag.",
+      "failed": "We konden je nu niet op de wachtlijst zetten. Probeer het opnieuw.",
+      "emailRequired": "Vul je e-mailadres in, dan mailen we je als er een tijd vrijkomt."
+    },
+    "rebook": {
+      "notice": "De reservering van {service} om {time} is verlopen. Kies een nieuwe tijd: die vervangt die boeking, en de rest van je winkelwagen blijft zoals hij is.",
+      "kept": "Je nieuwe tijd is gereserveerd. De verlopen boeking staat nog in je winkelwagen; verwijder hem daar."
+    }
+  },
+  "cart": {
+    "booking": "{date}, {time}",
+    "bookingWith": "{date}, {time} · {professional}",
+    "holdLapsed": "De voor deze afspraak vastgehouden tijd is verlopen.",
+    "rebook": "Kies een andere tijd",
+    "lapsedMessage": "De vastgehouden tijd voor een van je afspraken is verlopen. Kies er een andere tijd voor — de rest zit nog in je winkelmand.",
+    "hold": {
+      "minutes": "Nog {count} min om te bevestigen",
+      "seconds": "Nog {count} seconden om te bevestigen",
+      "expired": "Je reservering is verlopen"
+    },
+    "paymentMode": {
+      "deposit": "Betaal nu {now} aanbetaling, {later} ter plekke",
+      "depositPercent": "Betaal nu {percent} aanbetaling, de rest ter plekke",
+      "prepay": "Betaal nu {now}",
+      "prepayUnknown": "Afspraken betaal je nu volledig",
+      "atVenue": "Afspraken betaal je ter plekke",
+      "atVenueCard": "Afspraken betaal je ter plekke — er is een kaart nodig om ze vast te houden"
+    }
+  },
+  "confirmation": {
+    "heading": "Je afspraken",
+    "held": "Vastgehouden",
+    "confirmed": "Bevestigd",
+    "addToCalendar": "Aan agenda toevoegen"
+  },
+  "claim": {
+    "title": "Er is een plek vrijgekomen",
+    "intro": "Een tijd waarop je wachtte is vrij. Claim hem en hij gaat in je winkelmand, vastgehouden terwijl je afrekent.",
+    "submit": "Claim mijn plek",
+    "continue": "Verder winkelen",
+    "offerGone": {
+      "title": "Dit aanbod is verlopen",
+      "body": "Iemand anders heeft de plek genomen, of het aanbod is verlopen. Sta je nog op de wachtlijst, dan mailen we je opnieuw."
+    },
+    "invalid": {
+      "title": "Deze link werkt niet",
+      "body": "Open de link in je e-mail opnieuw, of vraag de winkel om een nieuwe."
+    },
+    "failed": {
+      "title": "We konden de plek niet claimen",
+      "body": "Er ging bij ons iets mis. Probeer het zo nog eens."
+    },
+    "signIn": {
+      "title": "Log in om je plek te claimen",
+      "body": "Dit aanbod hoort bij een account. Log in en je komt direct hier terug.",
+      "action": "Inloggen"
+    }
+  },
+  "menu": {
+    "title": "Afspraak maken",
+    "intro": "Kies een behandeling, dan laten we zien wanneer we tijd voor je hebben.",
+    "book": "Boeken",
+    "empty": "Online boeken kan nog niet. Bel ons even, dan zoeken we samen een moment.",
+    "durationRange": "{min} – {max}"
+  }
+}

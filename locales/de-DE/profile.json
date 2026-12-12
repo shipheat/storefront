@@ -1,0 +1,29 @@
+{
+  "heading": "Deine Daten",
+  "firstName": "Vorname",
+  "lastName": "Nachname",
+  "email": "E-Mail",
+  "phone": "Telefon",
+  "marketing": "Informiere mich per E-Mail über neue Produkte",
+  "submit": "Änderungen speichern",
+  "saving": "Wird gespeichert…",
+  "saved": "Deine Daten sind gespeichert",
+  "required": "Dieses Feld ist erforderlich",
+  "invalidEmail": "Gib eine gültige E-Mail-Adresse ein",
+  "gender": "Geschlecht",
+  "genderOptions": {
+    "male": "Männlich",
+    "female": "Weiblich",
+    "other": "Andere"
+  },
+  "errors": {
+    "signed-out": "Deine Sitzung ist abgelaufen. Melde dich erneut an.",
+    "invalid": "Einige Angaben wurden nicht akzeptiert. Prüfe sie und versuche es erneut.",
+    "wrong-password": "Dein aktuelles Passwort ist nicht richtig.",
+    "weak-password": "Verwende Groß- und Kleinbuchstaben, eine Ziffer und ein Sonderzeichen (@$!%*?&^#.).",
+    "email-change": "Deine E-Mail-Adresse kann hier nicht geändert werden.",
+    "mismatch": "Das ist nicht die E-Mail-Adresse dieses Kontos.",
+    "open-orders": "Dein Konto hat noch laufende Bestellungen. Versuche es erneut, sobald sie abgeschlossen sind.",
+    "unavailable": "Das hat gerade nicht geklappt. Versuche es später erneut."
+  }
+}
