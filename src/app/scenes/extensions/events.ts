@@ -7,6 +7,7 @@ import {
   type CheckoutEventV1,
   type StorefrontEventName,
 } from '@paakd/checkout-extension'
+import { cachedNumberFormat } from '@paakd/design/intl-cache'
 
 /**
  * events.ts — the checkout's event bus (Phase 131, design §4).
@@ -113,7 +114,7 @@ export function resetCheckoutEvents(): void {
 export function currencyExponent(currency: string): number {
   try {
     return (
-      new Intl.NumberFormat('en', {
+      cachedNumberFormat('en', {
         style: 'currency',
         currency,
       }).resolvedOptions().maximumFractionDigits ?? 2

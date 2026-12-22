@@ -21,6 +21,7 @@ export function serviceBuyBox(context: BuyBoxContext): BuyBoxSlots {
     bookingSlot: (
       <ServiceBooking
         booking={context.booking}
+        productId={context.model.id}
         locale={context.locale}
         onCartChanged={(cart, itemCount) =>
           context.runAdd(() => Promise.resolve({ ok: true, cart, itemCount }))

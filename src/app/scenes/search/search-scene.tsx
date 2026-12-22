@@ -15,6 +15,8 @@ import { ClientLink } from '../../../lib/client-link'
 import { useCompare, useCompareLabels } from '../compare/use-compare'
 import { useListingLabels } from '../product/use-listing-labels'
 import { listingHref, nextQuery } from '../pages/listing-controls'
+import { DEFAULT_SORT } from '../pages/listing-sort'
+import { useRankingGridEvents } from '../ranking/ranking-grid-events'
 import { recommendationTelemetry } from '../recommendations/telemetry'
 import { emitStorefrontEvent } from '../extensions/events'
 
@@ -23,6 +25,7 @@ export interface SearchSceneProps {
   query: ListingQuery
   page: number
   model: ListingModel
+  rankingRevisionId?: string
   content: SearchContentHit[]
   contentTotal: number
   didYouMean?: string
@@ -44,6 +47,7 @@ export function SearchScene({
   query,
   page,
   model,
+  rankingRevisionId,
   content,
   contentTotal,
   didYouMean,
@@ -60,6 +64,17 @@ export function SearchScene({
   const compareLabels = useCompareLabels()
   // B231: the tiles' words, from `common.json` (`listingTile`).
   const listingLabels = useListingLabels()
+  const ranking =
+    rankingRevisionId &&
+    model.products.length > 0 &&
+    model.sort.value === DEFAULT_SORT.id
+      ? {
+          surface: 'search' as const,
+          revisionId: rankingRevisionId,
+          productIds: model.products.map(product => product.id),
+        }
+      : undefined
+  const productClicked = useRankingGridEvents(ranking)
 
   useEffect(() => {
     if (q) emitStorefrontEvent('search_submitted', { search: { query: q } })
@@ -82,6 +97,7 @@ export function SearchScene({
           compare: compare.compare,
         }}
         onCompareChange={ids => compare.change(ids, model.products)}
+        onProductClick={ranking ? productClicked : undefined}
         compareSelected={compare.selected}
         onCompareOpen={compare.open}
         compareLabels={compareLabels}
