@@ -53,6 +53,7 @@ import { removeLine, updateLine } from '../cart/line-actions'
 import { useCartModel } from '../cart/use-cart-model'
 import { useStorefrontStore } from '../store/use-storefront-store'
 import { addRecommendedToCart } from './add-recommended-to-cart'
+import { rankingAttributionFor } from '../ranking/ranking-grid-events'
 import { addToCart } from './add-to-cart'
 import { addPreorderToCart, enterRaffle } from './hype-actions'
 import { newCommandId, retryOnce } from '../../lib/action-retry'
@@ -647,6 +648,7 @@ export function ProductScene({
   // carries no command id of the shopper's, so it is not repeated.
   const onAddToCart = (request: AddToCartRequest) => {
     const commandId = newCommandId()
+    const rankingAttribution = rankingAttributionFor(model.id)
     const add =
       model.variants.find(variant => variant.id === request.variantId)
         ?.availability.status === 'preorder' &&
@@ -663,6 +665,7 @@ export function ProductScene({
             variantId: request.variantId,
             quantity: request.quantity,
             commandId,
+            ...(rankingAttribution ? { rankingAttribution } : {}),
           })
         ),
       request

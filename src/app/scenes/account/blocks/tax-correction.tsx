@@ -2,6 +2,7 @@
 
 import type { TaxCorrectionView } from '@paakd/actions/tax'
 import { TaxBreakdown, type TaxBreakdownLabels } from '@paakd/design'
+import { cachedNumberFormat } from '@paakd/design/intl-cache'
 
 /**
  * tax-correction.tsx — the tax on a return or an exchange, as the shop stored
@@ -69,7 +70,7 @@ export const taxCorrectionLabels = (t: Translate): TaxCorrectionLabels => ({
 })
 
 const money = (amount: string, currency: string, locale: string) =>
-  new Intl.NumberFormat(locale, {
+  cachedNumberFormat(locale, {
     style: 'currency',
     currency: currency || 'EUR',
   }).format(amount as Intl.StringNumericLiteral)
