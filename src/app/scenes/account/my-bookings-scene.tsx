@@ -39,6 +39,7 @@ import {
   splitBookings,
   toSeries,
 } from './account-models'
+import { cachedDateTimeFormat } from '@paakd/design/intl-cache'
 
 export interface MyBookingsSceneLabels {
   list: Partial<MyBookingsLabels>
@@ -82,7 +83,7 @@ export interface SceneWaitlistEntry {
 
 /** `YYYY-MM-DD` of an instant, read in `timeZone`. */
 const localDate = (at: string, timeZone: string): string =>
-  new Intl.DateTimeFormat('en-CA', {
+  cachedDateTimeFormat('en-CA', {
     timeZone,
     year: 'numeric',
     month: '2-digit',

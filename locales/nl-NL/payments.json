@@ -290,6 +290,7 @@
       "requires_action": "Je bank moet deze betaling bevestigen. Volg de instructies om door te gaan.",
       "declined": "Je betaling is geweigerd. Probeer een andere kaart of betaalmethode.",
       "amount_mismatch": "Het geautoriseerde bedrag komt niet meer overeen met je totaal. Start de betaling opnieuw.",
+      "shop_busy": "Het is nu erg druk. Wacht een paar seconden en probeer het opnieuw.",
       "unknown": "We konden je bestelling niet afronden. Probeer het opnieuw."
     },
     "notice": {

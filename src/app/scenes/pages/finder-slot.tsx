@@ -21,6 +21,7 @@ import {
   type FinderData,
 } from './finder-state'
 import { listingHref } from './listing-controls'
+import { cachedNumberFormat } from '@paakd/design/intl-cache'
 
 /**
  * finder-slot.tsx — a category's guided finder (SF Phase 9, task 06):
@@ -163,7 +164,7 @@ export function FinderSlot({ data, locale }: FinderSlotProps) {
     }
   }
 
-  const count = new Intl.NumberFormat(locale).format(last.total)
+  const count = cachedNumberFormat(locale).format(last.total)
   return (
     <div data-testid="finder-slot">
       <GuidedFinder
