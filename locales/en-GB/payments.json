@@ -290,6 +290,7 @@
       "requires_action": "Your bank needs to confirm this payment. Follow the prompt to continue.",
       "declined": "Your payment was declined. Try another card or payment method.",
       "amount_mismatch": "The amount authorised no longer matches your total. Start the payment again.",
+      "shop_busy": "We’re very busy right now. Wait a few seconds and try again.",
       "unknown": "We could not complete your order. Please try again."
     },
     "notice": {

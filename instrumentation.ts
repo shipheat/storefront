@@ -40,6 +40,31 @@ export async function register() {
         error instanceof Error ? error.name : 'unknown error'
       )
     }
+    // B979: each provider sends the browser only the words its code reads,
+    // from the list `scripts/browser-words.mjs` writes after the build. With
+    // no list (development) or should it fail, every word is sent, as before.
+    try {
+      const [{ readFileSync }, { join }, { installBrowserWords }] =
+        await Promise.all([
+          import('fs'),
+          import('path'),
+          import('./src/app/lib/browser-words'),
+        ])
+      const list = join(process.cwd(), '.next', 'browser-words.json')
+      if (
+        !installBrowserWords(list, readFileSync) &&
+        process.env.NODE_ENV === 'production'
+      ) {
+        // eslint-disable-next-line no-console -- a boot line in the kiosk's log
+        console.warn('[i18n] no browser word list: the browser gets every word')
+      }
+    } catch (error) {
+      // eslint-disable-next-line no-console -- a boot line in the kiosk's log
+      console.warn(
+        '[i18n] the browser gets every word:',
+        error instanceof Error ? error.name : 'unknown error'
+      )
+    }
     const { initNodeOtel } = await import('@paakd/otel/node')
     initNodeOtel(process.env)
     // B499: load the configs the storefront reads before it serves. Next awaits

@@ -18,12 +18,15 @@ import {
 } from '@paakd/actions'
 import type { CartModel } from '@paakd/design'
 import { toCartModel, type WireCart } from '../../cart/adapters'
+import type { RankingAttribution } from '../../ranking/ranking-events'
+import { scheduleConfirmedRankingAdd } from '../../ranking/ranking-cart-attribution'
 import { requestLang } from '../../../lib/request-lang'
 import { giftCardPurchase } from '../../../lib/flags'
 
 export interface AddGiftCardInput {
   variantId: string
   quantity: number
+  rankingAttribution?: RankingAttribution
   recipient: GiftCardRecipientInput
 }
 
@@ -54,9 +57,15 @@ export async function addGiftCard(
     if (!result.ok) {
       return { ok: false, reason: result.reason, message: result.message }
     }
+    const cart = toCartModel(result.cart as WireCart, await requestLang())
+    scheduleConfirmedRankingAdd(
+      input.rankingAttribution,
+      input.variantId,
+      cart.lines
+    )
     return {
       ok: true,
-      cart: toCartModel(result.cart as WireCart, await requestLang()),
+      cart,
       itemCount: cartItemCount(result.cart),
     }
   } catch {

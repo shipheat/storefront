@@ -44,6 +44,7 @@ export default async function SearchPage({ params, searchParams }: Props) {
         query={data.query}
         page={data.page}
         model={data.model}
+        rankingRevisionId={data.rankingRevisionId}
         content={data.content}
         contentTotal={data.contentTotal}
         popular={data.popular}
