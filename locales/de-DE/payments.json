@@ -290,6 +290,7 @@
       "requires_action": "Deine Bank muss diese Zahlung bestätigen. Folge den Anweisungen, um fortzufahren.",
       "declined": "Deine Zahlung wurde abgelehnt. Versuche es mit einer anderen Karte oder Zahlungsart.",
       "amount_mismatch": "Der autorisierte Betrag stimmt nicht mehr mit deinem Gesamtbetrag überein. Starte die Zahlung neu.",
+      "shop_busy": "Gerade ist sehr viel los. Warte ein paar Sekunden und versuche es erneut.",
       "unknown": "Wir konnten deine Bestellung nicht abschließen. Bitte versuche es erneut."
     },
     "notice": {

@@ -50,6 +50,12 @@ export const giftCardPurchase = flag<boolean>({
   adapter: adapterFor<boolean>(),
 })
 
+export const catalogueRankingRules = flag<boolean>({
+  key: 'catalogue.ranking_rules',
+  defaultValue: false,
+  adapter: adapterFor<boolean>(),
+})
+
 export const recommendationsServing = flag<boolean>({
   key: 'catalog.recommendations_serving',
   defaultValue: true,
@@ -181,6 +187,7 @@ export const storefrontFlags = [
   checkoutOnePage,
   giftCardPurchase,
   recommendationsServing,
+  catalogueRankingRules,
   accountDownloads,
   accountLoyalty,
   accountBookings,
@@ -207,6 +214,7 @@ export const storefrontFlagDefaults: Record<string, unknown> = {
   'checkout.guest_enabled': true,
   'catalog.gift_card_purchase': true,
   'catalog.recommendations_serving': true,
+  'catalogue.ranking_rules': false,
   // B210: the account menu's optional sections, on unless a shop turns one off.
   'storefront.module.downloads': true,
   'storefront.module.loyalty': true,
