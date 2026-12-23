@@ -1,4 +1,5 @@
 import type { RemoveMyVoucherResult, SaveMyVoucherResult } from '@paakd/actions'
+import { cachedListFormat } from '@paakd/design/intl-cache'
 
 /**
  * voucher-labels.ts — the words of the voucher components (SF 15), from the
@@ -39,8 +40,14 @@ export const voucherSummaryLabels = (t: Translate) => ({
   voucherDelivery: t('vouchers.summary.delivery'),
 })
 
-/** The notices of `PromoCodeField`. */
+/** `PromoCodeField`'s words: the field itself (B982) and its notices. */
 export const voucherPromoLabels = (t: Translate) => ({
+  // B982: the field's own words, not only its notices.
+  collapsed: t('vouchers.field.collapsed'),
+  label: t('vouchers.field.label'),
+  placeholder: t('vouchers.field.placeholder'),
+  apply: t('vouchers.field.apply'),
+  remove: t('vouchers.field.remove'),
   noticeReplaced: t('vouchers.notice.replaced'),
   noticeDroppedOne: t('vouchers.notice.droppedOne'),
   noticeDroppedMany: t('vouchers.notice.droppedMany'),
@@ -219,7 +226,7 @@ export function voucherDroppedMessage(
   const reason = dropped[0]!.reason
   if (!DROPPED_WITH_WORDS.has(reason)) return undefined
   if (dropped.some(entry => entry.reason !== reason)) return undefined
-  const codes = new Intl.ListFormat(locale, {
+  const codes = cachedListFormat(locale, {
     style: 'long',
     type: 'conjunction',
   }).format(dropped.map(entry => entry.code))

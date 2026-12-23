@@ -8,7 +8,7 @@ import {
   wishlistCount,
 } from '@paakd/actions'
 import { openSession } from '@app/lib/paakd'
-import { UiWordsProvider, ZoneProvider } from '@paakd/design'
+import { UiTimingsProvider, UiWordsProvider, ZoneProvider } from '@paakd/design'
 import type { BasicCustomer } from '@paakd/entities'
 import { StoreProvider, type AppStoreSeed } from '@paakd/store'
 import type { Metadata } from 'next'
@@ -38,6 +38,8 @@ import { LazySupportViewBar } from '@/app/scenes/session/support-view-lazy'
 import { loadStorefrontPixelPlan } from '@/app/scenes/extensions/load'
 import { PixelHost } from '@/app/scenes/extensions/pixel-host'
 import { StorefrontPageView } from '@/app/scenes/extensions/storefront-events'
+import { RankingAttributionConsent } from '@/app/scenes/ranking/ranking-grid-events'
+import { storefrontUiTimings } from '@/app/lib/runtime-settings'
 
 type RootLayoutProps = {
   children: ReactNode
@@ -153,16 +155,23 @@ export default async function RootLayout({
       : undefined
   // SF 12 task 2: guest, support view or customer, for every control below
   // to read without a fetch. From the session alone: no request (D13).
-  const [session, seed, access, pixels] = await Promise.all([
+  // B994: how long the controls wait before they ask, the shop config's `ui`;
+  // a browser bundle cannot read the config, so it rides the provider.
+  const [session, seed, access, pixels, timings] = await Promise.all([
     sessionState(),
     storeSeed(lang),
     getCustomerAccess(),
     loadStorefrontPixelPlan({ locale: lang }),
+    storefrontUiTimings(),
   ])
 
   return (
     <UiWordsProvider
       words={{
+        // B982: every dialog's and sheet's close, every spinner, search lists.
+        close: t('ui.close'),
+        loading: t('ui.loading'),
+        suggestions: t('ui.suggestions'),
         carousel: {
           previousSlide: t('home.heroPreviousSlide'),
           nextSlide: t('home.heroNextSlide'),
@@ -173,52 +182,55 @@ export default async function RootLayout({
         },
       }}
     >
-      <StoreProvider seed={seed}>
-        {/* B487: every time below is read in the shop's zone and names it — a
+      <UiTimingsProvider timings={timings}>
+        <StoreProvider seed={seed}>
+          {/* B487: every time below is read in the shop's zone and names it — a
           shopper may be abroad. */}
-        <ZoneProvider zone={seed.shop.timeZone} named>
-          <AccessProvider access={access}>
-            {pixels ? <PixelHost plan={pixels} scope="storefront" /> : null}
-            {pixels ? <StorefrontPageView /> : null}
-            {session.support ? (
-              <LazySupportViewBar
-                lang={lang}
-                customerEmail={session.support.customerEmail}
-                endsAt={session.support.endsAt}
-                renderedAt={new Date().toISOString()}
-              />
-            ) : null}
-            {draft && <DraftBanner lang={lang} />}
-            {/* Phase 52: read server-side, so a shop that has something to say says
+          <ZoneProvider zone={seed.shop.timeZone} named>
+            <AccessProvider access={access}>
+              {pixels ? <PixelHost plan={pixels} scope="storefront" /> : null}
+              {pixels ? <StorefrontPageView /> : null}
+              <RankingAttributionConsent />
+              {session.support ? (
+                <LazySupportViewBar
+                  lang={lang}
+                  customerEmail={session.support.customerEmail}
+                  endsAt={session.support.endsAt}
+                  renderedAt={new Date().toISOString()}
+                />
+              ) : null}
+              {draft && <DraftBanner lang={lang} />}
+              {/* Phase 52: read server-side, so a shop that has something to say says
           it on the first paint rather than after hydration. */}
-            <MaintenanceBanner />
-            {session.signedIn && !session.support ? (
-              <TermsNoticeScene
-                {...(applicable.status === 'success'
-                  ? { documents: applicable.value }
-                  : {})}
-                lang={lang}
-              />
-            ) : null}
-            {/* SF 4: the header and footer are mounted here, once, instead of by
+              <MaintenanceBanner />
+              {session.signedIn && !session.support ? (
+                <TermsNoticeScene
+                  {...(applicable.status === 'success'
+                    ? { documents: applicable.value }
+                    : {})}
+                  lang={lang}
+                />
+              ) : null}
+              {/* SF 4: the header and footer are mounted here, once, instead of by
           every page; the routes that never had them render without. */}
-            <SiteChrome
-              header={<SiteHeader lang={lang} />}
-              footer={<SiteFooter lang={lang} />}
-              // B694: the checkout's own, with nothing to wander off to.
-              checkoutHeader={<CheckoutChromeHeader lang={lang} />}
-              checkoutFooter={<CheckoutChromeFooter lang={lang} />}
-            >
-              {children}
-            </SiteChrome>
-            <LazyCookieBannerScene
-              {...(cookieDocument ? { document: cookieDocument } : {})}
-              signedIn={session.signedIn}
-            />
-            <LazySessionRefresh />
-          </AccessProvider>
-        </ZoneProvider>
-      </StoreProvider>
+              <SiteChrome
+                header={<SiteHeader lang={lang} />}
+                footer={<SiteFooter lang={lang} />}
+                // B694: the checkout's own, with nothing to wander off to.
+                checkoutHeader={<CheckoutChromeHeader lang={lang} />}
+                checkoutFooter={<CheckoutChromeFooter lang={lang} />}
+              >
+                  {children}
+              </SiteChrome>
+              <LazyCookieBannerScene
+                {...(cookieDocument ? { document: cookieDocument } : {})}
+                signedIn={session.signedIn}
+              />
+              <LazySessionRefresh />
+            </AccessProvider>
+          </ZoneProvider>
+        </StoreProvider>
+      </UiTimingsProvider>
     </UiWordsProvider>
   )
 }

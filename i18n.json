@@ -1,9 +1,10 @@
 {
   "locales": ["en-GB", "nl-NL", "en-US", "de-DE"],
   "defaultLocale": "en-GB",
+  "logBuild": false,
   "pages": {
     "*": ["common", "design", "account-shell", "register", "auth-register"],
-    "/[lang]/cart": ["cart", "fulfilment", "bookings"],
+    "/[lang]/cart": ["cart", "fulfilment", "bookings", "payments"],
     "/[lang]/checkout": ["fulfilment", "payments", "cart"],
     "/[lang]/checkout/start": ["payments"],
     "/[lang]/p/[productId]": ["fulfilment", "bookings", "cart"],
@@ -12,6 +13,7 @@
     "/[lang]/co/[handle]": ["search"],
     "/[lang]/(auth)/sign-up": ["register", "auth-register"],
     "/[lang]/(auth)/sign-in": ["register", "security"],
+    "/[lang]/@auth/(.)login": ["register", "security"],
     "/[lang]/(auth)/forgot-password": ["register"],
     "/[lang]/(auth)/reset-password": ["register"],
     "/[lang]/(auth)/sign-in-problem": ["storefront-sign-in"],
@@ -22,6 +24,7 @@
     "/[lang]/downloads/[token]": ["mail-links"],
     "/[lang]/account": ["account", "profile"],
     "/[lang]/account/security": ["account", "security"],
+    "/[lang]/account/preferences": ["security"],
     "/[lang]/account/address": ["account", "address-book"],
     "/[lang]/account/address/(manage)/add": ["account", "address-book"],
     "/[lang]/account/address/(manage)/edit/[addressId]": [

@@ -68,9 +68,10 @@ export function pushRecentlyViewedId(
  * The attributes both writers give `paakd_rv`, so a page load and a click
  * write the same cookie. httpOnly: nothing client-side reads the list — the
  * product page resolves it server-side through `readRecentlyViewed` — so no
- * script needs to read or forge it. Kept a year, like the anonymous id.
+ * script needs to read or forge it. Kept as long as the shop config's
+ * `cookies.recentlyViewedSeconds` (a year, like the anonymous id; B994).
  */
-export function recentlyViewedCookieOptions(): {
+export function recentlyViewedCookieOptions(maxAgeSeconds: number): {
   path: string
   sameSite: 'lax'
   httpOnly: boolean
@@ -82,7 +83,7 @@ export function recentlyViewedCookieOptions(): {
     sameSite: 'lax',
     httpOnly: true,
     secure: process.env.NODE_ENV === 'production',
-    maxAge: 60 * 60 * 24 * 365,
+    maxAge: maxAgeSeconds,
   }
 }
 

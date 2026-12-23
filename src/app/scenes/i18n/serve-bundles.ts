@@ -13,6 +13,7 @@
 import createTranslation from 'next-translate/createTranslation'
 import transCore from 'next-translate/transCore'
 import { vi } from 'vite-plus/test'
+import { cachedPluralRules } from '@paakd/design/intl-cache'
 
 type Bundles = Parameters<typeof transCore>[0]['allNamespaces']
 type BundleState = {
@@ -35,7 +36,7 @@ export async function serveBundles(lang: string, namespaces: Bundles) {
     const t = transCore({
       config: current.config,
       allNamespaces: current.namespaces,
-      pluralRules: new Intl.PluralRules(current.lang),
+      pluralRules: cachedPluralRules(current.lang),
       lang: current.lang,
     })
     const translate = (
