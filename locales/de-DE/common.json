@@ -718,5 +718,10 @@
     "message": "Wir haben unsere {documents} aktualisiert. Wenn du weitermachst, stimmst du der neuesten Fassung zu.",
     "dismiss": "Hinweis schließen",
     "newTab": "(öffnet in einem neuen Tab)"
+  },
+  "ui": {
+    "close": "Schließen",
+    "loading": "Wird geladen",
+    "suggestions": "Vorschläge"
   }
 }

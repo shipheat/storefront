@@ -8,6 +8,7 @@
  */
 export interface GlobalErrorWords {
   title: string
+  body: string
   retry: string
   home: string
   reference: string
@@ -15,6 +16,7 @@ export interface GlobalErrorWords {
 
 const english: GlobalErrorWords = {
   title: 'Something went wrong',
+  body: 'Please try again.',
   retry: 'Try again',
   home: 'Home',
   reference: 'Reference',
@@ -25,12 +27,14 @@ export const globalErrorCopy: Record<string, GlobalErrorWords> = {
   'en-US': english,
   'de-DE': {
     title: 'Etwas ist schiefgelaufen',
+    body: 'Bitte versuche es erneut.',
     retry: 'Erneut versuchen',
     home: 'Startseite',
     reference: 'Referenz',
   },
   'nl-NL': {
     title: 'Er is iets misgegaan',
+    body: 'Probeer het opnieuw.',
     retry: 'Opnieuw proberen',
     home: 'Startpagina',
     reference: 'Referentie',
