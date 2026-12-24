@@ -1,3 +1,85 @@
+## v0.18.4
+
+Changesets:
+- Configure bounded recommendation catalogue recovery after a kiosk or Dune restart, and bound private Dune RPC responses to the search batch budget.
+
+Changed template files:
+- `i18n.json`
+- `instrumentation.ts`
+- `locales/de-DE/common.json`
+- `locales/de-DE/fulfilment.json`
+- `locales/de-DE/payments.json`
+- `locales/de-DE/register.json`
+- `locales/en-GB/common.json`
+- `locales/en-GB/fulfilment.json`
+- `locales/en-GB/payments.json`
+- `locales/en-GB/register.json`
+- `locales/en-US/common.json`
+- `locales/en-US/fulfilment.json`
+- `locales/en-US/payments.json`
+- `locales/en-US/register.json`
+- `locales/nl-NL/common.json`
+- `locales/nl-NL/fulfilment.json`
+- `locales/nl-NL/payments.json`
+- `locales/nl-NL/register.json`
+- `package.json`
+- `patches/next-translate-plugin@3.2.0.patch`
+- `patches/next-translate@3.2.0.patch`
+- `pnpm-lock.yaml`
+- `scripts/browser-source.mjs`
+- `scripts/browser-words.mjs`
+- `src/app/[lang]/layout.tsx`
+- `src/app/[lang]/recommendations/view/route.ts`
+- `src/app/[lang]/search/page.tsx`
+- `src/app/api/ranking-events/route.ts`
+- `src/app/global-error-copy.ts`
+- `src/app/global-error.tsx`
+- `src/app/lib/browser-words.ts`
+- `src/app/lib/catalogue-ranking-context.ts`
+- `src/app/lib/flags.ts`
+- `src/app/lib/runtime-settings.ts`
+- `src/app/lib/utils.ts`
+- `src/app/scenes/account/account-models.ts`
+- `src/app/scenes/account/blocks/order-edit-decision.tsx`
+- `src/app/scenes/account/blocks/tax-correction.tsx`
+- `src/app/scenes/account/entities/address-form.ts`
+- `src/app/scenes/account/entities/entities.ts`
+- `src/app/scenes/account/entities/nl-address-form.ts`
+- `src/app/scenes/account/my-bookings-scene.tsx`
+- `src/app/scenes/auth/passkey/passkey-window.ts`
+- `src/app/scenes/auth/passkey/webauthn.ts`
+- `src/app/scenes/booking/add-service-booking.ts`
+- `src/app/scenes/booking/service-booking.tsx`
+- `src/app/scenes/cart/cart-labels.ts`
+- `src/app/scenes/cart/cart-scene.tsx`
+- `src/app/scenes/cart/voucher-labels.ts`
+- `src/app/scenes/extensions/events.ts`
+- `src/app/scenes/i18n/serve-bundles.ts`
+- `src/app/scenes/navigation/use-header-suggestions.ts`
+- `src/app/scenes/pages/finder-slot.tsx`
+- `src/app/scenes/pages/listing-controls.tsx`
+- `src/app/scenes/pages/listing-slot.tsx`
+- `src/app/scenes/product/add-to-cart.ts`
+- `src/app/scenes/product/buy-box/add-gift-card.ts`
+- `src/app/scenes/product/buy-box/gift-card.tsx`
+- `src/app/scenes/product/buy-box/service.tsx`
+- `src/app/scenes/product/product-scene.tsx`
+- `src/app/scenes/ranking/ranking-cart-attribution.ts`
+- `src/app/scenes/ranking/ranking-event-intake.ts`
+- `src/app/scenes/ranking/ranking-events.ts`
+- `src/app/scenes/ranking/ranking-grid-events.tsx`
+- `src/app/scenes/ranking/ranking-hosted.ts`
+- `src/app/scenes/ranking/ranking-tracker.ts`
+- `src/app/scenes/recommendations/recently-viewed-list.ts`
+- `src/app/scenes/recommendations/recently-viewed.ts`
+- `src/app/scenes/search/load-search.ts`
+- `src/app/scenes/search/search-scene.tsx`
+- `src/lib/csp/policy.ts`
+- `src/proxy.ts`
+- `static-asset-prefix.cjs`
+- `static-asset-prefix.d.cts`
+- `vitest.setup.js`
+
 ## v0.15.4
 
 Changesets:

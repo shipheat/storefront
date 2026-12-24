@@ -185,6 +185,13 @@
       "limitOne": "Deze winkel staat één voucher per bestelling toe.",
       "limitMany": "Deze winkel staat {limit} vouchers per bestelling toe."
     },
+    "field": {
+      "collapsed": "Heb je een kortingscode?",
+      "label": "Kortingscode",
+      "placeholder": "Voer een code in",
+      "apply": "Toepassen",
+      "remove": "{code} verwijderen"
+    },
     "refused": {
       "voucher_limit_reached": "Deze winkel staat {limit} vouchers per bestelling toe. Verwijder er een om een andere te gebruiken.",
       "limit_unknown": "Je winkelwagen bevat al het aantal vouchers dat deze winkel toestaat. Verwijder er een om een andere te gebruiken.",

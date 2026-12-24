@@ -9,6 +9,7 @@
  * `cart-labels.spec.ts` holds every key against the four locale files.
  */
 import type {
+  AvailabilityLabels,
   CartLineLabels,
   CartPageLabels,
   CartSummaryLabels,
@@ -110,6 +111,21 @@ export const editVariantLabels = (
   cancel: t('editVariant.cancel'),
   close: t('editVariant.close'),
   colour: t('editVariant.colour'),
+})
+
+/**
+ * B981: a stock state's words. `t` is the `common` namespace's: these are the
+ * product page's own (`productPage.buyBox.availability`), so the basket's
+ * change-option dialog says "Op voorraad" where the product page does.
+ */
+export const stockLabels = (t: Translate): AvailabilityLabels => ({
+  in_stock: t('productPage.buyBox.availability.in_stock'),
+  low_stock: t('productPage.buyBox.availability.low_stock'),
+  low_stock_count: t('productPage.buyBox.availability.low_stock_count'),
+  coming_soon: t('productPage.buyBox.availability.coming_soon'),
+  sold_out: t('productPage.buyBox.availability.sold_out'),
+  preorder: t('productPage.buyBox.availability.preorder'),
+  notify: t('productPage.buyBox.availability.notify'),
 })
 
 export const freeShippingLabels = (

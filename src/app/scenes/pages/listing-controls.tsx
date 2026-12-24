@@ -12,6 +12,8 @@ import { useTransition, type ReactNode } from 'react'
 import { ClientLink } from '../../../lib/client-link'
 import { useCompare, useCompareLabels } from '../compare/use-compare'
 import { useListingLabels } from '../product/use-listing-labels'
+import { useRankingGridEvents } from '../ranking/ranking-grid-events'
+import { DEFAULT_SORT } from './listing-sort'
 
 /**
  * listing-controls.tsx — `ProductListing` with its URL wired (SF Phase 1,
@@ -76,6 +78,8 @@ export interface ListingControlsProps {
   emptyState?: ReactNode
   /** Drawn under the listing's heading, above its products (SF 24: a shelf). */
   header?: ReactNode
+  rankingRevisionId?: string
+  rankingProductIds?: string[]
 }
 
 export function ListingControls({
@@ -85,6 +89,8 @@ export function ListingControls({
   locale,
   emptyState,
   header,
+  rankingRevisionId,
+  rankingProductIds,
 }: ListingControlsProps) {
   const router = useRouter()
   const pathname = usePathname()
@@ -94,6 +100,17 @@ export function ListingControls({
   const compareLabels = useCompareLabels()
   // B231: the tiles' words, from `common.json` (`listingTile`).
   const listingLabels = useListingLabels()
+  const ranking =
+    rankingRevisionId &&
+    rankingProductIds?.length &&
+    model.sort.value === DEFAULT_SORT.id
+      ? {
+          surface: 'category' as const,
+          revisionId: rankingRevisionId,
+          productIds: rankingProductIds,
+        }
+      : undefined
+  const productClicked = useRankingGridEvents(ranking)
 
   const navigate = (next: ListingQuery, history: 'push' | 'replace') => {
     const href = listingHref(pathname, next) as Route
@@ -112,6 +129,13 @@ export function ListingControls({
       locale={locale}
       linkComponent={ClientLink}
       onCompareChange={ids => compare.change(ids, model.products)}
+      onProductClick={
+        ranking
+          ? id => {
+              if (ranking.productIds.includes(id)) productClicked(id)
+            }
+          : undefined
+      }
       compareSelected={compare.selected}
       onCompareOpen={compare.open}
       compareLabels={compareLabels}

@@ -24,6 +24,7 @@ import { useRouter } from 'next/navigation'
 import * as React from 'react'
 
 import { decimalToMinor, type OrderEditDecisionModel } from '../order-adapters'
+import { cachedNumberFormat } from '@paakd/design/intl-cache'
 
 export interface OrderEditDecisionProps {
   edit: OrderEditDecisionModel
@@ -90,7 +91,7 @@ function PaymentAction({
 function digitsOf(currency: string): number {
   try {
     return (
-      new Intl.NumberFormat('en', {
+      cachedNumberFormat('en', {
         style: 'currency',
         currency,
       }).resolvedOptions().maximumFractionDigits ?? 2
