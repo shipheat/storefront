@@ -10,6 +10,8 @@
  * Browser-only: call it from an event handler, never during render.
  */
 
+import { passkeyWindow } from './passkey-window'
+
 /** The person closed or declined the browser's prompt — not a failure. */
 export class PasskeyCancelled extends Error {
   constructor() {
@@ -27,6 +29,7 @@ interface CredentialsApi {
 }
 
 interface PublicKeyCredentialStatic {
+  getClientCapabilities?: () => Promise<{ relatedOrigins?: boolean }>
   parseCreationOptionsFromJSON?: (_options: JsonObject) => unknown
   parseRequestOptionsFromJSON?: (_options: JsonObject) => unknown
 }
@@ -139,6 +142,36 @@ function answerJson(credential: CredentialLike): string {
   })
 }
 
+// A customer passkey belongs to the shop's permanent address (B1004). On the
+// shop's main address the browser uses it through the related origins file,
+// or, where it cannot, through a window on the permanent address.
+async function perform(
+  container: CredentialsApi,
+  action: 'create' | 'get',
+  rpId: unknown,
+  publicKey: unknown
+) {
+  if (typeof rpId !== 'string' || rpId === location.hostname) {
+    return container[action]({ publicKey })
+  }
+  const support = await staticApi()
+    ?.getClientCapabilities?.()
+    .catch(() => undefined)
+  if (support?.relatedOrigins) {
+    try {
+      return await container[action]({ publicKey })
+    } catch (error) {
+      // A user cancellation must never trigger a second prompt.
+      if (
+        !(error instanceof DOMException) ||
+        !['SecurityError', 'NotSupportedError'].includes(error.name)
+      )
+        throw error
+    }
+  }
+  return passkeyWindow(rpId, action, publicKey)
+}
+
 async function ceremony(
   run: (_container: CredentialsApi) => Promise<unknown>
 ): Promise<string> {
@@ -162,7 +195,12 @@ async function ceremony(
 export function createPasskeyCredential(optionsJson: string): Promise<string> {
   const options = JSON.parse(optionsJson) as JsonObject
   return ceremony(container =>
-    container.create({ publicKey: creationOptions(options) })
+    perform(
+      container,
+      'create',
+      (options.rp as JsonObject)?.id,
+      creationOptions(options)
+    )
   )
 }
 
@@ -170,6 +208,6 @@ export function createPasskeyCredential(optionsJson: string): Promise<string> {
 export function getPasskeyCredential(optionsJson: string): Promise<string> {
   const options = JSON.parse(optionsJson) as JsonObject
   return ceremony(container =>
-    container.get({ publicKey: requestOptions(options) })
+    perform(container, 'get', options.rpId, requestOptions(options))
   )
 }
