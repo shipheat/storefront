@@ -1,13 +1,33 @@
 diff --git a/lib/cjs/AppDirI18nProvider.js b/lib/cjs/AppDirI18nProvider.js
+index f7adb18f8d91f56e696dd19b0a4d7ca03d9d4ed7..f83e3652d14a1f7c79c71bf738b48018be380a5a 100644
 --- a/lib/cjs/AppDirI18nProvider.js
 +++ b/lib/cjs/AppDirI18nProvider.js
-@@ -2,8 +2,20 @@
+@@ -1,9 +1,42 @@
+ "use strict";
  'use client';
  Object.defineProperty(exports, "__esModule", { value: true });
++// paakd (B1000): `b` over `a`, nested objects merged rather than replaced. The
++// same object (a whole namespace the server loaded once) is returned as is.
++function mergeWords(a, b) {
++    if (a === b || !a || typeof a !== 'object' || Array.isArray(a) || !b || typeof b !== 'object' || Array.isArray(b))
++        return b === undefined ? a : b;
++    var out = Object.assign({}, a);
++    for (var key in b)
++        if (Object.prototype.hasOwnProperty.call(b, key))
++            out[key] = mergeWords(a[key], b[key]);
++    return out;
++}
  function AppDirI18nProvider(_a) {
 -    var lang = _a.lang, _b = _a.namespaces, namespaces = _b === void 0 ? {} : _b, config = _a.config, children = _a.children;
 -    globalThis.__NEXT_TRANSLATE__ = { lang: lang, namespaces: namespaces, config: config };
-+    var lang = _a.lang, _b = _a.namespaces, namespaces = _b === void 0 ? {} : _b, config = _a.config, children = _a.children, fallback = _a.fallback;
++    var lang = _a.lang, _b = _a.namespaces, namespaces = _b === void 0 ? {} : _b, config = _a.config, children = _a.children, fallback = _a.fallback, browserOnly = _a.browserOnly;
++    // paakd (B979): a `browserOnly` provider carries only the words the
++    // browser's code reads (apps/checkout/src/app/lib/browser-words.ts). On
++    // the server the segment wrapper that rendered it has already set this
++    // request's words, every one, for its server components: writing these
++    // over them would take words away from what renders after.
++    if (browserOnly && typeof window === 'undefined')
++        return children;
 +    // paakd (B561): every segment's provider sets this one global as it
 +    // renders, and the last one decides the words of what renders after it.
 +    // A segment that gets no `lang` (the root layout, a loading or not-found
@@ -20,19 +40,126 @@ diff --git a/lib/cjs/AppDirI18nProvider.js b/lib/cjs/AppDirI18nProvider.js
 +    if (fallback && previous && locales.indexOf(previous.lang) !== -1)
 +        return children;
 +    var kept = previous && previous.lang === lang && previous.namespaces ? previous.namespaces : {};
-+    globalThis.__NEXT_TRANSLATE__ = { lang: lang, namespaces: Object.assign({}, kept, namespaces), config: config };
++    // paakd (B1000): each provider sends only the words of the code under it
++    // that no provider above it sent, so a language's words are merged key by
++    // key: a page's few `common` words must not replace its layout's.
++    globalThis.__NEXT_TRANSLATE__ = { lang: lang, namespaces: mergeWords(kept, namespaces), config: config };
      return children;
  }
  exports.default = AppDirI18nProvider;
+diff --git a/lib/cjs/loadNamespaces.js b/lib/cjs/loadNamespaces.js
+index 8c6ac6553b371ebee4e3b1d488d96f7d1550bdc3..71416037e88f665e8a00ebfb9622459ff595f7d7 100644
+--- a/lib/cjs/loadNamespaces.js
++++ b/lib/cjs/loadNamespaces.js
+@@ -84,7 +84,7 @@ function loadNamespaces(config) {
+                     defaultLoader = function () { return Promise.resolve({}); };
+                     return [4, Promise.all(namespaces.map(function (ns) {
+                             return typeof conf.loadLocaleFrom === 'function'
+-                                ? conf.loadLocaleFrom(__lang, ns).catch(function () { return ({}); })
++                                ? loadOnce(conf, __lang, ns)
+                                 : defaultLoader(__lang, ns);
+                         }))];
+                 case 2:
+@@ -102,6 +102,38 @@ function loadNamespaces(config) {
+     });
+ }
+ exports.default = loadNamespaces;
++// paakd (B986): in a production server each language's namespace is loaded
++// once per process. Every segment the plugin wraps (each layout, the page,
++// `loading`) loads its namespaces on every request, and each load ran the
++// loader's `import()` of the locale file again, which made Turbopack rebuild
++// that import's map of every locale file: 5% of a product view's CPU. The
++// locale files do not change while a server runs. A failed load is not kept,
++// and the map lives on `globalThis` because Next bundles this module more
++// than once per process.
++var LOADED_KEY = '__NEXT_TRANSLATE_LOADED__';
++function loadOnce(conf, lang, ns) {
++    var load = loadKept(conf, lang, ns);
++    // paakd (Phase 171): a shop's own words over the file's, on the server.
++    // What is kept below is the file; the shop's words are asked for each time.
++    var shop = typeof window === 'undefined' && globalThis.__PAAKD_WORDING__;
++    return shop ? load.then(function (words) { return shop.load(lang, ns, words); }) : load;
++}
++function loadKept(conf, lang, ns) {
++    var keep = typeof window === 'undefined' && process.env.NODE_ENV === 'production';
++    if (!keep)
++        return conf.loadLocaleFrom(lang, ns).catch(function () { return ({}); });
++    var loaded = globalThis[LOADED_KEY] || (globalThis[LOADED_KEY] = new Map());
++    var key = lang + '\u0000' + ns;
++    var known = loaded.get(key);
++    if (known)
++        return known;
++    var load = conf.loadLocaleFrom(lang, ns).catch(function () {
++        loaded.delete(key);
++        return ({});
++    });
++    loaded.set(key, load);
++    return load;
++}
+ function removeTrailingSlash(path) {
+     if (path === void 0) { path = ''; }
+     return path.length > 1 && path.endsWith('/') ? path.slice(0, -1) : path;
+diff --git a/lib/cjs/safePluralRules.js b/lib/cjs/safePluralRules.js
+index 89bff22033c0712449e8f70e54f8450026a3cd32..9f88af4b93c12c97b4486d2c133ad1bb54f12950 100644
+--- a/lib/cjs/safePluralRules.js
++++ b/lib/cjs/safePluralRules.js
+@@ -1,11 +1,26 @@
+ "use strict";
+ Object.defineProperty(exports, "__esModule", { value: true });
++// B990: one Intl.PluralRules per language. getT and createTranslation asked for
++// new rules on every call, once per page and per component; a language's rules
++// never change. A language Intl refuses still gets the default rules. At most
++// 64 are kept, the oldest going first: a code fact, since the language comes
++// from the URL and an odd one must not grow the map.
++var kept = new Map();
+ function safePluralRules(locale) {
++    var key = locale === undefined ? '' : String(locale);
++    var found = kept.get(key);
++    if (found)
++        return found;
++    var rules;
+     try {
+-        return new Intl.PluralRules(locale);
++        rules = new Intl.PluralRules(locale);
+     }
+     catch (_e) {
+-        return new Intl.PluralRules();
++        rules = new Intl.PluralRules();
+     }
++    if (kept.size >= 64)
++        kept.delete(kept.keys().next().value);
++    kept.set(key, rules);
++    return rules;
+ }
+ exports.default = safePluralRules;
 diff --git a/lib/esm/AppDirI18nProvider.js b/lib/esm/AppDirI18nProvider.js
+index f29344b1d4ce730e8e52517d7bd78061c19c6b20..6af3f4fab4b3b35bf755122ade93ae67cf5692cd 100644
 --- a/lib/esm/AppDirI18nProvider.js
 +++ b/lib/esm/AppDirI18nProvider.js
-@@ -1,6 +1,18 @@
+@@ -1,6 +1,39 @@
  'use client';
++// paakd (B1000): `b` over `a`, nested objects merged rather than replaced. The
++// same object (a whole namespace the server loaded once) is returned as is.
++function mergeWords(a, b) {
++    if (a === b || !a || typeof a !== 'object' || Array.isArray(a) || !b || typeof b !== 'object' || Array.isArray(b))
++        return b === undefined ? a : b;
++    var out = Object.assign({}, a);
++    for (var key in b)
++        if (Object.prototype.hasOwnProperty.call(b, key))
++            out[key] = mergeWords(a[key], b[key]);
++    return out;
++}
  export default function AppDirI18nProvider(_a) {
 -    var lang = _a.lang, _b = _a.namespaces, namespaces = _b === void 0 ? {} : _b, config = _a.config, children = _a.children;
 -    globalThis.__NEXT_TRANSLATE__ = { lang: lang, namespaces: namespaces, config: config };
-+    var lang = _a.lang, _b = _a.namespaces, namespaces = _b === void 0 ? {} : _b, config = _a.config, children = _a.children, fallback = _a.fallback;
++    var lang = _a.lang, _b = _a.namespaces, namespaces = _b === void 0 ? {} : _b, config = _a.config, children = _a.children, fallback = _a.fallback, browserOnly = _a.browserOnly;
++    // paakd (B979): a `browserOnly` provider carries only the words the
++    // browser's code reads (apps/checkout/src/app/lib/browser-words.ts). On
++    // the server the segment wrapper that rendered it has already set this
++    // request's words, every one, for its server components: writing these
++    // over them would take words away from what renders after.
++    if (browserOnly && typeof window === 'undefined')
++        return children;
 +    // paakd (B561): every segment's provider sets this one global as it
 +    // renders, and the last one decides the words of what renders after it.
 +    // A segment that gets no `lang` (the root layout, a loading or not-found
@@ -45,21 +172,107 @@ diff --git a/lib/esm/AppDirI18nProvider.js b/lib/esm/AppDirI18nProvider.js
 +    if (fallback && previous && locales.indexOf(previous.lang) !== -1)
 +        return children;
 +    var kept = previous && previous.lang === lang && previous.namespaces ? previous.namespaces : {};
-+    globalThis.__NEXT_TRANSLATE__ = { lang: lang, namespaces: Object.assign({}, kept, namespaces), config: config };
++    // paakd (B1000): each provider sends only the words of the code under it
++    // that no provider above it sent, so a language's words are merged key by
++    // key: a page's few `common` words must not replace its layout's.
++    globalThis.__NEXT_TRANSLATE__ = { lang: lang, namespaces: mergeWords(kept, namespaces), config: config };
      return children;
  }
+diff --git a/lib/esm/loadNamespaces.js b/lib/esm/loadNamespaces.js
+index 96019867b99155a9006e5be4a7875ba5e94d3cb1..247f2845237ae6263a9c6b828a602f1632b6f2ed 100644
+--- a/lib/esm/loadNamespaces.js
++++ b/lib/esm/loadNamespaces.js
+@@ -78,7 +78,7 @@ export default function loadNamespaces(config) {
+                     defaultLoader = function () { return Promise.resolve({}); };
+                     return [4, Promise.all(namespaces.map(function (ns) {
+                             return typeof conf.loadLocaleFrom === 'function'
+-                                ? conf.loadLocaleFrom(__lang, ns).catch(function () { return ({}); })
++                                ? loadOnce(conf, __lang, ns)
+                                 : defaultLoader(__lang, ns);
+                         }))];
+                 case 2:
+@@ -95,6 +95,38 @@ export default function loadNamespaces(config) {
+         });
+     });
+ }
++// paakd (B986): in a production server each language's namespace is loaded
++// once per process. Every segment the plugin wraps (each layout, the page,
++// `loading`) loads its namespaces on every request, and each load ran the
++// loader's `import()` of the locale file again, which made Turbopack rebuild
++// that import's map of every locale file: 5% of a product view's CPU. The
++// locale files do not change while a server runs. A failed load is not kept,
++// and the map lives on `globalThis` because Next bundles this module more
++// than once per process.
++var LOADED_KEY = '__NEXT_TRANSLATE_LOADED__';
++function loadOnce(conf, lang, ns) {
++    var load = loadKept(conf, lang, ns);
++    // paakd (Phase 171): a shop's own words over the file's, on the server.
++    // What is kept below is the file; the shop's words are asked for each time.
++    var shop = typeof window === 'undefined' && globalThis.__PAAKD_WORDING__;
++    return shop ? load.then(function (words) { return shop.load(lang, ns, words); }) : load;
++}
++function loadKept(conf, lang, ns) {
++    var keep = typeof window === 'undefined' && process.env.NODE_ENV === 'production';
++    if (!keep)
++        return conf.loadLocaleFrom(lang, ns).catch(function () { return ({}); });
++    var loaded = globalThis[LOADED_KEY] || (globalThis[LOADED_KEY] = new Map());
++    var key = lang + '\u0000' + ns;
++    var known = loaded.get(key);
++    if (known)
++        return known;
++    var load = conf.loadLocaleFrom(lang, ns).catch(function () {
++        loaded.delete(key);
++        return ({});
++    });
++    loaded.set(key, load);
++    return load;
++}
+ function removeTrailingSlash(path) {
+     if (path === void 0) { path = ''; }
+     return path.length > 1 && path.endsWith('/') ? path.slice(0, -1) : path;
+diff --git a/lib/esm/safePluralRules.js b/lib/esm/safePluralRules.js
+index 2d65a910807b9db6b49b103ceda768b5af74a901..a6c4140286f6f2bf29b0b671c6d978ceec7277e9 100644
+--- a/lib/esm/safePluralRules.js
++++ b/lib/esm/safePluralRules.js
+@@ -1,8 +1,23 @@
++// B990: one Intl.PluralRules per language. getT and createTranslation asked for
++// new rules on every call, once per page and per component; a language's rules
++// never change. A language Intl refuses still gets the default rules. At most
++// 64 are kept, the oldest going first: a code fact, since the language comes
++// from the URL and an odd one must not grow the map.
++var kept = new Map();
+ export default function safePluralRules(locale) {
++    var key = locale === undefined ? '' : String(locale);
++    var found = kept.get(key);
++    if (found)
++        return found;
++    var rules;
+     try {
+-        return new Intl.PluralRules(locale);
++        rules = new Intl.PluralRules(locale);
+     }
+     catch (_e) {
+-        return new Intl.PluralRules();
++        rules = new Intl.PluralRules();
+     }
++    if (kept.size >= 64)
++        kept.delete(kept.keys().next().value);
++    kept.set(key, rules);
++    return rules;
+ }
 diff --git a/package.json b/package.json
+index 6f408c292632db8eebad35214e900725db13b230..8636557724cdd6c0157c7a1d8f7b0ef1888d90f6 100644
 --- a/package.json
 +++ b/package.json
-@@ -95,6 +95,11 @@
-       "types": "./context.d.ts",
+@@ -96,6 +96,11 @@
        "import": "./lib/esm/context.js",
        "require": "./lib/cjs/context.js"
-+    },
+     },
 +    "./transCore": {
 +      "types": "./transCore.d.ts",
 +      "import": "./lib/esm/transCore.js",
 +      "require": "./lib/cjs/transCore.js"
-     },
++    },
      "./createTranslation": {
        "types": "./createTranslation.d.ts",
+       "import": "./lib/esm/createTranslation.js",

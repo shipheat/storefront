@@ -185,6 +185,13 @@
       "limitOne": "Dieser Shop erlaubt einen Gutschein pro Bestellung.",
       "limitMany": "Dieser Shop erlaubt {limit} Gutscheine pro Bestellung."
     },
+    "field": {
+      "collapsed": "Hast du einen Gutscheincode?",
+      "label": "Gutscheincode",
+      "placeholder": "Code eingeben",
+      "apply": "Einlösen",
+      "remove": "{code} entfernen"
+    },
     "refused": {
       "voucher_limit_reached": "Dieser Shop erlaubt {limit} Gutscheine pro Bestellung. Entferne einen, um einen anderen zu nutzen.",
       "limit_unknown": "Dein Warenkorb enthält bereits so viele Gutscheine, wie dieser Shop erlaubt. Entferne einen, um einen anderen zu nutzen.",

@@ -19,6 +19,11 @@ export interface CheckoutPolicyInput {
   sandboxOrigin: string
   /** The shop's assets origin, or ''. */
   assetsOrigin: string
+  /**
+   * Phase 167: the R2 origin of the build files, or ''. Defaults to the
+   * build's `NEXT_PUBLIC_STATIC_ASSET_ORIGIN` ('' when the build had none).
+   */
+  staticOrigin?: string
 }
 
 const hosts = (directive: CspDirective, input: CheckoutPolicyInput): string[] =>
@@ -38,14 +43,16 @@ const join = (...parts: (string | string[])[]) =>
   parts.flat().filter(Boolean).join(' ')
 
 export function checkoutPolicy(input: CheckoutPolicyInput): string {
+  const staticOrigin =
+    input.staticOrigin ?? process.env.NEXT_PUBLIC_STATIC_ASSET_ORIGIN ?? ''
   return [
     "default-src 'self'",
-    `script-src ${join("'self'", `'nonce-${input.nonce}'`, "'strict-dynamic'", input.development ? "'unsafe-eval'" : '', 'https:', hosts('script-src', input))}`,
+    `script-src ${join("'self'", `'nonce-${input.nonce}'`, "'strict-dynamic'", input.development ? "'unsafe-eval'" : '', 'https:', hosts('script-src', input), staticOrigin)}`,
     `frame-src ${join(hosts('frame-src', input))}`,
     `connect-src ${join("'self'", hosts('connect-src', input))}`,
     `img-src ${join("'self'", 'data:', 'blob:', hosts('img-src', input))}`,
-    "style-src 'self' 'unsafe-inline'",
-    "font-src 'self'",
+    `style-src ${join("'self'", "'unsafe-inline'", staticOrigin)}`,
+    `font-src ${join("'self'", staticOrigin)}`,
     "worker-src 'self' blob:",
     "object-src 'none'",
     "base-uri 'none'",

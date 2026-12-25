@@ -53,6 +53,7 @@ import { removeLine, updateLine } from '../cart/line-actions'
 import { useCartModel } from '../cart/use-cart-model'
 import { useStorefrontStore } from '../store/use-storefront-store'
 import { addRecommendedToCart } from './add-recommended-to-cart'
+import { rankingAttributionFor } from '../ranking/ranking-grid-events'
 import { addToCart } from './add-to-cart'
 import { addPreorderToCart, enterRaffle } from './hype-actions'
 import { newCommandId, retryOnce } from '../../lib/action-retry'
@@ -89,6 +90,7 @@ import {
   ProductQuestions,
   type ProductQuestionsProps,
 } from './product-questions'
+import { lineRemoved } from '../extensions/checkout-events'
 import { emitStorefrontEvent } from '../extensions/events'
 import type { StorefrontUIPlan } from '../extensions/ui-plan'
 
@@ -647,6 +649,7 @@ export function ProductScene({
   // carries no command id of the shopper's, so it is not repeated.
   const onAddToCart = (request: AddToCartRequest) => {
     const commandId = newCommandId()
+    const rankingAttribution = rankingAttributionFor(model.id)
     const add =
       model.variants.find(variant => variant.id === request.variantId)
         ?.availability.status === 'preorder' &&
@@ -663,6 +666,7 @@ export function ProductScene({
             variantId: request.variantId,
             quantity: request.quantity,
             commandId,
+            ...(rankingAttribution ? { rankingAttribution } : {}),
           })
         ),
       request
@@ -971,9 +975,19 @@ export function ProductScene({
         open={open}
         onOpenChange={setOpen}
         onQuantityChange={(id, quantity) =>
-          void mini.run(id, () => updateLine(id, quantity))
+          void mini.run(
+            id,
+            () => updateLine(id, quantity),
+            quantity === 0 ? () => lineRemoved(mini.cart, id) : undefined
+          )
         }
-        onRemove={id => void mini.run(id, () => removeLine(id))}
+        onRemove={id =>
+          void mini.run(
+            id,
+            () => removeLine(id),
+            () => lineRemoved(mini.cart, id)
+          )
+        }
         locale={locale}
         cartHref={cartHref}
         checkoutHref={checkoutHref}
