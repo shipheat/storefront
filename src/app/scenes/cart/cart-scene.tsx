@@ -48,6 +48,7 @@ import {
   cartPageLabels,
   cartSummaryLabels,
   editVariantLabels,
+  stockLabels,
   freeShippingLabels,
   savedForLaterLabels,
   shippingEstimatorLabels,
@@ -187,6 +188,7 @@ export function CartScene({
   const router = useRouter()
   // SF 17: the page's own words, its lines' and its totals'.
   const { t: tCart } = useTranslation('cart')
+  const { t: tCommon } = useTranslation('common')
   const savedItems = useSavedItems()
   const [lineMessage, setLineMessage] = useState<string>()
   // SF 2 — the cart as the service last answered it.
@@ -201,12 +203,15 @@ export function CartScene({
     hold: holdStock,
     replace: model.replace,
   })
+  // B1028: what happened to the shopper's money is said first.
   const noticeText =
-    expired || notice === 'session_expired'
-      ? tCart('page.sessionExpired')
-      : notice === 'stock_changed'
-        ? tCart('page.stockChanged')
-        : undefined
+    notice === 'payment_released'
+      ? tCart('page.paymentReleased')
+      : expired || notice === 'session_expired'
+        ? tCart('page.sessionExpired')
+        : notice === 'stock_changed'
+          ? tCart('page.stockChanged')
+          : undefined
   const {
     promoCode: promoMessage,
     giftCard: giftCardMessage,
@@ -505,7 +510,11 @@ export function CartScene({
         labels={cartPageLabels(tCart)}
         {...(noticeText ? { notice: noticeText } : {})}
         savedLabels={savedForLaterLabels(tCart)}
-        editVariantLabels={editVariantLabels(tCart)}
+        editVariantLabels={{
+          ...editVariantLabels(tCart),
+          // B981: the chosen option's stock, in the product page's words.
+          availability: stockLabels(tCommon),
+        }}
         // A booked line's words win over the cart's (SF 6 task 6).
         lineLabels={{
           ...cartLineLabels(tCart),

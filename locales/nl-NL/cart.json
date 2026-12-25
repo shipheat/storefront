@@ -62,7 +62,8 @@
     "checkoutUnavailable": "Afrekenen is tijdelijk niet mogelijk. Je artikelen blijven in je winkelwagen.",
     "checkoutLinkUnavailable": "Afrekenen lukte niet. Je artikelen staan nog in je winkelwagen. Probeer het opnieuw.",
     "sessionExpired": "Je sessie is verlopen, dus we hebben je artikelen en prijzen opnieuw gecontroleerd.",
-    "stockChanged": "We hebben je artikelen opnieuw gecontroleerd: iets in je winkelwagen is niet meer beschikbaar."
+    "stockChanged": "We hebben je artikelen opnieuw gecontroleerd: iets in je winkelwagen is niet meer beschikbaar.",
+    "paymentReleased": "Iets raakte uitverkocht terwijl je betaalde, dus we hebben je bestelling niet geplaatst. We storten je betaling terug; het kan een paar dagen duren voordat je die op je rekening ziet."
   },
   "lineFailed": "Dat is niet gelukt. Probeer het opnieuw.",
   "saved": {

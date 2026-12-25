@@ -3,6 +3,7 @@ import {
   giftCardFailureMessage,
   giftCardNotADenomination,
 } from '../../cart/gift-card-labels'
+import { rankingAttributionFor } from '../../ranking/ranking-grid-events'
 import { addGiftCard } from './add-gift-card'
 import type { BuyBoxAddResult, BuyBoxContext, BuyBoxSlots } from './slots'
 
@@ -34,10 +35,12 @@ export function giftCardBuyBox(context: BuyBoxContext): BuyBoxSlots {
         )
         return
       }
+      const rankingAttribution = rankingAttributionFor(context.model.id)
       context.runAdd(async (): Promise<BuyBoxAddResult> => {
         const result = await addGiftCard({
           variantId: variant.id,
           quantity: request.quantity,
+          ...(rankingAttribution ? { rankingAttribution } : {}),
           recipient: {
             email: recipient.email,
             ...(recipient.name ? { name: recipient.name } : {}),

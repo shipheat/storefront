@@ -18,6 +18,7 @@ import {
 
 import { visitIcsHref } from '../checkout/confirmation-scene-visit'
 import { decimalToMinor } from './order-adapters'
+import { cachedNumberFormat } from '@paakd/design/intl-cache'
 
 /**
  * account-models.ts — the account's downloads, points and appointments, from
@@ -236,7 +237,7 @@ export function toSeries(
       id,
       rule: rule.replace(
         '{count}',
-        new Intl.NumberFormat(locale).format(ordered.length)
+        cachedNumberFormat(locale).format(ordered.length)
       ),
       bookings: ordered,
       status,
