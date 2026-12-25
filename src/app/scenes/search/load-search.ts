@@ -7,6 +7,7 @@ import {
   searchCatalogue,
   searchContent,
   type ActionResult,
+  type CatalogueRankingContext,
   type CatalogueSearch,
   type ContentSearchPage,
   type SearchLanding,
@@ -19,6 +20,7 @@ import type {
   SearchContentHit,
 } from '@paakd/design'
 import type { SourceBatch } from '@paakd/design/cms-page'
+import { catalogueRankingContext } from '@app/lib/catalogue-ranking-context'
 import { defaultSources } from '../pages/resolver'
 import {
   servePlacement,
@@ -70,6 +72,9 @@ const POPULAR_LIMIT = 8
 
 export interface SearchSources {
   products: typeof searchCatalogue
+  rankingContext?: (
+    _locale: string
+  ) => Promise<CatalogueRankingContext | undefined>
   content: typeof searchContent
   popular: typeof listPopularSearches
   tiles: (
@@ -84,6 +89,7 @@ export interface SearchSources {
 
 export const defaultSearchSources: SearchSources = {
   products: searchCatalogue,
+  rankingContext: catalogueRankingContext,
   content: searchContent,
   popular: listPopularSearches,
   tiles: (ids, ctx) => defaultSources.products(ids, ctx),
@@ -102,6 +108,7 @@ export type SearchData =
       contentTotal: number
       didYouMean?: string
       expandedWith: string[]
+      rankingRevisionId?: string
       popular: string[]
       /** SF 24 (W41): the `search_empty` shelf, for a query that found nothing. */
       shelf?: RecommendationShelfModel
@@ -198,20 +205,31 @@ export async function loadSearch(
     }
   }
 
+  const productInput = {
+    query: q,
+    locale: lang,
+    sort: sort.id,
+    size: page * SEARCH_PAGE_SIZE,
+    // A later page, a new order or a filter is the same submitted search.
+    record:
+      page === 1 && !query.sort && Object.keys(query.filters).length === 0,
+    ...rated,
+    facets: [RATING_FACET],
+  }
+  const ranking =
+    sort.id === DEFAULT_SORT.id ? sources.rankingContext?.(lang) : undefined
   const [products, content] = await Promise.all([
     settled<CatalogueSearch>(
-      sources.products({
-        query: q,
-        locale: lang,
-        sort: sort.id,
-        size: page * SEARCH_PAGE_SIZE,
-        // Counted once: a later page, a new order or a filter is the same
-        // search.
-        record:
-          page === 1 && !query.sort && Object.keys(query.filters).length === 0,
-        ...rated,
-        facets: [RATING_FACET],
-      })
+      ranking
+        ? ranking
+            .catch(() => undefined)
+            .then(rankingContext =>
+              sources.products({
+                ...productInput,
+                ...(rankingContext ? { rankingContext } : {}),
+              })
+            )
+        : sources.products(productInput)
     ),
     settled<ContentSearchPage>(
       sources.content({ query: q, locale: lang, size: CONTENT_SIZE })
@@ -279,6 +297,9 @@ export async function loadSearch(
     contentTotal: content.status === 'success' ? content.value.total : 0,
     ...(found?.didYouMean ? { didYouMean: found.didYouMean } : {}),
     expandedWith: found?.expandedWith ?? [],
+    ...(found?.rankingRevisionId
+      ? { rankingRevisionId: found.rankingRevisionId }
+      : {}),
     popular: popular?.status === 'success' ? popular.value : [],
     ...(shelf ? { shelf } : {}),
     failed: products.status !== 'success',

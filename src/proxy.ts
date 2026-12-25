@@ -32,6 +32,10 @@ import {
 } from '@app/scenes/pages/collection-check'
 import { loadAppEnv } from './app-env'
 import {
+  storefrontCookies,
+  type StorefrontCookieLifetimes,
+} from './app/lib/runtime-settings'
+import {
   checkoutCsp,
   extensionPreviewExchange,
   sandboxHostRefusal,
@@ -294,12 +298,15 @@ export async function proxy(request: NextRequest): Promise<NextResponse> {
   if (product?.status === 'unknown')
     response.headers.set('cache-control', 'no-store')
   if (csp) withCheckoutCsp(response, csp)
-  const answered = withAnonymousId(request, response)
+  // B994: both consented cookies live as long as the shop config says; the
+  // config is kept per process, so this costs no Vault read.
+  const lifetimes = await storefrontCookies()
+  const answered = withAnonymousId(request, response, lifetimes)
   // B554: only a product the page will show is a view. A missing one (the 404
   // above) is not, and one the check could not settle is left to the page,
   // whose view beacon records it once it shows the product (B538).
   return product?.status === 'showable'
-    ? withRecentlyViewed(request, answered, product.productId)
+    ? withRecentlyViewed(request, answered, lifetimes, product.productId)
     : answered
 }
 
@@ -668,7 +675,17 @@ export function consentedFlagSubject(request: NextRequest): string {
   return ANONYMOUS_ID_PATTERN.test(id) ? id : ''
 }
 
-export function withAnonymousId(request: NextRequest, response: NextResponse) {
+/** The two consented cookies' lifetimes, from the shop config (B994). */
+export type ConsentedCookieLifetimes = Pick<
+  StorefrontCookieLifetimes,
+  'anonymousIdSeconds' | 'recentlyViewedSeconds'
+>
+
+export function withAnonymousId(
+  request: NextRequest,
+  response: NextResponse,
+  lifetimes: ConsentedCookieLifetimes
+) {
   const existing = request.cookies.get(ANONYMOUS_ID_COOKIE)?.value
   if (!cookiesAllow(name => request.cookies.get(name)?.value, 'analytics')) {
     if (existing !== undefined) response.cookies.delete(ANONYMOUS_ID_COOKIE)
@@ -683,7 +700,7 @@ export function withAnonymousId(request: NextRequest, response: NextResponse) {
     sameSite: 'lax',
     httpOnly: false,
     secure: process.env.NODE_ENV === 'production',
-    maxAge: 60 * 60 * 24 * 365,
+    maxAge: lifetimes.anonymousIdSeconds,
   })
   return response
 }
@@ -737,9 +754,20 @@ const PRODUCT_PAGE_PATTERN = /^\/[^/]+\/(?:p|products)\/([^/]+)\/?$/
 export function withRecentlyViewed(
   request: NextRequest,
   response: NextResponse,
+  lifetimes: ConsentedCookieLifetimes,
   resolvedProductId?: string
 ) {
   if (request.headers.get('Next-Action') || !documentRequest(request)) {
+    return response
+  }
+
+  // B992 (the owner, 2026-12-22): the history is analytics, like the
+  // anonymous id. Without that answer nothing is written, and a list written
+  // before is deleted.
+  if (!cookiesAllow(name => request.cookies.get(name)?.value, 'analytics')) {
+    if (request.cookies.get(RECENTLY_VIEWED_COOKIE) !== undefined) {
+      response.cookies.delete(RECENTLY_VIEWED_COOKIE)
+    }
     return response
   }
 
@@ -762,7 +790,7 @@ export function withRecentlyViewed(
   response.cookies.set(
     RECENTLY_VIEWED_COOKIE,
     next,
-    recentlyViewedCookieOptions()
+    recentlyViewedCookieOptions(lifetimes.recentlyViewedSeconds)
   )
   return response
 }

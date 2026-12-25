@@ -3,11 +3,14 @@ import createTranslation from 'next-translate/createTranslation'
 
 import {
   browseCatalogue,
+  browseFeaturedCategory,
   currentTraceId,
   getCategoryTree,
   listAllCategoryProducts,
   type ActionResult,
   type CatalogueBrowseInput,
+  type CatalogueRankingContext,
+  type FeaturedCategoryInput,
   type CatalogueSearch,
   type CategoryNode,
   type CategoryProductList,
@@ -32,6 +35,7 @@ import {
   type ProductTileModel,
   type RecommendationShelfModel,
 } from '@paakd/design'
+import { catalogueRankingContext } from '@app/lib/catalogue-ranking-context'
 import { ClientLink } from '../../../lib/client-link'
 import {
   servePlacement,
@@ -157,6 +161,12 @@ export interface ListingSources {
   browse: (
     _input: CatalogueBrowseInput
   ) => Promise<ActionResult<CatalogueSearch>>
+  rankingContext?: (
+    _locale: string
+  ) => Promise<CatalogueRankingContext | undefined>
+  featuredCategory?: (
+    _input: FeaturedCategoryInput
+  ) => Promise<ActionResult<CatalogueSearch | null>>
   /** SF 23: the shop's live categories — names for the category facet. */
   categoryTree: () => Promise<CategoryNode[]>
   /**
@@ -249,6 +259,8 @@ export const defaultListingSources: ListingSources = {
   tiles: (ids, ctx) => defaultSources.products(ids, ctx),
   subcategories: categoryChildren,
   browse: input => browseCatalogue(input),
+  rankingContext: catalogueRankingContext,
+  featuredCategory: input => browseFeaturedCategory(input),
   categoryTree: async () => {
     const tree = await getCategoryTree()
     return tree.status === 'success' ? tree.value : []
@@ -270,6 +282,8 @@ export interface ListingData {
   unapplied: Pick<ListingQuery, 'filters' | 'price'>
   /** The products could not be listed; the grid says so. */
   failed: boolean
+  rankingRevisionId?: string
+  rankingProductIds?: string[]
   /** SF 24 (W42): a category's `category_top` shelf, when one was served. */
   shelf?: RecommendationShelfModel
 }
@@ -480,39 +494,44 @@ export function browseInput(
 
 /** `SearchProducts` answers at most 100 hits a call. */
 const INDEX_PAGE = 100
+const RANKING_WINDOW_SIZE = 100
 
 /**
  * The first `wanted` hits of a browse — 100 a call, the calls in parallel —
  * or null when the index could not answer any of them.
  */
 async function readIndex(
-  sources: ListingSources,
+  browse: (
+    _input: CatalogueBrowseInput
+  ) => Promise<ActionResult<CatalogueSearch | null>>,
   input: CatalogueBrowseInput,
   wanted: number
 ): Promise<CatalogueSearch | null> {
-  const calls: Promise<ActionResult<CatalogueSearch>>[] = []
+  const calls: Promise<ActionResult<CatalogueSearch | null>>[] = []
   for (let offset = 0; offset < wanted; offset += INDEX_PAGE) {
     calls.push(
-      sources
-        .browse({
-          ...input,
-          size: Math.min(INDEX_PAGE, wanted - offset),
-          ...(offset > 0 ? { offset } : {}),
-        })
-        .catch((error: unknown): ActionResult<CatalogueSearch> => ({
-          status: 'failed',
-          reason: reasonOf(error),
-        }))
+      browse({
+        ...input,
+        size: Math.min(INDEX_PAGE, wanted - offset),
+        ...(offset > 0 ? { offset } : {}),
+      }).catch((error: unknown): ActionResult<CatalogueSearch> => ({
+        status: 'failed',
+        reason: reasonOf(error),
+      }))
     )
   }
   const answers = await Promise.all(calls)
   const values: CatalogueSearch[] = []
   for (const answer of answers) {
-    if (answer.status !== 'success') return null
+    if (answer.status !== 'success' || !answer.value) return null
     values.push(answer.value)
   }
   const [first] = values
-  if (!first) return null
+  if (
+    !first ||
+    values.some(value => value.rankingRevisionId !== first.rankingRevisionId)
+  )
+    return null
   return { ...first, hits: values.flatMap(value => value.hits) }
 }
 
@@ -738,15 +757,22 @@ async function loadFromIndex(
   narrowing: IndexNarrowing,
   sort: ListingSort,
   sources: ListingSources,
-  ctx: SourceContext
-): Promise<{ model: ListingModel; page: number } | null> {
+  ctx: SourceContext,
+  ranked?: CatalogueSearch
+): Promise<{
+  model: ListingModel
+  page: number
+  rankingRevisionId?: string
+  rankingProductIds?: string[]
+} | null> {
   const asked = Math.max(1, query.page ?? 1)
   const [read, children, offer] = await Promise.all([
-    readIndex(
-      sources,
-      browseInput(subject, narrowing, sort, INDEX_PAGE, ctx.locale),
-      asked * LISTING_PAGE_SIZE
-    ),
+    ranked ??
+      readIndex(
+        sources.browse,
+        browseInput(subject, narrowing, sort, INDEX_PAGE, ctx.locale),
+        asked * LISTING_PAGE_SIZE
+      ),
     subject.kind === 'category'
       ? sources.subcategories(subject.id, ctx).catch(() => [])
       : Promise.resolve([]),
@@ -768,6 +794,16 @@ async function loadFromIndex(
   })
   return {
     page,
+    ...(ranked?.rankingRevisionId
+      ? {
+          rankingRevisionId: ranked.rankingRevisionId,
+          // Keep the original ranking boundary when an indexed hit has no tile.
+          rankingProductIds: hits.slice(0, RANKING_WINDOW_SIZE).flatMap(hit => {
+            const tile = tiles[hit.id]
+            return tile ? [tile.id] : []
+          }),
+        }
+      : {}),
     model: model(subject, {
       products,
       // A product that could not be drawn is not one the shopper can reach.
@@ -832,19 +868,48 @@ async function readListing(
   const sources = options.sources
   const ctx: SourceContext = { locale: options.locale }
   const wanted = findSort(query.sort)
+  const featuredCategory = sources.featuredCategory
+  const askedFor = query.page ?? 1
+  const supportedFeaturedPage =
+    Number.isSafeInteger(askedFor) &&
+    askedFor <= Math.ceil(LISTING_MAX_ROWS / LISTING_PAGE_SIZE)
+  let ranked: CatalogueSearch | null = null
+  if (
+    subject.kind === 'category' &&
+    wanted.id === DEFAULT_SORT.id &&
+    supportedFeaturedPage &&
+    featuredCategory
+  ) {
+    const rankingContext = await sources
+      .rankingContext?.(ctx.locale)
+      .catch(() => undefined)
+    if (rankingContext) {
+      ranked = await readIndex(
+        input =>
+          featuredCategory({
+            ...input,
+            categoryId: subject.id,
+            rankingContext,
+          }),
+        browseInput(subject, narrowing, wanted, INDEX_PAGE, ctx.locale),
+        Math.min(LISTING_MAX_ROWS, askedFor * LISTING_PAGE_SIZE)
+      )
+    }
+  }
 
   // SF 9: the index lists what only it can order or narrow — and a
   // collection, which nothing else lists.
   const byIndex =
     subject.kind === 'collection' || narrows(narrowing) || indexOnly(wanted)
-  if (byIndex) {
+  if (ranked || byIndex) {
     const indexed = await loadFromIndex(
       subject,
       query,
       narrowing,
       wanted,
       sources,
-      ctx
+      ctx,
+      ranked ?? undefined
     )
     if (indexed) {
       if (hasFilters(notIndexed)) {
@@ -859,6 +924,12 @@ async function readListing(
         model: indexed.model,
         applied: { sort: wanted.id, page: indexed.page },
         unapplied: notIndexed,
+        ...(indexed.rankingRevisionId
+          ? {
+              rankingRevisionId: indexed.rankingRevisionId,
+              rankingProductIds: indexed.rankingProductIds,
+            }
+          : {}),
         failed: false,
       }
     }
@@ -904,7 +975,7 @@ async function readListing(
     byIndex
       ? Promise.resolve(null)
       : readIndex(
-          sources,
+          sources.browse,
           browseInput(subject, {}, DEFAULT_SORT, 1, ctx.locale),
           1
         ),
@@ -1064,6 +1135,8 @@ export function ListingSlot({ data, locale }: ListingSlotProps) {
       query={data.query}
       page={data.applied.page}
       locale={locale}
+      rankingRevisionId={data.rankingRevisionId}
+      rankingProductIds={data.rankingProductIds}
       emptyState={emptyState}
       {...(data.shelf
         ? {

@@ -62,7 +62,8 @@
     "checkoutUnavailable": "Die Kasse ist vorübergehend geschlossen. Deine Artikel bleiben im Warenkorb.",
     "checkoutLinkUnavailable": "Wir konnten die Kasse nicht starten. Deine Artikel sind noch im Warenkorb. Bitte versuche es erneut.",
     "sessionExpired": "Deine Sitzung ist abgelaufen, deshalb haben wir deine Artikel und Preise noch einmal geprüft.",
-    "stockChanged": "Wir haben deine Artikel noch einmal geprüft: Etwas in deinem Warenkorb ist nicht mehr verfügbar."
+    "stockChanged": "Wir haben deine Artikel noch einmal geprüft: Etwas in deinem Warenkorb ist nicht mehr verfügbar.",
+    "paymentReleased": "Während du bezahlt hast, war etwas ausverkauft, deshalb haben wir deine Bestellung nicht aufgegeben. Wir erstatten deine Zahlung; es kann ein paar Tage dauern, bis du sie auf deinem Konto siehst."
   },
   "lineFailed": "Das hat nicht geklappt. Bitte versuche es erneut.",
   "saved": {

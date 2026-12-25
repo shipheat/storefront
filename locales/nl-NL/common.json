@@ -718,5 +718,10 @@
     "message": "We hebben onze {documents} bijgewerkt. Als je verdergaat, ga je akkoord met de nieuwste versie.",
     "dismiss": "Deze melding sluiten",
     "newTab": "(opent in een nieuw tabblad)"
+  },
+  "ui": {
+    "close": "Sluiten",
+    "loading": "Laden",
+    "suggestions": "Suggesties"
   }
 }

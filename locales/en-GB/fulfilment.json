@@ -185,6 +185,13 @@
       "limitOne": "This shop allows one voucher per order.",
       "limitMany": "This shop allows {limit} vouchers per order."
     },
+    "field": {
+      "collapsed": "Have a promo code?",
+      "label": "Promo code",
+      "placeholder": "Enter a code",
+      "apply": "Apply",
+      "remove": "Remove {code}"
+    },
     "refused": {
       "voucher_limit_reached": "This shop allows {limit} vouchers per order. Remove one to use another.",
       "limit_unknown": "Your cart already has the most vouchers this shop allows. Remove one to use another.",
