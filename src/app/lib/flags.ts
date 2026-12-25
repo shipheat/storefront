@@ -38,6 +38,13 @@ export const merchantStorefronts = flag<boolean>({
   adapter: adapterFor<boolean>(),
 })
 
+/** Phase 171: the shop's own words. Off, every word is paakd's default. */
+export const storefrontWording = flag<boolean>({
+  key: 'storefront.wording',
+  defaultValue: false,
+  adapter: adapterFor<boolean>(),
+})
+
 export const guestCheckoutEnabled = flag<boolean>({
   key: 'checkout.guest_enabled',
   defaultValue: true,
@@ -47,6 +54,12 @@ export const guestCheckoutEnabled = flag<boolean>({
 export const giftCardPurchase = flag<boolean>({
   key: 'catalog.gift_card_purchase',
   defaultValue: true,
+  adapter: adapterFor<boolean>(),
+})
+
+export const catalogueRankingRules = flag<boolean>({
+  key: 'catalogue.ranking_rules',
+  defaultValue: false,
   adapter: adapterFor<boolean>(),
 })
 
@@ -177,10 +190,12 @@ export const checkoutUIExtensions = flag<boolean>({
 export const storefrontFlags = [
   checkoutEnabled,
   merchantStorefronts,
+  storefrontWording,
   guestCheckoutEnabled,
   checkoutOnePage,
   giftCardPurchase,
   recommendationsServing,
+  catalogueRankingRules,
   accountDownloads,
   accountLoyalty,
   accountBookings,
@@ -204,9 +219,12 @@ export const storefrontFlags = [
 export const storefrontFlagDefaults: Record<string, unknown> = {
   'checkout.enabled': true,
   'storefront.merchant_storefronts': false,
+  // Phase 171: merchant wording ships dark.
+  'storefront.wording': false,
   'checkout.guest_enabled': true,
   'catalog.gift_card_purchase': true,
   'catalog.recommendations_serving': true,
+  'catalogue.ranking_rules': false,
   // B210: the account menu's optional sections, on unless a shop turns one off.
   'storefront.module.downloads': true,
   'storefront.module.loyalty': true,

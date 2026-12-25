@@ -272,6 +272,7 @@
       "shipping_required": "Kies een verzendmethode om door te gaan.",
       "currency_required": "We konden de prijs van deze winkelwagen niet berekenen. Vernieuw de pagina en probeer het opnieuw.",
       "stock_unavailable": "Iets in je winkelwagen is niet meer op voorraad. Pas het aantal aan om door te gaan.",
+      "payment_released": "Iets raakte uitverkocht terwijl je betaalde, dus we hebben je bestelling niet geplaatst. We storten je betaling terug.",
       "payment_required": "Rond de betaalstap af om je bestelling te plaatsen.",
       "payment_amount_mismatch": "Je totaalbedrag is gewijzigd nadat de betaling was geautoriseerd. Bevestig het nieuwe bedrag om door te gaan.",
       "payment_currency_mismatch": "Je betaling is in een andere valuta dan deze winkelwagen. Start de betaling opnieuw.",
@@ -290,6 +291,7 @@
       "requires_action": "Je bank moet deze betaling bevestigen. Volg de instructies om door te gaan.",
       "declined": "Je betaling is geweigerd. Probeer een andere kaart of betaalmethode.",
       "amount_mismatch": "Het geautoriseerde bedrag komt niet meer overeen met je totaal. Start de betaling opnieuw.",
+      "shop_busy": "Het is nu erg druk. Wacht een paar seconden en probeer het opnieuw.",
       "unknown": "We konden je bestelling niet afronden. Probeer het opnieuw."
     },
     "notice": {

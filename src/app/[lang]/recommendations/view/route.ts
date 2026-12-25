@@ -1,6 +1,8 @@
+import { cookiesAllow } from '@paakd/actions/cookie-consent'
 import { recordProductView } from '@paakd/actions'
 import { NextResponse, type NextRequest } from 'next/server'
 import { recommendationsServing } from '@app/lib/flags'
+import { storefrontCookies } from '@app/lib/runtime-settings'
 
 import {
   RECENTLY_VIEWED_COOKIE,
@@ -60,6 +62,14 @@ export async function POST(req: NextRequest): Promise<Response> {
 
   if (await recommendationsServing()) await recordProductView({ productId })
   const response = answer(204)
+  // B992 (the owner, 2026-12-22): the history is analytics. Without that
+  // answer nothing is written, and a list written before is deleted.
+  if (!cookiesAllow(name => req.cookies.get(name)?.value, 'analytics')) {
+    if (req.cookies.get(RECENTLY_VIEWED_COOKIE) !== undefined) {
+      response.cookies.delete(RECENTLY_VIEWED_COOKIE)
+    }
+    return response
+  }
   const history = recentlyViewedAfterView(
     req.cookies.get(RECENTLY_VIEWED_COOKIE)?.value,
     productId
@@ -68,7 +78,10 @@ export async function POST(req: NextRequest): Promise<Response> {
     response.cookies.set(
       RECENTLY_VIEWED_COOKIE,
       history,
-      recentlyViewedCookieOptions()
+      // B994: the shop config's `cookies.recentlyViewedSeconds`.
+      recentlyViewedCookieOptions(
+        (await storefrontCookies()).recentlyViewedSeconds
+      )
     )
   }
   return response

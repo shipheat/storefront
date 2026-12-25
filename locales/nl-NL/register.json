@@ -90,7 +90,8 @@
     "passkey": {
       "title": "Gebruik een passkey",
       "hint": "Log in met je vingerafdruk, gezicht of schermvergrendeling — geen wachtwoord nodig.",
-      "signIn": "Inloggen met een passkey"
+      "signIn": "Inloggen met een passkey",
+      "current": "Een passkey gebruiken die je eerder op deze site hebt bewaard"
     },
     "passkeyUnavailable": "Inloggen met een passkey kan nu niet. Gebruik je wachtwoord.",
     "passkeyFailed": "Met die passkey kon je niet inloggen. Probeer het opnieuw of gebruik je wachtwoord.",

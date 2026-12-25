@@ -272,6 +272,7 @@
       "shipping_required": "Wähle eine Versandart, um fortzufahren.",
       "currency_required": "Wir konnten den Preis für diesen Warenkorb nicht berechnen. Lade die Seite neu und versuche es erneut.",
       "stock_unavailable": "Ein Artikel in deinem Warenkorb ist nicht mehr vorrätig. Passe die Menge an, um fortzufahren.",
+      "payment_released": "Während du bezahlt hast, war etwas ausverkauft, deshalb haben wir deine Bestellung nicht aufgegeben. Wir erstatten deine Zahlung.",
       "payment_required": "Schließe den Zahlungsschritt ab, um deine Bestellung aufzugeben.",
       "payment_amount_mismatch": "Dein Gesamtbetrag hat sich geändert, nachdem die Zahlung autorisiert wurde. Bestätige den neuen Betrag, um fortzufahren.",
       "payment_currency_mismatch": "Deine Zahlung ist in einer anderen Währung als dieser Warenkorb. Starte die Zahlung neu.",
@@ -290,6 +291,7 @@
       "requires_action": "Deine Bank muss diese Zahlung bestätigen. Folge den Anweisungen, um fortzufahren.",
       "declined": "Deine Zahlung wurde abgelehnt. Versuche es mit einer anderen Karte oder Zahlungsart.",
       "amount_mismatch": "Der autorisierte Betrag stimmt nicht mehr mit deinem Gesamtbetrag überein. Starte die Zahlung neu.",
+      "shop_busy": "Gerade ist sehr viel los. Warte ein paar Sekunden und versuche es erneut.",
       "unknown": "Wir konnten deine Bestellung nicht abschließen. Bitte versuche es erneut."
     },
     "notice": {

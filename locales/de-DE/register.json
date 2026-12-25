@@ -90,7 +90,8 @@
     "passkey": {
       "title": "Passkey verwenden",
       "hint": "Melde dich mit Fingerabdruck, Gesicht oder Bildschirmsperre an — ohne Passwort.",
-      "signIn": "Mit Passkey anmelden"
+      "signIn": "Mit Passkey anmelden",
+      "current": "Einen Passkey verwenden, den du früher auf dieser Seite gespeichert hast"
     },
     "passkeyUnavailable": "Die Anmeldung mit Passkey ist gerade nicht verfügbar. Verwende dein Passwort.",
     "passkeyFailed": "Mit diesem Passkey konntest du dich nicht anmelden. Versuche es erneut oder verwende dein Passwort.",
