@@ -15,6 +15,7 @@ vi.mock('@paakd/storefront', async importOriginal => ({
 
 beforeEach(() => {
   process.env.PAAKD_API_URL = 'https://api.paakd.com'
+  process.env.PAAKD_STOREFRONT_URL = 'https://merchant.example'
   process.env.PAAKD_HOSTED_URL = 'https://salon.paakd.com'
   process.env.PAAKD_STOREFRONT_KEY = storefrontKey
   process.env.SESSION_SECRET = 'x'.repeat(32)
@@ -92,4 +93,15 @@ it('keeps the session for retry when token revocation fails', async () => {
     'Uitloggen is nu niet gelukt. Probeer het zo nog eens.'
   )
   expect(response.cookies.get('heatse')).toBeUndefined()
+})
+
+it('sends the shopper back to the public address, not the server bind address', async () => {
+  const response = await GET(
+    new NextRequest('https://0.0.0.0:3000/nl/sign-out'),
+    { params: Promise.resolve({ lang: 'nl' }) }
+  )
+  const destination = new URL(response.headers.get('location')!)
+  expect(destination.searchParams.get('post_logout_redirect_uri')).toBe(
+    'https://merchant.example/nl'
+  )
 })

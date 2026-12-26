@@ -7,6 +7,7 @@ import {
   type CheckoutEventV1,
   type StorefrontEventName,
 } from '@paakd/checkout-extension'
+import { cachedNumberFormat } from '@paakd/design/intl-cache'
 
 /**
  * events.ts — the checkout's event bus (Phase 131, design §4).
@@ -113,7 +114,7 @@ export function resetCheckoutEvents(): void {
 export function currencyExponent(currency: string): number {
   try {
     return (
-      new Intl.NumberFormat('en', {
+      cachedNumberFormat('en', {
         style: 'currency',
         currency,
       }).resolvedOptions().maximumFractionDigits ?? 2
@@ -152,6 +153,7 @@ export interface EventLine {
   quantity: number
   unitPrice: Money
   lineTotal: Money
+  kind?: 'booking'
 }
 
 export interface EventTotals {
@@ -228,6 +230,7 @@ export function buildCheckoutEvent(
         quantity: line.quantity,
         unitPrice: money(line.unitPrice),
         total: money(line.lineTotal),
+        ...(line.kind ? { kind: line.kind } : {}),
       })),
     ...(context.delivery ? { delivery: context.delivery } : {}),
     ...(context.provider
@@ -244,6 +247,7 @@ export interface StorefrontEventContext {
   product?: { id: string; variantId?: string; title?: string }
   collection?: { id: string; title: string }
   search?: { query: string }
+  alert?: CheckoutEventV1['alert']
   lines?: EventLine[]
   totals?: EventTotals
 }
@@ -295,6 +299,7 @@ export function buildStorefrontEvent(
     ...(context.search
       ? { search: { query: context.search.query.slice(0, 100) } }
       : {}),
+    ...(context.alert ? { alert: context.alert } : {}),
   }
 }
 

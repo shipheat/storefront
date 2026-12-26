@@ -272,6 +272,7 @@
       "shipping_required": "Choose a delivery method to continue.",
       "currency_required": "We could not price this cart. Refresh and try again.",
       "stock_unavailable": "Something in your cart is no longer in stock. Adjust the quantity to continue.",
+      "payment_released": "Something sold out while you were paying, so we have not placed your order. We are returning your payment.",
       "payment_required": "Complete the payment step to place your order.",
       "payment_amount_mismatch": "Your total changed after payment was authorised. Confirm the new amount to continue.",
       "payment_currency_mismatch": "Your payment is in a different currency to this cart. Start the payment again.",
@@ -290,6 +291,7 @@
       "requires_action": "Your bank needs to confirm this payment. Follow the prompt to continue.",
       "declined": "Your payment was declined. Try another card or payment method.",
       "amount_mismatch": "The amount authorised no longer matches your total. Start the payment again.",
+      "shop_busy": "We’re very busy right now. Wait a few seconds and try again.",
       "unknown": "We could not complete your order. Please try again."
     },
     "notice": {

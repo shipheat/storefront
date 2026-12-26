@@ -40,10 +40,14 @@ export interface UseCartModel {
   pending: string[]
   /** The last refusal, per key. */
   messages: Record<string, string>
-  /** Runs an edit under `key`; false when the key was already busy. */
+  /**
+   * Runs an edit under `key`; false when the key was already busy.
+   * `accepted` is told when the server took the edit.
+   */
   run: (
     _key: string,
-    _edit: () => Promise<CartLineActionResult>
+    _edit: () => Promise<CartLineActionResult>,
+    _accepted?: () => void
   ) => Promise<boolean>
   /** Puts a cart in place without an edit (an add answered with it). */
   replace: (_cart: CartModel, _itemCount: number) => void
@@ -75,7 +79,11 @@ export function useCartModel(
   const busy = React.useRef(new Set<string>())
 
   const run = React.useCallback(
-    async (key: string, edit: () => Promise<CartLineActionResult>) => {
+    async (
+      key: string,
+      edit: () => Promise<CartLineActionResult>,
+      accepted?: () => void
+    ) => {
       if (busy.current.has(key)) return false
       busy.current.add(key)
       setPending(Array.from(busy.current))
@@ -88,6 +96,7 @@ export function useCartModel(
       busy.current.delete(key)
       setPending(Array.from(busy.current))
       if (answer.ok) {
+        accepted?.()
         api.getState().replaceCart(answer.cart, answer.itemCount)
         setMessages(current => {
           const { [key]: _cleared, ...rest } = current

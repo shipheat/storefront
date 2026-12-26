@@ -90,7 +90,8 @@
     "passkey": {
       "title": "Use a passkey",
       "hint": "Sign in with your fingerprint, face or screen lock — no password to type.",
-      "signIn": "Sign in with a passkey"
+      "signIn": "Sign in with a passkey",
+      "current": "Use a passkey you saved on this site before"
     },
     "passkeyUnavailable": "Passkey sign-in is not available just now. Use your password.",
     "passkeyFailed": "That passkey could not sign you in. Try again or use your password.",

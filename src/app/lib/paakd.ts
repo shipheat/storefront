@@ -184,24 +184,42 @@ export async function openSession(
   }
 }
 
-/** Only a verified hosted return may mint this short-lived receipt proof. */
-export async function sealReceipt(orderId: string): Promise<string> {
+/**
+ * Only a verified hosted return may mint this short-lived receipt proof. It
+ * carries the order's number as well as its id: the number is what the shopper
+ * quotes and what every other page shows (B1040).
+ */
+export async function sealReceipt(
+  orderId: string,
+  orderNumber = ''
+): Promise<string> {
   return sealData(
-    { orderId },
+    { orderId, orderNumber },
     { password: paakd().env.sessionSecret, ttl: 86400 }
   )
 }
 
+export interface ReceiptProof {
+  orderId: string
+  /** Empty for a proof sealed before the number was kept. */
+  orderNumber: string
+}
+
 export async function openReceipt(
   value: string | undefined
-): Promise<string | null> {
+): Promise<ReceiptProof | null> {
   if (!value) return null
   try {
-    const proof = await unsealData<{ orderId?: string }>(value, {
-      password: paakd().env.sessionSecret,
-    })
+    const proof = await unsealData<{ orderId?: string; orderNumber?: unknown }>(
+      value,
+      { password: paakd().env.sessionSecret }
+    )
     return proof.orderId && /^ord_[0-9a-hjkmnp-tv-z]{26}$/.test(proof.orderId)
-      ? proof.orderId
+      ? {
+          orderId: proof.orderId,
+          orderNumber:
+            typeof proof.orderNumber === 'string' ? proof.orderNumber : '',
+        }
       : null
   } catch {
     return null
@@ -260,7 +278,12 @@ export async function beginHostedAuth(
         : marketing
           ? 'marketing'
           : 'declined'
-  const redirectUri = new URL(`/${lang}/auth/return`, request.url).toString()
+  // The public address, never the request's: behind a proxy a standalone
+  // server sees its own bind address (https://0.0.0.0:3000).
+  const redirectUri = new URL(
+    `/${lang}/auth/return`,
+    storefrontOrigin()
+  ).toString()
   const next = localReturn(new URL(request.url).searchParams.get('next'), lang)
   const started = await startSignIn({
     hostedUrl: env.hostedUrl,

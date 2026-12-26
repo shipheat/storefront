@@ -364,6 +364,7 @@ export default async function ProductPage({
         ? loadServiceBooking({
             productId,
             variants: model.variants,
+            productTitle: model.title,
             ...(defaultVariant ? { defaultVariantId: defaultVariant.id } : {}),
             now,
             ...(rebook ? { rebook } : {}),

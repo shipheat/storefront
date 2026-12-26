@@ -66,7 +66,15 @@ export function scopeTranslationsPerRequest(storage: RequestStorage): void {
       typeof namespaces !== 'object'
     )
       return value
-    const known = { ...loaded.get(lang), ...(namespaces as object) }
+    // Phase 171: a shop's words may have changed since they were kept.
+    const kept = Object.fromEntries(
+      Object.entries(loaded.get(lang) ?? {}).map(([namespace, words]) => [
+        namespace,
+        globalThis.__PAAKD_WORDING__?.sync(lang, namespace, words as object) ??
+          words,
+      ])
+    )
+    const known = { ...kept, ...(namespaces as object) }
     loaded.set(lang, known)
     return { ...(value as object), namespaces: known }
   }

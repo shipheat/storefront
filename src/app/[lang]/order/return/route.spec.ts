@@ -2,6 +2,7 @@
 import { NextRequest } from 'next/server'
 import { beforeEach, describe, expect, it, vi } from 'vitest'
 import { GET } from './route'
+import { openReceipt } from '../../../lib/paakd'
 
 const orderId = 'ord_01hzy8w6c3f4g5h6j7k8m9n0pt'
 const cartId = 'bsk_01hzy8w6c3f4g5h6j7k8m9n0pt'
@@ -19,7 +20,9 @@ beforeEach(() => {
   process.env.PAAKD_HOSTED_URL = 'https://salon.paakd.com'
   process.env.PAAKD_STOREFRONT_KEY = 'sf_test_example'
   process.env.SESSION_SECRET = 'x'.repeat(32)
-  getPlacedOrder.mockReset().mockResolvedValue({ order: { id: orderId } })
+  getPlacedOrder
+    .mockReset()
+    .mockResolvedValue({ order: { id: orderId, orderNumber: 'ORDR6T84VGCKN' } })
 })
 
 describe('hosted checkout return', () => {
@@ -57,6 +60,19 @@ describe('hosted checkout return', () => {
         },
       }
     )
+  })
+
+  it('keeps the order number in the receipt proof, for the page to show (B1040)', async () => {
+    const response = await GET(
+      new NextRequest(
+        `https://merchant.example/nl-NL/order/return?order=${orderId}`,
+        { headers: { cookie: `heatca=${cartId}` } }
+      ),
+      { params: Promise.resolve({ lang: 'nl-NL' }) }
+    )
+    expect(
+      await openReceipt(response.cookies.get('paakd_order_receipt')?.value)
+    ).toEqual({ orderId, orderNumber: 'ORDR6T84VGCKN' })
   })
 
   it('rejects a missing or duplicate order without clearing the basket', async () => {

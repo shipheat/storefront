@@ -27,6 +27,8 @@ import {
 import { accountBookings } from '@app/lib/flags'
 import type { CartModel } from '@paakd/design'
 import { toCartModel, type WireCart } from '../cart/adapters'
+import type { RankingAttribution } from '../ranking/ranking-events'
+import { scheduleConfirmedRankingAdd } from '../ranking/ranking-cart-attribution'
 import { requestLang } from '../../lib/request-lang'
 
 export type AddServiceBookingResult =
@@ -53,12 +55,14 @@ export type AddServiceBookingResult =
     }
 
 export interface AddServiceBookingInput extends AddBookingToCartInput {
+  rankingAttribution?: RankingAttribution
   /** The booked line whose hold lapsed, which this time replaces. */
   replacesLineItemId?: string
 }
 
 export async function addServiceBooking({
   replacesLineItemId,
+  rankingAttribution,
   ...input
 }: AddServiceBookingInput): Promise<AddServiceBookingResult> {
   try {
@@ -73,6 +77,15 @@ export async function addServiceBooking({
       ? (wire.items?.find(item => item.id === result.line?.lineItemId)
           ?.quantity ?? 0)
       : 0
+    if (!replacesLineItemId && rankingAttribution && result.line) {
+      const bookedLine = cart.lines.find(
+        line => line.id === result.line?.lineItemId
+      )
+      if (bookedLine)
+        scheduleConfirmedRankingAdd(rankingAttribution, input.variantId, [
+          bookedLine,
+        ])
+    }
     return {
       ok: true,
       cart,

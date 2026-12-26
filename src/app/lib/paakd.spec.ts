@@ -33,8 +33,17 @@ it('opens only a sealed receipt proof with a canonical order id', async () => {
   process.env.PAAKD_STOREFRONT_KEY = 'sf_test_example'
   process.env.SESSION_SECRET = 'x'.repeat(32)
   const orderId = 'ord_01hzy8w6c3f4g5h6j7k8m9n0pt'
-  const proof = await sealReceipt(orderId)
-  expect(await openReceipt(proof)).toBe(orderId)
+  const proof = await sealReceipt(orderId, 'ORDR6T84VGCKN')
+  // B1040: the proof carries the number the shopper quotes, not only the id.
+  expect(await openReceipt(proof)).toEqual({
+    orderId,
+    orderNumber: 'ORDR6T84VGCKN',
+  })
+  // A proof sealed before the number was kept still opens, with none.
+  expect(await openReceipt(await sealReceipt(orderId))).toEqual({
+    orderId,
+    orderNumber: '',
+  })
   const middle = Math.floor(proof.length / 2)
   const tampered = `${proof.slice(0, middle)}${proof[middle] === 'a' ? 'b' : 'a'}${proof.slice(middle + 1)}`
   expect(await openReceipt(tampered)).toBeNull()

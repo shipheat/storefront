@@ -23,6 +23,9 @@
     "partially_fulfilled": "Deels verzonden",
     "fulfilled": "Verzonden",
     "returned": "Geretourneerd",
+    "appointmentHeld": "Gereserveerd",
+    "appointmentConfirmed": "Bevestigd",
+    "appointmentNoShow": "Niet verschenen",
     "cancellationRequested": "Annulering aangevraagd",
     "arriving": "Verwacht {window}",
     "delivered": "Bezorgd op {date}"

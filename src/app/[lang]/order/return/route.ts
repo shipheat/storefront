@@ -32,6 +32,7 @@ export async function GET(
       : jsonId('cart', remembered)
   const validOrder = Boolean(order && ORDER_ID.test(order))
   let proved = false
+  let orderNumber = ''
   if (validOrder && cartId) {
     try {
       const placed = await paakd().client.cart.getPlacedOrder(
@@ -46,6 +47,7 @@ export async function GET(
         }
       )
       proved = placed.order?.id === order
+      orderNumber = placed.order?.orderNumber ?? ''
     } catch {
       // A failed proof never clears a live basket or claims an order succeeded.
     }
@@ -60,13 +62,17 @@ export async function GET(
   const response = NextResponse.redirect(url, 303)
   response.headers.set('cache-control', 'no-store')
   if (proved) {
-    response.cookies.set(RECEIPT_COOKIE, await sealReceipt(order!), {
-      path: '/',
-      httpOnly: true,
-      secure: url.protocol === 'https:',
-      sameSite: 'lax',
-      maxAge: 86400,
-    })
+    response.cookies.set(
+      RECEIPT_COOKIE,
+      await sealReceipt(order!, orderNumber),
+      {
+        path: '/',
+        httpOnly: true,
+        secure: url.protocol === 'https:',
+        sameSite: 'lax',
+        maxAge: 86400,
+      }
+    )
     response.cookies.set('heatca', '', {
       path: '/',
       httpOnly: true,

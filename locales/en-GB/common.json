@@ -718,5 +718,10 @@
     "message": "We've updated our {documents}. By continuing, you agree to the latest version.",
     "dismiss": "Close this notice",
     "newTab": "(opens in a new tab)"
+  },
+  "ui": {
+    "close": "Close",
+    "loading": "Loading",
+    "suggestions": "Suggestions"
   }
 }

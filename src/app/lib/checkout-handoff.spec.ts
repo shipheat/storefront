@@ -108,6 +108,49 @@ describe('merchant basket handoff', () => {
     )
   })
 
+  it('logs why the hand-off failed, with the message and the code', async () => {
+    const log = vi.spyOn(console, 'error').mockImplementation(() => {})
+    checkoutLink.mockRejectedValue(
+      Object.assign(new Error('checkout link origin does not match'), {
+        code: 'failed_precondition',
+      })
+    )
+    await expect(checkoutHandoff('nl-NL')).rejects.toThrow(
+      'REDIRECT:/nl-NL/cart?checkout=unavailable'
+    )
+    expect(log).toHaveBeenCalledWith(
+      '[checkout-handoff] could not start hosted checkout',
+      {
+        message: 'checkout link origin does not match',
+        code: 'failed_precondition',
+      }
+    )
+    log.mockRestore()
+  })
+
+  it('never logs the shopper token or the basket id', async () => {
+    const log = vi.spyOn(console, 'error').mockImplementation(() => {})
+    readCookie.mockImplementation((name: string) =>
+      name === 'heatca'
+        ? { value: cartId }
+        : name === 'heatse'
+          ? { value: 'sealed-session' }
+          : undefined
+    )
+    openSession.mockResolvedValue({ accessToken: { token: 'customer-token' } })
+    checkoutLink.mockRejectedValue(
+      new Error(`refused customer-token for ${cartId}`)
+    )
+    await expect(checkoutHandoff('nl-NL')).rejects.toThrow(
+      'REDIRECT:/nl-NL/cart?checkout=unavailable'
+    )
+    const logged = JSON.stringify(log.mock.calls)
+    expect(logged).not.toContain('customer-token')
+    expect(logged).not.toContain(cartId)
+    expect(logged).toContain('[redacted]')
+    log.mockRestore()
+  })
+
   it('refuses checkout when the canonical merchant origin is missing', async () => {
     delete process.env.PAAKD_STOREFRONT_URL
     await expect(checkoutHandoff('nl-NL')).rejects.toThrow(

@@ -33,6 +33,7 @@ async function request(state = 'state123', flow = true, lang = 'nl') {
 
 beforeEach(() => {
   process.env.PAAKD_API_URL = 'https://api.paakd.com'
+  process.env.PAAKD_STOREFRONT_URL = 'https://merchant.example'
   process.env.PAAKD_HOSTED_URL = 'https://salon.paakd.com'
   process.env.PAAKD_STOREFRONT_KEY = 'sf_test_example'
   process.env.PAAKD_COUNTRY_REGION = 'NL'
@@ -146,5 +147,36 @@ describe('hosted authorization return', () => {
     })
     expect(response.status).toBe(404)
     expect(finishSignIn).not.toHaveBeenCalled()
+  })
+
+  it('accepts the return when the server sees its own bind address', async () => {
+    const sealed = await sealData(
+      {
+        state: 'state123',
+        verifier: 'verifier123',
+        next: '/nl/p/argan',
+        redirectUri,
+      },
+      { password: secret, ttl: 600 }
+    )
+    const response = await GET(
+      new NextRequest(
+        'https://0.0.0.0:3000/nl/auth/return?code=code123&state=state123',
+        { headers: { cookie: `paakd_auth_flow=${sealed}` } }
+      ),
+      { params: Promise.resolve({ lang: 'nl' }) }
+    )
+    expect(response.status).toBe(302)
+    expect(response.headers.get('location')).toBe(
+      'https://merchant.example/nl/p/argan'
+    )
+    expect(finishSignIn).toHaveBeenCalledWith(
+      expect.objectContaining({
+        redirectUri,
+        requestContext: expect.objectContaining({
+          originalHost: 'merchant.example',
+        }),
+      })
+    )
   })
 })

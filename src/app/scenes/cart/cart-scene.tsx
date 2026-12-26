@@ -19,7 +19,7 @@ import type {
 } from '@paakd/actions'
 import { useRouter } from 'next/navigation'
 import useTranslation from 'next-translate/useTranslation'
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 
 import type { BookedLineLabels } from '../booking/booked-line-labels'
 import { useAccess } from '../session/access'
@@ -48,6 +48,7 @@ import {
   cartPageLabels,
   cartSummaryLabels,
   editVariantLabels,
+  stockLabels,
   freeShippingLabels,
   savedForLaterLabels,
   shippingEstimatorLabels,
@@ -64,6 +65,7 @@ import {
   setRecipient,
   updateLine,
 } from './line-actions'
+import { alertShown, lineRemoved } from '../extensions/checkout-events'
 import { changeCartLineVariant, lineVariantOptions } from './line-options'
 import { useCartModel } from './use-cart-model'
 import type { CartSceneNotice } from './stock-notice'
@@ -187,6 +189,7 @@ export function CartScene({
   const router = useRouter()
   // SF 17: the page's own words, its lines' and its totals'.
   const { t: tCart } = useTranslation('cart')
+  const { t: tCommon } = useTranslation('common')
   const savedItems = useSavedItems()
   const [lineMessage, setLineMessage] = useState<string>()
   // SF 2 — the cart as the service last answered it.
@@ -201,12 +204,18 @@ export function CartScene({
     hold: holdStock,
     replace: model.replace,
   })
+  useEffect(() => {
+    if (notice === 'stock_changed') alertShown('stock_changed', 'cart')
+  }, [notice])
+  // B1028: what happened to the shopper's money is said first.
   const noticeText =
-    expired || notice === 'session_expired'
-      ? tCart('page.sessionExpired')
-      : notice === 'stock_changed'
-        ? tCart('page.stockChanged')
-        : undefined
+    notice === 'payment_released'
+      ? tCart('page.paymentReleased')
+      : expired || notice === 'session_expired'
+        ? tCart('page.sessionExpired')
+        : notice === 'stock_changed'
+          ? tCart('page.stockChanged')
+          : undefined
   const {
     promoCode: promoMessage,
     giftCard: giftCardMessage,
@@ -233,8 +242,10 @@ export function CartScene({
     setLineMessage(undefined)
     try {
       const answer = await saveCartLineForLater(lineId)
-      if (answer.ok) router.refresh()
-      else setLineMessage(answer.message)
+      if (answer.ok) {
+        lineRemoved(model.cart, lineId)
+        router.refresh()
+      } else setLineMessage(answer.message)
     } catch {
       setLineMessage(tCart('lineFailed'))
     }
@@ -505,7 +516,11 @@ export function CartScene({
         labels={cartPageLabels(tCart)}
         {...(noticeText ? { notice: noticeText } : {})}
         savedLabels={savedForLaterLabels(tCart)}
-        editVariantLabels={editVariantLabels(tCart)}
+        editVariantLabels={{
+          ...editVariantLabels(tCart),
+          // B981: the chosen option's stock, in the product page's words.
+          availability: stockLabels(tCommon),
+        }}
         // A booked line's words win over the cart's (SF 6 task 6).
         lineLabels={{
           ...cartLineLabels(tCart),
@@ -536,9 +551,19 @@ export function CartScene({
         }}
         // SF 2 — line edits and promo codes.
         onQuantityChange={(lineId, quantity) =>
-          void model.run(lineId, () => updateLine(lineId, quantity))
+          void model.run(
+            lineId,
+            () => updateLine(lineId, quantity),
+            quantity === 0 ? () => lineRemoved(model.cart, lineId) : undefined
+          )
         }
-        onRemove={lineId => void model.run(lineId, () => removeLine(lineId))}
+        onRemove={lineId =>
+          void model.run(
+            lineId,
+            () => removeLine(lineId),
+            () => lineRemoved(model.cart, lineId)
+          )
+        }
         // SF 6 task 4 — who a gift card is for, and the day it is sent.
         onGiftRecipientChange={(lineId, recipient) =>
           void model.run(lineId, async () => {

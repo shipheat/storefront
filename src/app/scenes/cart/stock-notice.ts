@@ -6,17 +6,24 @@
  *   let go and the cart was checked again.
  * - `stock_changed`: the checkout's re-check found a line it can no longer
  *   sell (on entry, or just before a payment would have started).
+ * - `payment_released`: it sold out while the shopper was paying; no order was
+ *   placed and the money is being returned (B1028).
  */
 
 import type { Route } from 'next'
 
-export type CartSceneNotice = 'session_expired' | 'stock_changed'
+export type CartSceneNotice =
+  | 'session_expired'
+  | 'stock_changed'
+  | 'payment_released'
 
 export const CART_NOTICE_PARAM = 'notice'
 
 /** The notice a query value names, or none. */
 export function cartNoticeOf(value: unknown): CartSceneNotice | undefined {
-  return value === 'session_expired' || value === 'stock_changed'
+  return value === 'session_expired' ||
+    value === 'stock_changed' ||
+    value === 'payment_released'
     ? value
     : undefined
 }

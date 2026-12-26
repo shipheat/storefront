@@ -32,6 +32,8 @@ import * as React from 'react'
 
 import { joinWaitlist, searchAvailability as searchSlots } from './actions'
 import { FIRST_WINDOW_DAYS } from './booking-window'
+import { rankingAttributionFor } from '../ranking/ranking-grid-events'
+import { bookingAdded } from '../extensions/checkout-events'
 import { addServiceBooking } from './add-service-booking'
 import {
   REPEAT_OPTIONS,
@@ -50,6 +52,7 @@ import {
   type ServiceBookingLoad,
   type ServiceBookingSeed,
 } from './load-service-booking'
+import { cachedDateTimeFormat } from '@paakd/design/intl-cache'
 
 /**
  * service-booking.tsx — a service's buy box (SF 6 task 5): option →
@@ -66,6 +69,7 @@ import {
  */
 
 export interface ServiceBookingProps {
+  productId?: string
   booking: ServiceBookingLoad
   locale: string
   /** The page's write-through: the mini-cart and the header's count. */
@@ -97,6 +101,7 @@ interface Visit {
 }
 
 export function ServiceBooking({
+  productId,
   booking,
   locale,
   onCartChanged,
@@ -113,6 +118,7 @@ export function ServiceBooking({
   return (
     <ServiceBookingFlow
       seed={booking.seed}
+      {...(productId ? { productId } : {})}
       locale={locale}
       onCartChanged={onCartChanged}
       signInHref={signInHref}
@@ -122,6 +128,7 @@ export function ServiceBooking({
 
 function ServiceBookingFlow({
   seed,
+  productId,
   locale,
   onCartChanged,
   signInHref,
@@ -340,6 +347,8 @@ function ServiceBookingFlow({
     if (!request || !offering) return
     setNotice(null)
     const partySize = request.partySize ?? 1
+    const rankingAttribution =
+      productId && !rebook ? rankingAttributionFor(productId) : undefined
     const result = await addServiceBooking({
       variantId: offering.variantId,
       booking: {
@@ -350,6 +359,7 @@ function ServiceBookingFlow({
         ...(repeat ? { recurrence: repeat.rule } : {}),
       },
       ...(rebook ? { replacesLineItemId: rebook.lineItemId } : {}),
+      ...(rankingAttribution ? { rankingAttribution } : {}),
     }).catch(() => ({ ok: false as const, reason: 'failed' as const }))
     if (!result.ok) {
       if (result.reason === 'slot_gone') {
@@ -370,6 +380,9 @@ function ServiceBookingFlow({
       return
     }
     onCartChanged(result.cart, result.itemCount)
+    // A new time that replaced a lapsed line added nothing to the cart.
+    if (result.line && result.replaced !== true)
+      bookingAdded(result.cart, result.line.lineItemId)
     if (rebook) {
       setRebook(undefined)
       if (result.replaced === false) setNotice({ kind: 'rebookKept' })
@@ -509,6 +522,9 @@ function ServiceBookingFlow({
             const offering = offeringOf(chainedId)
             if (!last || !offering) return false
             setNotice(null)
+            const rankingAttribution = productId
+              ? rankingAttributionFor(productId)
+              : undefined
             const result = await addServiceBooking({
               variantId: offering.variantId,
               booking: {
@@ -517,6 +533,7 @@ function ServiceBookingFlow({
                 appointmentId: last.appointmentId,
                 partySize: visit.partySize,
               },
+              ...(rankingAttribution ? { rankingAttribution } : {}),
             }).catch(() => ({ ok: false as const, reason: 'failed' as const }))
             if (!result.ok) {
               setNotice(
@@ -536,6 +553,7 @@ function ServiceBookingFlow({
             onCartChanged(result.cart, result.itemCount)
             const line = result.line
             if (line) {
+              bookingAdded(result.cart, line.lineItemId)
               setVisit(current =>
                 current
                   ? { ...current, lines: [...current.lines, line] }
@@ -562,7 +580,7 @@ function ServiceBookingFlow({
           .replace('{service}', rebook.serviceTitle)
           .replace(
             '{time}',
-            new Intl.DateTimeFormat(locale, {
+            cachedDateTimeFormat(locale, {
               timeZone: zone,
               weekday: 'long',
               day: 'numeric',
@@ -795,7 +813,7 @@ function VisitPanel({
     t('flow.visit.when')
       .replace(
         '{date}',
-        new Intl.DateTimeFormat(locale, {
+        cachedDateTimeFormat(locale, {
           timeZone: zone,
           weekday: 'long',
           day: 'numeric',
@@ -804,7 +822,7 @@ function VisitPanel({
       )
       .replace(
         '{time}',
-        new Intl.DateTimeFormat(locale, {
+        cachedDateTimeFormat(locale, {
           timeZone: zone,
           hour: '2-digit',
           minute: '2-digit',

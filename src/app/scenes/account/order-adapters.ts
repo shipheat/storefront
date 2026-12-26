@@ -18,6 +18,7 @@ import {
   type ShipmentEventModel,
   type TrackingStatus,
 } from '@paakd/design'
+import { shopperVariantTitle } from '@paakd/entities'
 import { productHref } from '../../lib/product-href'
 import { carrierName } from './carrier-names'
 import { visitIcsHref } from '../checkout/confirmation-scene-visit'
@@ -94,6 +95,30 @@ const VISIT_STATUS: Record<string, BookingModel['status']> = {
   cancelled: 'cancelled',
   no_show: 'no_show',
   expired: 'cancelled',
+}
+
+/**
+ * B1043: what became of an order whose every line is an appointment. The most
+ * pressing visit wins: a held one is still to be paid for, a confirmed one is
+ * still to come; failing both, how the visits ended. Undefined when no visit
+ * was read with the order. A visit moved to another time is not counted: the
+ * visit it was moved to is.
+ */
+const VISIT_PRECEDENCE: NonNullable<
+  NonNullable<OrderRowModel['appointments']>['status']
+>[] = ['held', 'confirmed', 'completed', 'no_show', 'cancelled']
+
+function appointmentStatus(
+  bookings: readonly { status: BookingModel['status'] }[]
+): NonNullable<OrderRowModel['appointments']>['status'] {
+  return VISIT_PRECEDENCE.find(status =>
+    bookings.some(booking => booking.status === status)
+  )
+}
+
+/** Whether nothing in the order is a thing: every line is an appointment. */
+function appointmentsOnly(lines: readonly { kind?: string }[]): boolean {
+  return lines.length > 0 && lines.every(line => line.kind === 'service')
 }
 
 interface WireOrderBooking {
@@ -277,7 +302,8 @@ export function toOrderConfirmation(
     const quantity = Math.max(1, item.quantity ?? 1)
     const unit = price(item.unitPriceDecimal)
     const title = item.title ?? ''
-    const variantTitle = item.data?.variant_title
+    // B1042: the placeholder of a product with no options says nothing.
+    const variantTitle = shopperVariantTitle(item.data?.variant_title)
     // B682: the compare-at the line was sold with, struck through beside the
     // line total (CartLine) when above the price. Never the variant's current
     // one: the order kept its own copy, and an older order has none.
@@ -412,6 +438,14 @@ export function toOrderConfirmation(
       thumbnails: lines.slice(0, 4).map(line => line.image),
       lines,
       ...(bookings.length > 0 ? { bookings } : {}),
+      ...(appointmentsOnly(lines)
+        ? {
+            appointments: (() => {
+              const status = appointmentStatus(bookings)
+              return status ? { status } : {}
+            })(),
+          }
+        : {}),
       ...(order.refundsDue &&
       order.refundsDue.count &&
       order.refundsDue.count > 0
@@ -661,7 +695,10 @@ export function toOrderDetail(
   lang?: string
 ): OrderDetailModel & WithTaxBreakdown {
   const { order: model, taxBreakdown } = toOrderConfirmation(order, lang)
-  const deliveries = fulfillments.map(toDeliveryTracking)
+  // B1043: an appointment is not delivered, so there is nothing to follow.
+  const deliveries = model.appointments
+    ? []
+    : fulfillments.map(toDeliveryTracking)
 
   // The order is delivered when every delivery is; the day is the last one's.
   const days = deliveries.map(delivery => delivery.deliveredAt)
@@ -741,6 +778,7 @@ export function toOrderRow(order: WireOrder): OrderRowModel {
       ? { cancellationRequest: model.cancellationRequest }
       : {}),
     ...(model.pickup ? { pickup: model.pickup } : {}),
+    ...(model.appointments ? { appointments: model.appointments } : {}),
   }
 }
 
@@ -760,7 +798,9 @@ export function toOrderRow(order: WireOrder): OrderRowModel {
  *   the customer's own order and answers line by line — a gift card, a booking
  *   or a raffle win comes back `not_reorderable`, which the page then names.
  *   The order model only tells physical from digital, so deciding per line
- *   here would be a guess the backend already makes properly.
+ *   here would be a guess the backend already makes properly. An order of
+ *   appointments only is the one case the model does know (B1043): there is
+ *   nothing in it to put in a cart, so it is not offered.
  */
 export function customerOrderActions(
   order: OrderDetailModel
@@ -773,7 +813,9 @@ export function customerOrderActions(
     asked !== 'approved'
   return [
     ...(cancellable ? (['cancel'] as const) : []),
-    ...(order.lines.length > 0 ? (['reorder'] as const) : []),
+    ...(order.lines.length > 0 && !appointmentsOnly(order.lines)
+      ? (['reorder'] as const)
+      : []),
   ]
 }
 
