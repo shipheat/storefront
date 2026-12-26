@@ -5,6 +5,7 @@ import {
   emitCheckoutEvent,
   emitOncePerPage,
   emitPurchaseOnce,
+  emitStorefrontEvent,
   type EventContext,
 } from './events'
 
@@ -38,6 +39,7 @@ export function contextOf(
       quantity: line.quantity,
       unitPrice: line.unitPrice,
       lineTotal: line.lineTotal,
+      ...(line.kind === 'service' ? { kind: 'booking' as const } : {}),
     })),
     totals: {
       total: totals.total,
@@ -61,6 +63,55 @@ const later = (fn: () => void) =>
       // The checkout carries on.
     }
   })
+
+/**
+ * A line the server took out of the cart (removed, set to zero or saved for
+ * later), described from the cart as it was. Its total is the event's value.
+ */
+export function lineRemoved(before: CartLike, lineId: string): void {
+  const line = before.lines.find(item => item.id === lineId)
+  if (!line) return
+  later(() => {
+    const { lines } = contextOf({ lines: [line], totals: before.totals })
+    emitStorefrontEvent('product_removed_from_cart', {
+      lines,
+      totals: { total: line.lineTotal, currency: before.totals.currency },
+    })
+  })
+}
+
+/**
+ * A service booking that went into the cart, heard as an add. The product
+ * page's own add describes a product; this describes the line the booking made.
+ */
+export function bookingAdded(cart: CartLike, lineId: string): void {
+  const line = cart.lines.find(item => item.id === lineId)
+  if (!line) return
+  later(() => {
+    const { lines } = contextOf({ lines: [line], totals: cart.totals })
+    emitStorefrontEvent('product_added_to_cart', {
+      ...(line.productId
+        ? {
+            product: {
+              id: line.productId,
+              ...(line.variantId ? { variantId: line.variantId } : {}),
+              title: line.title.slice(0, 200),
+            },
+          }
+        : {}),
+      lines,
+      totals: cart.totals,
+    })
+  })
+}
+
+/** An error the shopper is being shown, by code and step alone. */
+export function alertShown(
+  code: 'delivery_failed' | 'payment_failed' | 'stock_changed',
+  step: 'cart' | 'delivery' | 'payment'
+): void {
+  later(() => emitStorefrontEvent('alert_displayed', { alert: { code, step } }))
+}
 
 /**
  * `CheckoutScene` mount with a non-empty cart: `checkout_started`, then the

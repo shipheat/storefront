@@ -18,6 +18,8 @@
 import { addToCart as addLine, cartItemCount } from '@paakd/actions'
 import type { CartModel } from '@paakd/design'
 import { toCartModel, type WireCart } from '../cart/adapters'
+import type { RankingAttribution } from '../ranking/ranking-events'
+import { scheduleConfirmedRankingAdd } from '../ranking/ranking-cart-attribution'
 import { requestLang } from '../../lib/request-lang'
 
 /** What the buy box asks for: a variant and how many of it. */
@@ -29,6 +31,7 @@ export interface AddToCartInput {
   /** B592: the click's own command id, the same when its request is sent
    * again, so the cart replays the add instead of adding it twice. */
   commandId?: string
+  rankingAttribution?: RankingAttribution
 }
 
 export type AddToCartResult =
@@ -63,6 +66,11 @@ export async function addToCart(
   } catch {
     return { ok: false, message: 'The cart could not be read after the add.' }
   }
+  scheduleConfirmedRankingAdd(
+    request.rankingAttribution,
+    request.variantId,
+    cart.lines
+  )
   return {
     ok: true,
     variantId: request.variantId,

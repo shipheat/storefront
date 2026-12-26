@@ -23,6 +23,9 @@
     "partially_fulfilled": "Partly sent",
     "fulfilled": "Sent",
     "returned": "Returned",
+    "appointmentHeld": "Reserved",
+    "appointmentConfirmed": "Confirmed",
+    "appointmentNoShow": "No-show",
     "cancellationRequested": "Cancellation requested",
     "arriving": "Arriving {window}",
     "delivered": "Delivered {date}"

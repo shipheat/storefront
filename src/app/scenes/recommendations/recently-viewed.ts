@@ -23,6 +23,7 @@
  * `recently-viewed-list.ts`.
  */
 
+import { cookiesAllow } from '@paakd/actions/cookie-consent'
 import { cookies } from 'next/headers'
 import {
   MAX_RECENTLY_VIEWED,
@@ -34,6 +35,10 @@ import {
 export async function readRecentlyViewed(): Promise<string[]> {
   try {
     const store = await cookies()
+    // B992 (the owner, 2026-12-22): the history is analytics. Without that
+    // answer the shelf shows nothing, even from a list written before (the
+    // proxy deletes it on the next product page).
+    if (!cookiesAllow(name => store.get(name)?.value, 'analytics')) return []
     return parseRecentlyViewed(store.get(RECENTLY_VIEWED_COOKIE)?.value).slice(
       0,
       MAX_RECENTLY_VIEWED

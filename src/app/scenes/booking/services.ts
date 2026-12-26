@@ -75,7 +75,8 @@ export function toServiceLinks(
     const priced = offeringModels(
       listing.menu,
       variantId =>
-        model.variants.find(variant => sameId(variant.id, variantId))?.price
+        model.variants.find(variant => sameId(variant.id, variantId))?.price,
+      listing.title
     )
     if (priced.length === 0) return []
     const ids = new Set(priced.map(offering => offering.id))

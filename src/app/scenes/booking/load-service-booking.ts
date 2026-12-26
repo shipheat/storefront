@@ -111,6 +111,8 @@ export interface LoadServiceBookingInput {
   variants: readonly { id: string; price: PriceModel }[]
   /** The variant the page opens on (`selectedVariant(model)`). */
   defaultVariantId?: string
+  /** The product's title: what a lone placeholder option is called by (B1042). */
+  productTitle?: string
   /** The render's instant, which the page also hands the scene. */
   now: string
   /** `?rebook=<line>`: a booked line of the cart whose hold lapsed (D29). */
@@ -133,6 +135,7 @@ export async function loadServiceBooking({
   productId,
   variants,
   defaultVariantId,
+  productTitle,
   now,
   rebook,
   guest,
@@ -153,7 +156,7 @@ export async function loadServiceBooking({
 
   const priceOf = (variantId: string) =>
     variants.find(variant => sameId(variant.id, variantId))?.price
-  const offerings: OfferingModel[] = offeringModels(menu, priceOf)
+  const offerings: OfferingModel[] = offeringModels(menu, priceOf, productTitle)
   const first = offerings[0]
   if (!first) return { ok: false, reason: 'empty' }
   const currency = first.price.currency

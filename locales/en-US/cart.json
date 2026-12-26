@@ -62,7 +62,8 @@
     "checkoutUnavailable": "Checkout is paused for now. Your items will stay in your cart.",
     "checkoutLinkUnavailable": "We couldn’t start checkout. Your items are still in your cart. Please try again.",
     "sessionExpired": "Your session timed out, so we checked your items and prices again.",
-    "stockChanged": "We checked your items again: something in your cart is no longer available."
+    "stockChanged": "We checked your items again: something in your cart is no longer available.",
+    "paymentReleased": "Something sold out while you were paying, so we have not placed your order. We are returning your payment; it can take a few days to show in your account."
   },
   "lineFailed": "That didn’t work. Please try again.",
   "saved": {

@@ -26,6 +26,8 @@ export async function checkoutHandoff(lang: string): Promise<void> {
   if (!cartId) redirect(`/${lang}/cart`)
 
   let link: string
+  // Values that must never reach the log, even inside an error message.
+  const secrets = [cartId]
   try {
     const origin = storefrontOrigin()
     const answer = parseConsent(jar.get('paakd_cookie_consent')?.value)
@@ -39,6 +41,7 @@ export async function checkoutHandoff(lang: string): Promise<void> {
             ? 'marketing'
             : 'declined'
     const session = await openSession(jar.get('heatse')?.value)
+    if (session?.accessToken.token) secrets.push(session.accessToken.token)
     link = await checkoutLink({
       client: paakd().client,
       cartId,
@@ -56,7 +59,18 @@ export async function checkoutHandoff(lang: string): Promise<void> {
         ? { customerToken: session.accessToken.token }
         : {}),
     })
-  } catch {
+  } catch (error) {
+    // The shopper only sees "checkout unavailable"; the cause goes to the log
+    // (a message and a code, never the shopper token or the basket id).
+    const failure = error as { message?: unknown; code?: unknown } | null
+    let message = String(failure?.message ?? error)
+    for (const secret of secrets)
+      message = message.replaceAll(secret, '[redacted]')
+    // eslint-disable-next-line no-console
+    console.error('[checkout-handoff] could not start hosted checkout', {
+      message,
+      code: failure?.code,
+    })
     redirect(`/${lang}/cart?checkout=unavailable`)
   }
   redirect(link as Route)

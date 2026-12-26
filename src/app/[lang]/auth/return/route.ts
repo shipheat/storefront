@@ -11,6 +11,7 @@ import {
   sealSession,
   SESSION_COOKIE,
   SESSION_EXPIRY_COOKIE,
+  storefrontOrigin,
   validLang,
 } from '../../../lib/paakd'
 
@@ -37,6 +38,8 @@ export async function GET(
   const { lang } = await params
   if (!validLang(lang)) return notFound(lang)
   const url = new URL(request.url)
+  // The public address: a standalone server behind a proxy sees its bind address.
+  const origin = storefrontOrigin()
   const code = url.searchParams.getAll('code')
   const state = url.searchParams.getAll('state')
   const flow = await openFlow(request.cookies.get(FLOW_COOKIE)?.value)
@@ -47,7 +50,7 @@ export async function GET(
     state.length !== 1 ||
     !state[0] ||
     state[0] !== flow.state ||
-    flow.redirectUri !== `${url.origin}/${lang}/auth/return`
+    flow.redirectUri !== `${origin}/${lang}/auth/return`
   )
     return refused(lang)
 
@@ -67,13 +70,13 @@ export async function GET(
         sitePath: url.pathname,
         locale,
         region,
-        originalHost: url.host,
+        originalHost: new URL(origin).host,
       },
     })
     const session = await sealSession(tokens)
     const accessExpiry = tokens.accessToken?.expiresAt
     if (!accessExpiry) return refused(lang)
-    const response = NextResponse.redirect(new URL(flow.next, url.origin), 302)
+    const response = NextResponse.redirect(new URL(flow.next, origin), 302)
     response.cookies.set(SESSION_COOKIE, session, {
       path: '/',
       httpOnly: true,

@@ -23,6 +23,9 @@
     "partially_fulfilled": "Teilweise versandt",
     "fulfilled": "Versandt",
     "returned": "Zurückgesendet",
+    "appointmentHeld": "Reserviert",
+    "appointmentConfirmed": "Bestätigt",
+    "appointmentNoShow": "Nicht erschienen",
     "cancellationRequested": "Stornierung angefragt",
     "arriving": "Ankunft {window}",
     "delivered": "Zugestellt am {date}"

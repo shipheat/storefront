@@ -1,11 +1,8 @@
 'use client'
 
-import type { SearchSuggestions } from '@paakd/design'
+import { type SearchSuggestions, useUiTiming } from '@paakd/design'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { headerSuggestions } from '../search/header-suggestions'
-
-/** How long typing must pause before `Suggest` is asked. */
-export const SUGGEST_DEBOUNCE_MS = 200
 
 /**
  * The header search's suggestions (SF 23, W34). A burst of keys asks once,
@@ -17,6 +14,9 @@ export function useHeaderSuggestions(lang: string) {
   const [suggestions, setSuggestions] = useState<SearchSuggestions>()
   const timer = useRef<ReturnType<typeof setTimeout>>(undefined)
   const asked = useRef(0)
+  // How long typing must pause before `Suggest` is asked: the shop config's
+  // `ui.headerSuggestDebounceMs` (B994).
+  const debounceMs = useUiTiming('headerSuggestDebounceMs')
 
   useEffect(() => () => clearTimeout(timer.current), [])
 
@@ -36,9 +36,9 @@ export function useHeaderSuggestions(lang: string) {
           .catch(() => {
             if (ticket === asked.current) setSuggestions(undefined)
           })
-      }, SUGGEST_DEBOUNCE_MS)
+      }, debounceMs)
     },
-    [lang]
+    [lang, debounceMs]
   )
 
   return { suggestions, onQueryChange }

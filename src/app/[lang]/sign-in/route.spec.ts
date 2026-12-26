@@ -12,6 +12,7 @@ vi.mock('@paakd/storefront', async importOriginal => ({
 
 beforeEach(() => {
   process.env.PAAKD_API_URL = 'https://api.paakd.com'
+  process.env.PAAKD_STOREFRONT_URL = 'https://merchant.example'
   process.env.PAAKD_HOSTED_URL = 'https://salon.paakd.com'
   process.env.PAAKD_STOREFRONT_KEY = 'sf_test_example'
   process.env.SESSION_SECRET = 'x'.repeat(32)
@@ -76,5 +77,24 @@ describe('merchant sign-in entry', () => {
       { password: process.env.SESSION_SECRET! }
     )
     expect(flow.next).toBe('/nl')
+  })
+
+  it('returns to the public address when the server sees its own bind address', async () => {
+    // A Next standalone server behind a proxy reports https://0.0.0.0:3000 as
+    // the request address; the shopper must never be sent back there.
+    const request = new NextRequest('https://0.0.0.0:3000/nl/sign-in')
+    await GET(request, { params: Promise.resolve({ lang: 'nl' }) })
+    expect(startSignIn).toHaveBeenCalledWith(
+      expect.objectContaining({
+        redirectUri: 'https://merchant.example/nl/auth/return',
+      })
+    )
+    const flow = await unsealData<{ redirectUri: string }>(
+      (
+        await GET(request, { params: Promise.resolve({ lang: 'nl' }) })
+      ).cookies.get('paakd_auth_flow')!.value,
+      { password: process.env.SESSION_SECRET! }
+    )
+    expect(flow.redirectUri).toBe('https://merchant.example/nl/auth/return')
   })
 })

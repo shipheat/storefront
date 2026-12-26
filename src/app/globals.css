@@ -10,8 +10,10 @@
 @import '@paakd/design/styles/lightbox.css';
 @plugin '@tailwindcss/forms';
 @plugin '@tailwindcss/aspect-ratio';
-@source '../../../../packages/design/src';
-@source '../../../../packages/core/src';
+/* The design blocks ship compiled in node_modules; Tailwind must read their
+ * class names there, or their layout classes never reach the stylesheet. */
+@source '../../node_modules/@paakd/design/dist';
+@source '../../node_modules/@paakd/core/dist';
 @custom-variant dark (&:is(.dark *));
 
 /* @layer components {

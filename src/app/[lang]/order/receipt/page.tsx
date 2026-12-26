@@ -31,9 +31,8 @@ export default async function ReceiptPage({
   if (typeof order !== 'string' || !ORDER_ID.test(order)) redirect(`/${lang}`)
   const t = words[lang as keyof typeof words]
   const jar = await cookies()
-  if ((await openReceipt(jar.get(RECEIPT_COOKIE)?.value)) !== order) {
-    redirect(`/${lang}`)
-  }
+  const proof = await openReceipt(jar.get(RECEIPT_COOKIE)?.value)
+  if (proof?.orderId !== order) redirect(`/${lang}`)
   const session = await openSession(jar.get('heatse')?.value)
   const signedIn = Boolean(session)
   const destination = signedIn
@@ -43,9 +42,12 @@ export default async function ReceiptPage({
     <main className="mx-auto max-w-2xl px-4 py-12">
       <h1 className="text-h1">{t.title}</h1>
       <p className="mt-4 text-body">{signedIn ? t.message : t.guestMessage}</p>
-      <p className="mt-4 text-body">
-        {t.orderLabel}: <span className="font-medium">{order}</span>
-      </p>
+      {proof.orderNumber ? (
+        <p className="mt-4 text-body">
+          {t.orderLabel}:{' '}
+          <span className="font-medium">{proof.orderNumber}</span>
+        </p>
+      ) : null}
       <a
         className="focus-ring mt-6 inline-flex min-h-11 items-center text-link underline"
         href={hosted(destination, lang)}

@@ -8,6 +8,7 @@ import {
   paakd,
   SESSION_COOKIE,
   signOutUrl,
+  storefrontOrigin,
   validLang,
 } from '../../lib/paakd'
 
@@ -40,7 +41,7 @@ export async function GET(
       hostedUrl: env.hostedUrl,
       storefrontKey: env.storefrontKey,
       lang,
-      postLogoutRedirectUri: new URL(`/${lang}`, request.url).toString(),
+      postLogoutRedirectUri: new URL(`/${lang}`, storefrontOrigin()).toString(),
     }),
     302
   )

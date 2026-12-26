@@ -58,10 +58,68 @@ public, digest-pinned Node image mirrored by paakd. Build with
 mirror. Give the running server the four values above; do not bake them into the
 image.
 
+### Behind a proxy or load balancer
+
+Set `PAAKD_STOREFRONT_URL` to the public address shoppers use. Sign-in, sign-out
+and the return from checkout take their addresses from it, never from the
+request: a standalone Next.js server behind a proxy reports its own bind address
+(for example `https://0.0.0.0:3000`) as the request address, and the hosted
+sign-in refuses a return to that. Register the same origin and return URLs on
+the token.
+
+### When checkout is refused as "does not match the hosted shop"
+
+The starter calls `PAAKD_API_URL` and expects the one-use checkout link on the
+same origin. If your shop builds its links on another address (for example an
+earlier shop address that now redirects to the main one), the call fails and the
+shopper sees "checkout unavailable"; the server log says
+`checkout link origin does not match the hosted shop`. Set `PAAKD_HOSTED_URL` to
+the origin the link carries. That address must redirect to your shop's main
+address, as every non-main shop address does. Leave it unset when the link and
+`PAAKD_API_URL` share an origin.
+
+### Example: Fly.io
+
+Use a region that still accepts new machines, one small machine, and the
+starter's health route. Keep secrets out of `fly.toml`:
+
+```toml
+app = 'my-storefront'
+primary_region = 'fra'
+
+[env]
+NODE_ENV = 'production'
+PORT = '3000'
+PAAKD_API_URL = 'https://your-shop.paakd.com/enterprise'
+PAAKD_STOREFRONT_URL = 'https://shop.example'
+
+[http_service]
+internal_port = 3000
+force_https = true
+auto_stop_machines = 'off'
+min_machines_running = 1
+
+[[http_service.checks]]
+path = '/healthk'
+interval = '30s'
+timeout = '5s'
+grace_period = '20s'
+
+[[vm]]
+size = 'shared-cpu-1x'
+memory = '1gb'
+```
+
+Set the two secrets with
+`flyctl secrets set PAAKD_STOREFRONT_KEY=… SESSION_SECRET=…` and deploy with
+`flyctl deploy --remote-only`. If the remote builder cannot pull the
+Dockerfile's default `NODE_IMAGE`, add a `[build.args]` section with a
+digest-pinned Node image it can pull.
+
 ## Upgrade it
 
 Each published starter version has a `v<version>` tag. Read `UPGRADING.md` for
 the package changes, template files and new environment lines, then compare the
 new tag with your own storefront changes before merging. paakd continues to host
 shopper sign-in, account creation, checkout, payment and detailed order pages.
-This starter shows the returning shopper a receipt with the order ID.
+This starter shows the returning shopper a receipt with the order number.

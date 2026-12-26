@@ -11,6 +11,7 @@ vi.mock('@paakd/storefront', async importOriginal => ({
 
 beforeEach(() => {
   process.env.PAAKD_API_URL = 'https://api.paakd.com'
+  process.env.PAAKD_STOREFRONT_URL = 'https://merchant.example'
   process.env.PAAKD_HOSTED_URL = 'https://salon.paakd.com'
   process.env.PAAKD_STOREFRONT_KEY = 'sf_test_example'
   process.env.SESSION_SECRET = 'x'.repeat(32)
